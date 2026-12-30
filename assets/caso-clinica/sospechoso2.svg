@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0%" stop-color="#d8d3c9"/><stop offset="100%" stop-color="#c5beb1"/></linearGradient>
+    <linearGradient id="skin" x1="0.3" y1="0" x2="0.8" y2="1"><stop offset="0%" stop-color="#8f654a"/><stop offset="100%" stop-color="#6f4a34"/></linearGradient>
+    <radialGradient id="cL" cx="35%" cy="46%" r="20%"><stop offset="0%" stop-color="#9a5f58" stop-opacity="0.22"/><stop offset="100%" stop-color="#9a5f58" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cR" cx="65%" cy="46%" r="20%"><stop offset="0%" stop-color="#9a5f58" stop-opacity="0.22"/><stop offset="100%" stop-color="#9a5f58" stop-opacity="0"/></radialGradient>
+    <filter id="soft"><feDropShadow dx="0" dy="1.5" stdDeviation="1.4" flood-color="#000" flood-opacity="0.12"/></filter>
+    <style>.label{font-family:Georgia,'Times New Roman',serif;fill:#5a5650}.sub{font-family:Georgia,'Times New Roman',serif;fill:#6a665f}</style>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <rect x="18" y="18" width="364" height="464" fill="#ece7de" stroke="#a9a49a" stroke-width="2"/>
+  <rect x="40" y="40" width="320" height="340" fill="#ddd7cc" stroke="#b8b2a8" stroke-width="1"/>
+  <!-- nurse scrubs -->
+  <g filter="url(#soft)">
+    <path d="M78 382 C104 316 148 300 200 298 C252 300 296 316 322 382 Z" fill="#5f8f98"/>
+    <path d="M160 298 L200 350 L240 298" fill="#7aaab2"/>
+    <path d="M188 312 L200 336 L212 312" fill="#dbe7e8"/>
+  </g>
+  <rect x="238" y="336" width="44" height="22" rx="2" fill="#e4ecec" stroke="#b8c6c8"/>
+  <line x1="244" y1="347" x2="276" y2="347" stroke="#b0bebe" stroke-width="1"/>
+  <!-- neck -->
+  <path d="M182 268 L178 312 C188 322 212 322 222 312 L218 268 Z" fill="url(#skin)"/>
+  <path d="M182 272 C190 286 210 286 218 272 L218 292 C210 304 190 304 182 292 Z" fill="#7a543f" opacity="0.4"/>
+  <ellipse cx="142" cy="176" rx="8" ry="14" fill="#8a6148"/>
+  <ellipse cx="258" cy="176" rx="8" ry="14" fill="#845c44"/>
+  <!-- face -->
+  <g filter="url(#soft)"><path d="M146 154 C146 106 170 80 200 80 C230 80 254 106 254 154 C254 204 240 248 200 268 C160 248 146 204 146 154 Z" fill="url(#skin)"/></g>
+  <path d="M146 210 C158 244 178 260 200 266 C222 260 242 244 254 210 C244 244 224 260 200 266 C176 260 156 244 146 210 Z" fill="#6a4836" opacity="0.25"/>
+  <ellipse cx="172" cy="190" rx="22" ry="14" fill="url(#cL)"/><ellipse cx="228" cy="190" rx="22" ry="14" fill="url(#cR)"/>
+  <!-- hair curly bun -->
+  <path d="M144 160 C142 118 158 84 200 78 C242 84 258 118 256 160 C252 140 244 128 234 122 C226 142 210 148 198 146 C180 144 168 136 160 124 C152 136 148 146 144 160 Z" fill="#2a1d18"/>
+  <ellipse cx="200" cy="76" rx="30" ry="20" fill="#2a1d18"/>
+  <ellipse cx="200" cy="76" rx="20" ry="12" fill="#3a2a22"/>
+  <path d="M160 126 C170 112 186 102 200 100 C214 102 230 112 240 126 C232 116 216 108 200 106 C184 108 168 116 160 126 Z" fill="#3a2a22" opacity="0.8"/>
+  <path d="M150 145 C146 135 150 122 158 114 M250 145 C254 135 250 122 242 114" fill="none" stroke="#4a3a32" stroke-width="2" stroke-linecap="round"/>
+  <!-- eyebrows -->
+  <path d="M162 154 Q179 145 196 150" stroke="#2a1d18" stroke-width="2.3" fill="none" stroke-linecap="round"/>
+  <path d="M204 150 Q221 145 238 154" stroke="#2a1d18" stroke-width="2.3" fill="none" stroke-linecap="round"/>
+  <!-- eyes -->
+  <path d="M164 176 Q178 167 192 176 Q178 183 164 176 Z" fill="#f2efec" stroke="#4f4a46" stroke-width="1.2"/>
+  <circle cx="179" cy="175.5" r="4.5" fill="#3f2d22"/><circle cx="179" cy="175.5" r="2.8" fill="#241915"/>
+  <circle cx="180.8" cy="173.8" r="1.4" fill="#fff" opacity="0.9"/>
+  <path d="M208 176 Q224 167 238 176 Q224 183 208 176 Z" fill="#f2efec" stroke="#4f4a46" stroke-width="1.2"/>
+  <circle cx="223" cy="175.5" r="4.5" fill="#3f2d22"/><circle cx="223" cy="175.5" r="2.8" fill="#241915"/>
+  <circle cx="224.8" cy="173.8" r="1.4" fill="#fff" opacity="0.9"/>
+  <path d="M164 175 Q178 166 192 175" fill="none" stroke="#4a3a32" stroke-width="1.4"/>
+  <path d="M208 175 Q224 166 238 175" fill="none" stroke="#4a3a32" stroke-width="1.4"/>
+  <!-- nose -->
+  <path d="M198 152 L196 170 L191 200" fill="none" stroke="#7e5a46" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M191 200 Q196 206 200 207 Q205 206 209 200" fill="none" stroke="#704f3d" stroke-width="1.9" stroke-linecap="round"/>
+  <!-- mouth -->
+  <path d="M186 229 Q193 225 200 226 Q207 225 214 229" fill="none" stroke="#8a5f5a" stroke-width="1.1"/>
+  <path d="M186 229 Q200 239 214 229 Q207 233 200 233 Q193 233 186 229 Z" fill="#a86f6a" opacity="0.5"/>
+  <path d="M164 206 Q160 192 162 180" stroke="#855f4c" stroke-width="1" fill="none" opacity="0.5"/>
+  <path d="M236 206 Q240 192 238 180" stroke="#855f4c" stroke-width="1" fill="none" opacity="0.5"/>
+  <text x="200" y="418" class="label" font-size="13" text-anchor="middle" letter-spacing="2">ARCHIVO POLICIAL</text>
+  <text x="200" y="442" class="label" font-size="18" text-anchor="middle" font-weight="700">BENITEZ, NOELIA</text>
+  <text x="200" y="468" class="sub" font-size="12" text-anchor="middle">SOSPECHOSA — S2</text>
+</svg>

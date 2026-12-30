@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+  <defs>
+    <style>
+      .title{font-family:Georgia,'Times New Roman',serif;fill:#3f3c37;font-weight:700}
+      .label{font-family:Georgia,'Times New Roman',serif;fill:#4f4b45}
+      .small{font-family:Georgia,'Times New Roman',serif;fill:#5a5650;font-size:12px}
+      .room{fill:#f4f1ea;stroke:#6d6860;stroke-width:2}
+      .area{fill:none;stroke:#6d6860;stroke-width:2}
+      .mark{fill:none;stroke:#8b3a3a;stroke-width:2}
+      .markt{font-family:Georgia,'Times New Roman',serif;fill:#8b3a3a;font-size:11px;font-weight:700}
+    </style>
+  </defs>
+  <rect width="900" height="620" fill="#ddd8ce"/>
+  <rect x="18" y="18" width="864" height="584" fill="#efece5" stroke="#8a857d" stroke-width="2"/>
+  <text x="450" y="48" class="title" font-size="22" text-anchor="middle">MANSION "EL OLIVAR" — CROQUIS DE ESCENA (2 PISOS)</text>
+  <text x="450" y="68" class="small" text-anchor="middle">Expediente MO-2026-032-EO · Escena principal: escalera interna / hall (Planta Baja) y pasillo (Planta Alta)</text>
+
+  <!-- PLANTA BAJA -->
+  <text x="70" y="102" class="title" font-size="16">PLANTA BAJA (PB)</text>
+  <rect x="60" y="115" width="360" height="430" class="area"/>
+  <rect x="60" y="115" width="150" height="120" class="room"/>
+  <text x="135" y="165" class="label" font-size="13" text-anchor="middle">HALL DE</text>
+  <text x="135" y="183" class="label" font-size="13" text-anchor="middle">ENTRADA</text>
+  <text x="135" y="206" class="small" text-anchor="middle">puerta principal</text>
+
+  <rect x="210" y="115" width="120" height="210" class="room"/>
+  <text x="270" y="185" class="label" font-size="13" text-anchor="middle">BIBLIOTECA /</text>
+  <text x="270" y="203" class="label" font-size="13" text-anchor="middle">ESCALERA</text>
+  <text x="270" y="225" class="small" text-anchor="middle">arranque escalera</text>
+  <!-- stairs PB -->
+  <g stroke="#8a857d" stroke-width="1">
+    <line x1="230" y1="245" x2="310" y2="245"/><line x1="230" y1="255" x2="310" y2="255"/>
+    <line x1="230" y1="265" x2="310" y2="265"/><line x1="230" y1="275" x2="310" y2="275"/>
+    <line x1="230" y1="285" x2="310" y2="285"/><line x1="230" y1="295" x2="310" y2="295"/>
+    <line x1="270" y1="240" x2="270" y2="305"/><polygon points="270,240 266,248 274,248" fill="#8a857d"/>
+  </g>
+  <text x="270" y="318" class="small" text-anchor="middle">sube a PA</text>
+
+  <rect x="330" y="115" width="90" height="120" class="room"/>
+  <text x="375" y="168" class="label" font-size="13" text-anchor="middle">BANO</text>
+  <text x="375" y="186" class="small" text-anchor="middle">visitas</text>
+
+  <rect x="60" y="235" width="150" height="140" class="room"/>
+  <text x="135" y="295" class="label" font-size="13" text-anchor="middle">COMEDOR</text>
+  <text x="135" y="313" class="small" text-anchor="middle">mesa larga</text>
+
+  <rect x="330" y="235" width="90" height="140" class="room"/>
+  <text x="375" y="298" class="label" font-size="13" text-anchor="middle">COCINA</text>
+  <text x="375" y="316" class="small" text-anchor="middle">despensa</text>
+
+  <rect x="60" y="375" width="210" height="170" class="room"/>
+  <text x="165" y="450" class="label" font-size="13" text-anchor="middle">GALERIA / ESTAR</text>
+  <text x="165" y="468" class="small" text-anchor="middle">salida a parque</text>
+
+  <rect x="270" y="375" width="150" height="170" class="room"/>
+  <text x="345" y="450" class="label" font-size="13" text-anchor="middle">PATIO INTERNO</text>
+  <text x="345" y="468" class="small" text-anchor="middle">porton de servicio</text>
+
+  <!-- doors PB -->
+  <line x1="135" y1="115" x2="165" y2="115" stroke="#efece5" stroke-width="4"/>
+  <text x="150" y="108" class="small" text-anchor="middle">PUERTA PRINCIPAL</text>
+  <line x1="210" y1="170" x2="210" y2="200" stroke="#efece5" stroke-width="4"/>
+  <line x1="330" y1="170" x2="330" y2="200" stroke="#efece5" stroke-width="4"/>
+  <line x1="135" y1="235" x2="165" y2="235" stroke="#efece5" stroke-width="4"/>
+  <line x1="255" y1="325" x2="285" y2="325" stroke="#efece5" stroke-width="4"/>
+  <line x1="330" y1="320" x2="330" y2="350" stroke="#efece5" stroke-width="4"/>
+  <line x1="210" y1="430" x2="240" y2="430" stroke="#efece5" stroke-width="4"/>
+  <line x1="345" y1="545" x2="375" y2="545" stroke="#efece5" stroke-width="4"/>
+  <text x="360" y="560" class="small" text-anchor="middle">PORTON</text>
+
+  <!-- marks PB -->
+  <circle cx="255" cy="300" r="9" class="mark"/><text x="255" y="304" class="markt" text-anchor="middle">A</text>
+  <circle cx="285" cy="270" r="9" class="mark"/><text x="285" y="274" class="markt" text-anchor="middle">B</text>
+  <circle cx="135" cy="335" r="9" class="mark"/><text x="135" y="339" class="markt" text-anchor="middle">D</text>
+  <text x="70" y="572" class="small">A: ubicacion victima (base escalera)  B: baranda/arranque  D: comedor (copa/mesa)</text>
+
+  <!-- PLANTA ALTA -->
+  <text x="500" y="102" class="title" font-size="16">PLANTA ALTA (PA)</text>
+  <rect x="490" y="115" width="360" height="430" class="area"/>
+
+  <rect x="490" y="115" width="170" height="150" class="room"/>
+  <text x="575" y="180" class="label" font-size="13" text-anchor="middle">DORMITORIO</text>
+  <text x="575" y="198" class="label" font-size="13" text-anchor="middle">PRINCIPAL</text>
+  <text x="575" y="220" class="small" text-anchor="middle">victima</text>
+
+  <rect x="660" y="115" width="110" height="150" class="room"/>
+  <text x="715" y="185" class="label" font-size="13" text-anchor="middle">ESTUDIO /</text>
+  <text x="715" y="203" class="label" font-size="13" text-anchor="middle">DESPACHO</text>
+
+  <rect x="770" y="115" width="80" height="150" class="room"/>
+  <text x="810" y="190" class="label" font-size="13" text-anchor="middle">BANO</text>
+
+  <rect x="490" y="265" width="170" height="120" class="room"/>
+  <text x="575" y="315" class="label" font-size="13" text-anchor="middle">PASILLO / BALCON</text>
+  <text x="575" y="333" class="small" text-anchor="middle">interior (vista a escalera)</text>
+
+  <rect x="660" y="265" width="110" height="120" class="room"/>
+  <text x="715" y="315" class="label" font-size="12" text-anchor="middle">ESCALERA</text>
+  <text x="715" y="333" class="small" text-anchor="middle">baja a PB</text>
+  <g stroke="#8a857d" stroke-width="1">
+    <line x1="675" y1="345" x2="755" y2="345"/><line x1="675" y1="355" x2="755" y2="355"/>
+    <line x1="675" y1="365" x2="755" y2="365"/><line x1="675" y1="375" x2="755" y2="375"/>
+    <line x1="715" y1="340" x2="715" y2="382"/><polygon points="715,382 711,374 719,374" fill="#8a857d"/>
+  </g>
+
+  <rect x="770" y="265" width="80" height="120" class="room"/>
+  <text x="810" y="325" class="label" font-size="12" text-anchor="middle">DORM.</text>
+  <text x="810" y="343" class="small" text-anchor="middle">huespedes</text>
+
+  <rect x="490" y="385" width="220" height="160" class="room"/>
+  <text x="600" y="455" class="label" font-size="13" text-anchor="middle">CUARTO DE SERVICIO</text>
+  <text x="600" y="473" class="small" text-anchor="middle">ropa / utensilios</text>
+
+  <rect x="710" y="385" width="140" height="160" class="room"/>
+  <text x="780" y="455" class="label" font-size="13" text-anchor="middle">TERRAZA ALTA</text>
+  <text x="780" y="473" class="small" text-anchor="middle">vista al patio</text>
+
+  <!-- doors PA -->
+  <line x1="575" y1="265" x2="605" y2="265" stroke="#efece5" stroke-width="4"/>
+  <line x1="700" y1="265" x2="730" y2="265" stroke="#efece5" stroke-width="4"/>
+  <line x1="795" y1="265" x2="825" y2="265" stroke="#efece5" stroke-width="4"/>
+  <line x1="660" y1="320" x2="660" y2="350" stroke="#efece5" stroke-width="4"/>
+  <line x1="575" y1="385" x2="605" y2="385" stroke="#efece5" stroke-width="4"/>
+  <line x1="710" y1="430" x2="710" y2="460" stroke="#efece5" stroke-width="4"/>
+
+  <!-- marks PA -->
+  <circle cx="700" cy="300" r="9" class="mark"/><text x="700" y="304" class="markt" text-anchor="middle">C</text>
+  <circle cx="740" cy="170" r="9" class="mark"/><text x="740" y="174" class="markt" text-anchor="middle">E</text>
+  <text x="500" y="572" class="small">C: baranda superior / zona de discusion  E: estudio (documentos/llave)</text>
+  <text x="500" y="590" class="small">Escalera interna conecta Biblioteca/PB con pasillo PA (misma caja de escalera).</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0%" stop-color="#d8d3c9"/><stop offset="100%" stop-color="#c5beb1"/></linearGradient>
+    <linearGradient id="skin" x1="0.3" y1="0" x2="0.8" y2="1"><stop offset="0%" stop-color="#ddbfa3"/><stop offset="100%" stop-color="#c39a7a"/></linearGradient>
+    <radialGradient id="cL" cx="35%" cy="46%" r="20%"><stop offset="0%" stop-color="#d09086" stop-opacity="0.25"/><stop offset="100%" stop-color="#d09086" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cR" cx="65%" cy="46%" r="20%"><stop offset="0%" stop-color="#d09086" stop-opacity="0.25"/><stop offset="100%" stop-color="#d09086" stop-opacity="0"/></radialGradient>
+    <filter id="soft"><feDropShadow dx="0" dy="1.5" stdDeviation="1.4" flood-color="#000" flood-opacity="0.12"/></filter>
+    <style>.label{font-family:Georgia,'Times New Roman',serif;fill:#5a5650}.sub{font-family:Georgia,'Times New Roman',serif;fill:#6a665f}</style>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <rect x="18" y="18" width="364" height="464" fill="#ece7de" stroke="#a9a49a" stroke-width="2"/>
+  <rect x="40" y="40" width="320" height="340" fill="#ddd7cc" stroke="#b8b2a8" stroke-width="1"/>
+  <!-- shirt -->
+  <g filter="url(#soft)">
+    <path d="M78 382 C104 316 148 300 200 298 C252 300 296 316 322 382 Z" fill="#7a5a52"/>
+    <path d="M200 298 L176 382 L200 348 L224 382 Z" fill="#cfc8bf"/>
+    <path d="M182 304 L200 340 L218 304" fill="none" stroke="#bfb8af" stroke-width="1.2"/>
+  </g>
+  <path d="M182 268 L178 312 C188 322 212 322 222 312 L218 268 Z" fill="url(#skin)"/>
+  <path d="M182 272 C190 286 210 286 218 272 L218 292 C210 304 190 304 182 292 Z" fill="#be947a" opacity="0.4"/>
+  <ellipse cx="140" cy="176" rx="9" ry="15" fill="#d8b79a"/>
+  <ellipse cx="260" cy="176" rx="9" ry="15" fill="#d1af92"/>
+  <g filter="url(#soft)"><path d="M142 158 C142 106 168 78 200 78 C232 78 258 106 258 158 C258 210 242 254 200 272 C158 254 142 210 142 158 Z" fill="url(#skin)"/></g>
+  <path d="M142 214 C156 248 178 264 200 270 C222 264 244 248 258 214 C246 248 224 264 200 270 C176 264 154 248 142 214 Z" fill="#af8268" opacity="0.24"/>
+  <ellipse cx="170" cy="192" rx="22" ry="14" fill="url(#cL)"/><ellipse cx="228" cy="192" rx="22" ry="14" fill="url(#cR)"/>
+  <!-- hair medium brown wavy -->
+  <path d="M138 166 C136 122 152 82 200 74 C248 82 264 122 262 166 C258 200 260 235 255 265 L240 262 C246 232 246 200 244 170 C242 145 236 128 228 120 C220 142 206 148 198 146 C178 144 166 136 156 124 C148 136 144 150 142 175 C142 205 144 235 150 262 L135 265 C130 235 132 200 138 166 Z" fill="#5a3a28"/>
+  <path d="M156 124 C166 110 182 100 200 98 C218 100 234 110 244 124 C236 114 220 106 200 104 C180 106 164 114 156 124 Z" fill="#6a4a36" opacity="0.8"/>
+  <!-- eyebrows -->
+  <path d="M160 156 Q178 146 194 152" stroke="#5a3a28" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <path d="M206 152 Q222 146 240 156" stroke="#5a3a28" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <!-- eyes greenish -->
+  <path d="M164 178 Q178 170 192 178 Q178 184 164 178 Z" fill="#f2efec" stroke="#5a5552" stroke-width="1.2"/>
+  <circle cx="179" cy="177.5" r="4.3" fill="#6a7a5a"/><circle cx="179" cy="177.5" r="2.7" fill="#4b5a40"/>
+  <circle cx="180.7" cy="175.9" r="1.3" fill="#fff" opacity="0.9"/>
+  <path d="M208 178 Q222 170 236 178 Q222 184 208 178 Z" fill="#f2efec" stroke="#5a5552" stroke-width="1.2"/>
+  <circle cx="223" cy="177.5" r="4.3" fill="#6a7a5a"/><circle cx="223" cy="177.5" r="2.7" fill="#4b5a40"/>
+  <circle cx="224.7" cy="175.9" r="1.3" fill="#fff" opacity="0.9"/>
+  <!-- nose/mouth -->
+  <path d="M198 154 L196 172 L191 200" fill="none" stroke="#b88f78" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M191 200 Q196 206 200 207 Q205 206 209 200" fill="none" stroke="#a87d68" stroke-width="1.9" stroke-linecap="round"/>
+  <path d="M184 232 Q200 240 216 232" fill="none" stroke="#a07064" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M188 233 Q200 236 212 233" fill="#cd968d" opacity="0.35"/>
+  <path d="M164 210 Q160 196 162 184" stroke="#bf947e" stroke-width="1" fill="none" opacity="0.5"/>
+  <path d="M236 210 Q240 196 238 184" stroke="#bf947e" stroke-width="1" fill="none" opacity="0.5"/>
+  <text x="200" y="418" class="label" font-size="13" text-anchor="middle" letter-spacing="2">ARCHIVO POLICIAL</text>
+  <text x="200" y="442" class="label" font-size="18" text-anchor="middle" font-weight="700">DEL OLMO, LUCAS</text>
+  <text x="200" y="468" class="sub" font-size="12" text-anchor="middle">SOSPECHOSO — S1</text>
+</svg>

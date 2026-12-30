@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Expedientes — Generador de Casos Policiales</title>
-  <meta name="description" content="Aplicación para investigar, jugar e imprimir expedientes policiales de misterio.">
+  <meta name="description" content="Aplicacion para investigar, jugar e imprimir expedientes policiales de misterio.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -19,13 +19,13 @@
         <span class="brand-mark-inner">DP</span>
       </div>
       <div class="brand-text">
-        <p class="brand-kicker">División de Investigaciones</p>
+        <p class="brand-kicker">Division de Investigaciones</p>
         <h1 class="brand-name">EXPEDIENTES</h1>
         <p class="brand-sub">Archivo de casos criminales</p>
       </div>
     </div>
     <div class="header-actions">
-      <button class="btn btn-ghost" id="btn-catalogo" type="button" aria-pressed="true">Catálogo</button>
+      <button class="btn btn-ghost" id="btn-catalogo" type="button" aria-pressed="true">Catalogo</button>
       <button class="btn btn-ghost" id="btn-imprimir" type="button" title="Imprimir expediente actual">Imprimir</button>
       <button class="btn btn-primary" id="btn-ir-acusar" type="button">Acusar</button>
     </div>
@@ -37,8 +37,8 @@
       <div class="panel-head">
         <div>
           <p class="section-kicker">Archivo</p>
-          <h2 id="catalogo-titulo" class="section-title">Catálogo de casos</h2>
-          <p class="section-lead">Seleccioná un caso para investigar. Podés importar, exportar o validar un JSON de caso (sin backend, todo en tu navegador).</p>
+          <h2 id="catalogo-titulo" class="section-title">Catalogo de casos</h2>
+          <p class="section-lead">Selecciona un caso para investigar. Podes importar, exportar o validar un JSON de caso (sin backend, todo en tu navegador).</p>
         </div>
       </div>
 
@@ -49,7 +49,7 @@
       <div class="gestion-grid">
         <div class="gestion-card">
           <h3 class="gestion-title"><span class="gestion-icon" aria-hidden="true">&#128194;</span> Importar caso (JSON)</h3>
-          <p class="gestion-text">Cargá un archivo o pegá el JSON. Se valida la estructura mínima (RN-06) antes de guardar.</p>
+          <p class="gestion-text">Carga un archivo o pega el JSON. Se valida la estructura minima (RN-06) antes de guardar.</p>
           <div class="field">
             <label class="field-label" for="import-file">Archivo JSON</label>
             <input class="field-input" id="import-file" type="file" accept=".json,application/json">
@@ -66,29 +66,29 @@
         </div>
 
         <div class="gestion-card">
-          <h3 class="gestion-title"><span class="gestion-icon" aria-hidden="true">&#128220;</span> Plantilla de generación (RN-08)</h3>
-          <p class="gestion-text">Para generar casos con IA fuera de la app, usá este prompt de dos fases. Luego importá el JSON resultante.</p>
+          <h3 class="gestion-title"><span class="gestion-icon" aria-hidden="true">&#128220;</span> Plantilla de generacion (RN-08)</h3>
+          <p class="gestion-text">Para generar casos con IA fuera de la app, usa este prompt de dos fases. Luego importa el JSON resultante.</p>
           <details class="prompt-details">
             <summary class="prompt-summary">Ver plantilla de prompt (2 fases)</summary>
             <div class="prompt-block" id="prompt-template">
-<pre class="prompt-pre">FASE 1 — DISEÑO LÓGICO INTERNO (no mostrar al jugador)
+<pre class="prompt-pre">FASE 1 — DISENO LOGICO INTERNO (no mostrar al jugador)
 Define en privado:
-- Culpable (uno solo), móvil real, método y acceso/oportunidad.
+- Culpable (uno solo), movil real, metodo y acceso/oportunidad.
 - Coartada real de cada inocente y su mentira/secreto menor (no ligada al crimen).
-- Línea de tiempo completa y coherente (hora por hora).
-- Lista de pistas físicas/documentales que prueban al culpable y lista de pistas que descartan a cada inocente.
-- Verifica: ningún inocente es "culpable obvio"; cada inocente tiene motivo, oportunidad verificable y secreto menor.
+- Linea de tiempo completa y coherente (hora por hora).
+- Lista de pistas fisicas/documentales que prueban al culpable y lista de pistas que descartan a cada inocente.
+- Verifica: ningun inocente es "culpable obvio"; cada inocente tiene motivo, oportunidad verificable y secreto menor.
 
-FASE 2 — REDACCIÓN DEL EXPEDIENTE PÚBLICO
-Redacta el caso como investigador objetivo que NO resolvió el caso.
+FASE 2 — REDACCION DEL EXPEDIENTE PUBLICO
+Redacta el caso como investigador objetivo que NO resolvio el caso.
 Reglas innegociables:
-- No señalar ni insinuar al culpable (sin adjetivos acusatorios, sin énfasis delator).
+- No senalar ni insinuar al culpable (sin adjetivos acusatorios, sin enfasis delator).
 - Todos los sospechosos con perfil equilibrado (motivo, oportunidad/coartada verificable, secreto/mentira menor).
-- 100% de la información para resolver debe estar dentro del expediente (sin datos externos).
+- 100% de la informacion para resolver debe estar dentro del expediente (sin datos externos).
 - Contradicciones solo si son mentiras intencionales y existe evidencia que las demuestre.
 - Incluir TODOS los bloques: caratula, victima, escenaCrimen, sospechosos (3-5), evidencias, lineaTiempo, resolucion (separada).
 
-Entrega: un único JSON con esta estructura:
+Entrega: un unico JSON con esta estructura:
 {
   "id":"slug-unico",
   "caratula": {"codigo","titulo","locacion","fechaHoraHecho","fechaReporte","unidad","resumenPolicial"},
@@ -107,25 +107,25 @@ Usa fotos como rutas/URLs (ej. "assets/foto.jpg"). IDs de sospechosos: s1..sN. I
           </details>
 
           <div class="audit-box">
-            <p class="audit-title">Checklist de auditoría (RN-09)</p>
+            <p class="audit-title">Checklist de auditoria (RN-09)</p>
             <ul class="audit-list">
               <li><label><input type="checkbox" class="audit-check"> Ninguna pista delata al culpable.</label></li>
               <li><label><input type="checkbox" class="audit-check"> Hay pruebas para descartar a cada inocente.</label></li>
-              <li><label><input type="checkbox" class="audit-check"> La resolución solo usa hechos del expediente.</label></li>
-              <li><label><input type="checkbox" class="audit-check"> Línea de tiempo coherente (RN-07).</label></li>
+              <li><label><input type="checkbox" class="audit-check"> La resolucion solo usa hechos del expediente.</label></li>
+              <li><label><input type="checkbox" class="audit-check"> Linea de tiempo coherente (RN-07).</label></li>
             </ul>
-            <p class="audit-note">La app valida estructura; esta auditoría narrativa es responsabilidad del creador.</p>
+            <p class="audit-note">La app valida estructura; esta auditoria narrativa es responsabilidad del creador.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- EXPEDIENTE (visible en pantalla e impresión) -->
+    <!-- EXPEDIENTE (visible en pantalla e impresion) -->
     <section class="panel panel-expediente" id="panel-expediente" aria-labelledby="expediente-titulo">
       <div class="expediente-empty no-print" id="expediente-empty">
         <div class="empty-stamp">SIN CASO SELECCIONADO</div>
-        <p>Elegí un caso del catálogo para abrir el expediente.</p>
-        <button class="btn btn-primary" id="btn-ir-catalogo-empty" type="button">Ir al catálogo</button>
+        <p>Elegi un caso del catalogo para abrir el expediente.</p>
+        <button class="btn btn-primary" id="btn-ir-catalogo-empty" type="button">Ir al catalogo</button>
       </div>
 
       <div class="expediente" id="expediente-contenido" hidden>
@@ -133,17 +133,17 @@ Usa fotos como rutas/URLs (ej. "assets/foto.jpg"). IDs de sospechosos: s1..sN. I
         <div class="dossier-cover doc-section" id="sec-caratula">
           <div class="cover-top">
             <div class="cover-agency">
-              <p class="cover-agency-name">DEPARTAMENTO DE POLICÍA</p>
-              <p class="cover-agency-sub">División de Investigaciones Criminales</p>
+              <p class="cover-agency-name">DEPARTAMENTO DE POLICIA</p>
+              <p class="cover-agency-sub">Division de Investigaciones Criminales</p>
             </div>
             <div class="cover-stamp" aria-label="Confidencial">CONFIDENCIAL</div>
           </div>
           <div class="cover-body">
-            <p class="cover-label">EXPEDIENTE DE INVESTIGACIÓN</p>
+            <p class="cover-label">EXPEDIENTE DE INVESTIGACION</p>
             <h2 class="cover-title" id="expediente-titulo"><span id="caso-titulo"></span></h2>
             <div class="cover-meta">
-              <div class="meta-item"><span class="meta-label">Código</span><span class="meta-value" id="caso-codigo"></span></div>
-              <div class="meta-item"><span class="meta-label">Locación</span><span class="meta-value" id="caso-locacion"></span></div>
+              <div class="meta-item"><span class="meta-label">Codigo</span><span class="meta-value" id="caso-codigo"></span></div>
+              <div class="meta-item"><span class="meta-label">Locacion</span><span class="meta-value" id="caso-locacion"></span></div>
               <div class="meta-item"><span class="meta-label">Fecha/Hora estimada</span><span class="meta-value" id="caso-fecha"></span></div>
               <div class="meta-item"><span class="meta-label">Fecha de reporte</span><span class="meta-value" id="caso-reporte"></span></div>
               <div class="meta-item"><span class="meta-label">Unidad</span><span class="meta-value" id="caso-unidad"></span></div>
@@ -163,21 +163,21 @@ Usa fotos como rutas/URLs (ej. "assets/foto.jpg"). IDs de sospechosos: s1..sN. I
         <section class="doc-section" id="sec-victima" aria-labelledby="victima-titulo">
           <div class="section-band">
             <span class="band-num">01</span>
-            <h3 class="band-title" id="victima-titulo">Perfil de la víctima</h3>
+            <h3 class="band-title" id="victima-titulo">Perfil de la victima</h3>
           </div>
           <div class="victima-layout">
             <figure class="photo-card photo-card-victim">
               <div class="photo-frame">
-                <img id="victima-foto" src="" alt="Foto de la víctima" class="photo-img" loading="lazy">
+                <img id="victima-foto" src="" alt="Foto de la victima" class="photo-img" loading="lazy">
               </div>
-              <figcaption class="photo-caption" id="victima-foto-caption">Víctima</figcaption>
+              <figcaption class="photo-caption" id="victima-foto-caption">Victima</figcaption>
             </figure>
             <div class="victima-datos">
               <dl class="data-list">
                 <div class="data-row"><dt>Nombre</dt><dd id="victima-nombre"></dd></div>
                 <div class="data-row"><dt>Edad</dt><dd id="victima-edad"></dd></div>
-                <div class="data-row"><dt>Ocupación</dt><dd id="victima-ocupacion"></dd></div>
-                <div class="data-row"><dt>Descripción</dt><dd id="victima-descripcion"></dd></div>
+                <div class="data-row"><dt>Ocupacion</dt><dd id="victima-ocupacion"></dd></div>
+                <div class="data-row"><dt>Descripcion</dt><dd id="victima-descripcion"></dd></div>
               </dl>
               <div class="text-block">
                 <p class="text-block-label">Contexto</p>
@@ -230,7 +230,7 @@ Usa fotos como rutas/URLs (ej. "assets/foto.jpg"). IDs de sospechosos: s1..sN. I
             <span class="band-num">03</span>
             <h3 class="band-title" id="sospechosos-titulo">Sospechosos / Declaraciones</h3>
           </div>
-          <p class="section-note no-print">Cada ficha incluye perfil y declaración escrita. No hay interrogatorios adicionales.</p>
+          <p class="section-note no-print">Cada ficha incluye perfil y declaracion escrita. No hay interrogatorios adicionales.</p>
           <div class="sospechosos-grid" id="sospechosos-grid">
             <!-- renderizado por JS -->
           </div>
@@ -251,9 +251,9 @@ Usa fotos como rutas/URLs (ej. "assets/foto.jpg"). IDs de sospechosos: s1..sN. I
         <section class="doc-section" id="sec-timeline" aria-labelledby="timeline-titulo">
           <div class="section-band">
             <span class="band-num">05</span>
-            <h3 class="band-title" id="timeline-titulo">Línea de tiempo consolidada</h3>
+            <h3 class="band-title" id="timeline-titulo">Linea de tiempo consolidada</h3>
           </div>
-          <p class="section-note">Cronología reconstruida a partir de registros, declaraciones y documentos del expediente.</p>
+          <p class="section-note">Cronologia reconstruida a partir de registros, declaraciones y documentos del expediente.</p>
           <div class="timeline" id="timeline-list">
             <!-- renderizado por JS -->
           </div>
@@ -261,7 +261,7 @@ Usa fotos como rutas/URLs (ej. "assets/foto.jpg"). IDs de sospechosos: s1..sN. I
 
         <div class="expediente-footer-print">
           <span id="footer-codigo"></span>
-          <span>Fin del expediente — La resolución permanece sellada hasta la acusación formal.</span>
+          <span>Fin del expediente — La resolucion permanece sellada hasta la acusacion formal.</span>
         </div>
       </div>
     </section>
@@ -271,8 +271,8 @@ Usa fotos como rutas/URLs (ej. "assets/foto.jpg"). IDs de sospechosos: s1..sN. I
       <div class="panel-head">
         <div>
           <p class="section-kicker">Cierre del caso</p>
-          <h2 id="acusacion-titulo" class="section-title">Acusación formal</h2>
-          <p class="section-lead">Para abrir el sobre de resolución, el grupo debe formalizar su hipótesis. Toda la información necesaria ya está en el expediente (RN-03).</p>
+          <h2 id="acusacion-titulo" class="section-title">Acusacion formal</h2>
+          <p class="section-lead">Para abrir el sobre de resolucion, el grupo debe formalizar su hipotesis. Toda la informacion necesaria ya esta en el expediente (RN-03).</p>
         </div>
       </div>
 
@@ -285,8 +285,8 @@ Usa fotos como rutas/URLs (ej. "assets/foto.jpg"). IDs de sospechosos: s1..sN. I
             </select>
           </div>
           <div class="field">
-            <label class="field-label" for="acusacion-motivo">Motivo (hipótesis) <span class="req">*</span></label>
-            <input class="field-input" id="acusacion-motivo" type="text" placeholder="Ej: conflicto laboral / económico / personal" required maxlength="180">
+            <label class="field-label" for="acusacion-motivo">Motivo (hipotesis) <span class="req">*</span></label>
+            <input class="field-input" id="acusacion-motivo" type="text" placeholder="Ej: conflicto laboral / economico / personal" required maxlength="180">
           </div>
           <div class="field">
             <label class="field-label" for="acusacion-prueba">Prueba principal <span class="req">*</span></label>
@@ -296,11 +296,11 @@ Usa fotos como rutas/URLs (ej. "assets/foto.jpg"). IDs de sospechosos: s1..sN. I
           </div>
           <div class="field">
             <label class="field-label" for="acusacion-nota">Nota del grupo (opcional)</label>
-            <textarea class="field-input field-textarea" id="acusacion-nota" rows="3" placeholder="Breve justificación de la acusación..." maxlength="600"></textarea>
+            <textarea class="field-input field-textarea" id="acusacion-nota" rows="3" placeholder="Breve justificacion de la acusacion..." maxlength="600"></textarea>
           </div>
-          <p class="form-hint">* Campos obligatorios. La resolución se revelará al confirmar.</p>
+          <p class="form-hint">* Campos obligatorios. La resolucion se revelara al confirmar.</p>
           <div class="btn-row">
-            <button class="btn btn-primary" id="btn-acusar" type="submit">Sellar acusación y abrir resolución</button>
+            <button class="btn btn-primary" id="btn-acusar" type="submit">Sellar acusacion y abrir resolucion</button>
             <button class="btn btn-ghost" id="btn-reiniciar-acusacion" type="button">Reiniciar</button>
           </div>
           <div id="acusacion-feedback" class="feedback" aria-live="polite"></div>
@@ -310,13 +310,13 @@ Usa fotos como rutas/URLs (ej. "assets/foto.jpg"). IDs de sospechosos: s1..sN. I
           <div class="sobre-sealed" id="sobre-sealed">
             <div class="sobre-sello">
               <div class="sobre-sello-inner">
-                <span class="sobre-sello-top">RESOLUCIÓN</span>
+                <span class="sobre-sello-top">RESOLUCION</span>
                 <span class="sobre-sello-mid">CONFIDENCIAL</span>
                 <span class="sobre-sello-bot">SELLADA</span>
               </div>
             </div>
-            <p class="sobre-sealed-title">Sobre de resolución</p>
-            <p class="sobre-sealed-text">Este sobre permanece cerrado hasta que el grupo registre una acusación formal (sospechoso, motivo y prueba principal).</p>
+            <p class="sobre-sealed-title">Sobre de resolucion</p>
+            <p class="sobre-sealed-text">Este sobre permanece cerrado hasta que el grupo registre una acusacion formal (sospechoso, motivo y prueba principal).</p>
             <div class="sobre-sealed-meta">
               <span class="tag">RN-04</span>
               <span class="tag">Aislado del expediente</span>
@@ -330,23 +330,23 @@ Usa fotos como rutas/URLs (ej. "assets/foto.jpg"). IDs de sospechosos: s1..sN. I
             </div>
 
             <div class="resolucion-bloque">
-              <p class="resolucion-label">Acusación del grupo</p>
+              <p class="resolucion-label">Acusacion del grupo</p>
               <div class="resolucion-card resolucion-card-grupo" id="resolucion-grupo"></div>
             </div>
 
             <div class="resolucion-bloque">
-              <p class="resolucion-label">Resolución oficial</p>
+              <p class="resolucion-label">Resolucion oficial</p>
               <div class="resolucion-card" id="resolucion-oficial">
                 <dl class="data-list">
                   <div class="data-row"><dt>Culpable</dt><dd id="res-culpable" class="res-culpable-name"></dd></div>
                   <div class="data-row"><dt>Motivo real</dt><dd id="res-motivo"></dd></div>
-                  <div class="data-row"><dt>Método</dt><dd id="res-metodo"></dd></div>
+                  <div class="data-row"><dt>Metodo</dt><dd id="res-metodo"></dd></div>
                 </dl>
               </div>
             </div>
 
             <div class="resolucion-bloque">
-              <p class="resolucion-label">Reconstrucción de los hechos</p>
+              <p class="resolucion-label">Reconstruccion de los hechos</p>
               <ol class="reconstruccion-list" id="res-reconstruccion"></ol>
             </div>
 
@@ -366,10 +366,11 @@ Usa fotos como rutas/URLs (ej. "assets/foto.jpg"). IDs de sospechosos: s1..sN. I
   </main>
 
   <footer class="site-footer no-print">
-    <p><span class="footer-brand">EXPEDIENTES</span> — Herramienta de investigación grupal. Sin backend; los datos se guardan en este navegador.</p>
-    <p class="footer-muted">La resolución no se imprime ni se muestra en el expediente (RN-04 / RN-05).</p>
+    <p><span class="footer-brand">EXPEDIENTES</span> — Herramienta de investigacion grupal. Sin backend; los datos se guardan en este navegador.</p>
+    <p class="footer-muted">La resolucion no se imprime ni se muestra en el expediente (RN-04 / RN-05).</p>
   </footer>
 
+  <script src="data/casos.js"></script>
   <script src="data/caso-ejemplo.js"></script>
   <script src="app.js"></script>
 </body>

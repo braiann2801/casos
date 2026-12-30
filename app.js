@@ -1,12 +1,12 @@
 /**
- * EXPEDIENTES - App de investigación policial
+ * EXPEDIENTES - App de investigacion policial
  * Frontend-only (RN-10). Sin backend. localStorage + JSON.
  *
- * Reglas críticas respetadas:
- * - RN-04: la resolución nunca se renderiza en el expediente ni en impresión; vive aislada.
- * - RN-05: la impresión usa el mismo contenido visible del expediente (sin controles/resolución).
- * - RN-06: validación estricta de estructura antes de guardar/renderizar.
- * - RN-11/RN-12: acusación formal requerida; feedback completo al revelar.
+ * Reglas criticas respetadas:
+ * - RN-04: la resolucion nunca se renderiza en el expediente ni en impresion; vive aislada.
+ * - RN-05: la impresion usa el mismo contenido visible del expediente (sin controles/resolucion).
+ * - RN-06: validacion estricta de estructura antes de guardar/renderizar.
+ * - RN-11/RN-12: acusacion formal requerida; feedback completo al revelar.
  */
 (() => {
   'use strict';
@@ -68,7 +68,7 @@
     el.innerHTML = '';
   }
 
-  // ---------- validación (RN-06, estructura) ----------
+  // ---------- validacion (RN-06, estructura) ----------
   function validateCase(data) {
     const errors = [];
     if (!data || typeof data !== 'object' || Array.isArray(data)) {
@@ -94,7 +94,7 @@
         if (!isNonEmptyString(vic[k])) errors.push('victima.' + k + ' es obligatorio.');
       });
       if (typeof vic.edad !== 'number' || !Number.isFinite(vic.edad) || vic.edad <= 0) {
-        errors.push('victima.edad debe ser un número válido.');
+        errors.push('victima.edad debe ser un numero valido.');
       }
       if (!isStringArray(vic.pertenencias)) errors.push('victima.pertenencias debe ser un array de textos.');
     }
@@ -123,7 +123,7 @@
         ['id', 'nombre', 'ocupacion', 'relacionVictima', 'foto', 'perfil', 'motivo', 'oportunidad', 'secreto', 'declaracion'].forEach((k) => {
           if (!isNonEmptyString(s[k])) errors.push(p + '.' + k + ' es obligatorio.');
         });
-        if (typeof s.edad !== 'number' || !Number.isFinite(s.edad) || s.edad <= 0) errors.push(p + '.edad debe ser un número válido.');
+        if (typeof s.edad !== 'number' || !Number.isFinite(s.edad) || s.edad <= 0) errors.push(p + '.edad debe ser un numero valido.');
         if (isNonEmptyString(s.id)) {
           if (seen.has(s.id)) errors.push('ID de sospechoso duplicado: ' + s.id);
           seen.add(s.id);
@@ -151,7 +151,7 @@
       });
     }
 
-    // linea de tiempo (estructura mínima)
+    // linea de tiempo (estructura minima)
     const tl = data.lineaTiempo;
     if (!Array.isArray(tl) || tl.length === 0) {
       errors.push('Falta el bloque "lineaTiempo" (array con al menos 1 evento).');
@@ -182,10 +182,10 @@
       if (!isStringArray(res.distractores)) {
         errors.push('resolucion.distractores debe ser un array de textos.');
       }
-      // coherencia referencial básica
+      // coherencia referencial basica
       if (Array.isArray(sos) && isNonEmptyString(res.culpableId)) {
         const found = sos.find((s) => s && s.id === res.culpableId);
-        if (!found) errors.push('resolucion.culpableId no coincide con ningún sospechoso.');
+        if (!found) errors.push('resolucion.culpableId no coincide con ningun sospechoso.');
         else if (isNonEmptyString(res.culpableNombre) && found.nombre !== res.culpableNombre) {
           errors.push('resolucion.culpableNombre no coincide con el sospechoso indicado.');
         }
@@ -244,11 +244,11 @@
     saveCatalog();
   }
 
-  // ---------- render catálogo ----------
+  // ---------- render catalogo ----------
   function renderCatalog() {
     const wrap = document.getElementById('catalogo-lista');
     if (!state.casos.length) {
-      wrap.innerHTML = '<div class="case-card"><p class="case-meta">No hay casos cargados. Importá un JSON o cargá el caso de ejemplo.</p><div class="case-actions"><button class="btn btn-primary" id="btn-cargar-ejemplo" type="button">Cargar caso de ejemplo</button></div></div>';
+      wrap.innerHTML = '<div class="case-card"><p class="case-meta">No hay casos cargados. Importa un JSON o carga el caso de ejemplo.</p><div class="case-actions"><button class="btn btn-primary" id="btn-cargar-ejemplo" type="button">Cargar caso de ejemplo</button></div></div>';
       const btn = document.getElementById('btn-cargar-ejemplo');
       if (btn) btn.addEventListener('click', loadExampleCase);
       return;
@@ -261,12 +261,12 @@
       return `
         <article class="case-card ${active ? 'is-active' : ''}" data-case-id="${esc(c.id)}">
           <div class="case-card-top">
-            <span class="case-code">${esc(car.codigo || 'Sin código')}</span>
+            <span class="case-code">${esc(car.codigo || 'Sin codigo')}</span>
             <span class="case-badge ${active ? 'active' : ''}">${active ? 'Abierto' : (resuelto ? 'Resuelto' : 'Disponible')}</span>
           </div>
-          <h3 class="case-title">${esc(car.titulo || 'Caso sin título')}</h3>
+          <h3 class="case-title">${esc(car.titulo || 'Caso sin titulo')}</h3>
           <div class="case-meta">
-            <span><strong>Locación:</strong> ${esc(car.locacion || '-')}</span>
+            <span><strong>Locacion:</strong> ${esc(car.locacion || '-')}</span>
             <span><strong>Fecha:</strong> ${esc(car.fechaHoraHecho || '-')}</span>
             <span><strong>Sospechosos:</strong> ${asArray(c.sospechosos).length} · <strong>Evidencias:</strong> ${asArray(c.evidencias).length}</span>
           </div>
@@ -292,7 +292,7 @@
   function confirmDelete(id) {
     const c = state.casos.find((x) => x.id === id);
     const name = c && c.caratula ? c.caratula.titulo : id;
-    if (window.confirm('¿Eliminar el caso "' + name + '" de este navegador? Esta acción no se puede deshacer.')) {
+    if (window.confirm('Eliminar el caso "' + name + '" de este navegador? Esta accion no se puede deshacer.')) {
       removeCase(id);
       renderCatalog();
       renderCase();
@@ -313,7 +313,7 @@
     URL.revokeObjectURL(url);
   }
 
-  // ---------- render expediente (RN-04: NO resolución) ----------
+  // ---------- render expediente (RN-04: NO resolucion) ----------
   function renderCase() {
     const c = getActiveCase();
     const empty = document.getElementById('expediente-empty');
@@ -344,9 +344,9 @@
     // victima
     const v = c.victima;
     setImg('victima-foto', v.foto, 'Foto de ' + v.nombre);
-    setText('victima-foto-caption', 'Víctima: ' + v.nombre);
+    setText('victima-foto-caption', 'Victima: ' + v.nombre);
     setText('victima-nombre', v.nombre);
-    setText('victima-edad', String(v.edad) + ' años');
+    setText('victima-edad', String(v.edad) + ' anos');
     setText('victima-ocupacion', v.ocupacion);
     setText('victima-descripcion', v.descripcionFisica);
     setText('victima-contexto', v.contexto);
@@ -370,7 +370,7 @@
     // timeline
     renderTimeline(asArray(c.lineaTiempo));
 
-    // acusacion (no muestra resolución salvo que ya esté resuelto en esta sesión)
+    // acusacion (no muestra resolucion salvo que ya este resuelto en esta sesion)
     syncAccusationUI(c);
   }
 
@@ -417,17 +417,17 @@
           <div>
             <p class="suspect-id">Sospechoso ${esc(s.id.toUpperCase())}</p>
             <h4 class="suspect-name">${esc(s.nombre)}</h4>
-            <p class="suspect-role">${esc(s.ocupacion)} · ${esc(String(s.edad))} años</p>
+            <p class="suspect-role">${esc(s.ocupacion)} · ${esc(String(s.edad))} anos</p>
           </div>
         </div>
         <div class="suspect-meta">
           <dl class="data-list">
-            <div class="data-row"><dt>Relación con la víctima</dt><dd>${esc(s.relacionVictima)}</dd></div>
+            <div class="data-row"><dt>Relacion con la victima</dt><dd>${esc(s.relacionVictima)}</dd></div>
             <div class="data-row"><dt>Perfil</dt><dd>${esc(s.perfil)}</dd></div>
           </dl>
         </div>
         <div class="declaracion">
-          <p class="declaracion-label">Declaración escrita</p>
+          <p class="declaracion-label">Declaracion escrita</p>
           <p class="declaracion-text">${esc(s.declaracion)}</p>
         </div>
       </article>`).join('');
@@ -469,7 +469,7 @@
       </div>`).join('');
   }
 
-  // ---------- acusación / resolución (RN-04, RN-11, RN-12) ----------
+  // ---------- acusacion / resolucion (RN-04, RN-11, RN-12) ----------
   function syncAccusationUI(caso) {
     const selSos = document.getElementById('acusacion-sospechoso');
     const selPrueba = document.getElementById('acusacion-prueba');
@@ -558,7 +558,7 @@
     clearFeedback(feedback);
 
     if (!caso) {
-      showFeedback(feedback, 'error', 'Seleccioná un caso antes de acusar.');
+      showFeedback(feedback, 'error', 'Selecciona un caso antes de acusar.');
       return;
     }
 
@@ -568,11 +568,11 @@
     const nota = document.getElementById('acusacion-nota').value.trim();
 
     const errors = [];
-    if (!sospechosoId) errors.push('Seleccioná un sospechoso.');
-    if (!motivo) errors.push('Ingresá el motivo (hipótesis).');
-    if (!pruebaId) errors.push('Seleccioná la prueba principal.');
+    if (!sospechosoId) errors.push('Selecciona un sospechoso.');
+    if (!motivo) errors.push('Ingresa el motivo (hipotesis).');
+    if (!pruebaId) errors.push('Selecciona la prueba principal.');
     if (errors.length) {
-      showFeedback(feedback, 'error', 'Completá la acusación formal para abrir la resolución.', errors);
+      showFeedback(feedback, 'error', 'Completa la acusacion formal para abrir la resolucion.', errors);
       return;
     }
 
@@ -591,11 +591,11 @@
     state.resueltoPorCaso[caso.id] = payload;
     saveCatalog();
     revealResolution(caso, payload, true);
-    showFeedback(feedback, 'success', 'Acusación registrada. La resolución fue revelada.');
+    showFeedback(feedback, 'success', 'Acusacion registrada. La resolucion fue revelada.');
   }
 
   function revealResolution(caso, payload, scrollIntoView) {
-    // RN-04: solo se revela aquí, dentro del panel de resolución (no-print / no expediente)
+    // RN-04: solo se revela aqui, dentro del panel de resolucion (no-print / no expediente)
     const res = caso.resolucion;
     const correcto = payload.sospechosoId === res.culpableId;
 
@@ -607,14 +607,14 @@
     const banner = document.getElementById('resultado-banner');
     banner.className = 'resultado-banner ' + (correcto ? 'acierto' : 'fallo');
     banner.innerHTML = correcto
-      ? '<span class="resultado-label">CASO RESUELTO</span><p class="resultado-text">La acusación del grupo coincide con la resolución del expediente. Revisen la reconstrucción para confirmar la cadena de deducción.</p>'
-      : '<span class="resultado-label">ACUSACIÓN INCORRECTA</span><p class="resultado-text">La acusación no coincide con el culpable real. Revisen la reconstrucción para ver qué pistas apuntaban a la resolución y cuáles eran distractores.</p>';
+      ? '<span class="resultado-label">CASO RESUELTO</span><p class="resultado-text">La acusacion del grupo coincide con la resolucion del expediente. Revisen la reconstruccion para confirmar la cadena de deduccion.</p>'
+      : '<span class="resultado-label">ACUSACION INCORRECTA</span><p class="resultado-text">La acusacion no coincide con el culpable real. Revisen la reconstruccion para ver que pistas apuntaban a la resolucion y cuales eran distractores.</p>';
 
     // grupo
     const grupo = document.getElementById('resolucion-grupo');
     grupo.innerHTML =
       '<p><strong>Sospechoso acusado:</strong> ' + esc(payload.sospechosoNombre) + '</p>' +
-      '<p><strong>Motivo (hipótesis):</strong> ' + esc(payload.motivo) + '</p>' +
+      '<p><strong>Motivo (hipotesis):</strong> ' + esc(payload.motivo) + '</p>' +
       '<p><strong>Prueba principal:</strong> ' + esc(payload.pruebaId) + ' — ' + esc(payload.pruebaTitulo) + '</p>' +
       (payload.nota ? '<p><strong>Nota del grupo:</strong> ' + esc(payload.nota) + '</p>' : '');
 
@@ -648,7 +648,7 @@
   function resetAccusation() {
     const caso = getActiveCase();
     if (!caso) return;
-    if (!window.confirm('¿Reiniciar la acusación y volver a sellar la resolución para este caso?')) return;
+    if (!window.confirm('Reiniciar la acusacion y volver a sellar la resolucion para este caso?')) return;
     delete state.resueltoPorCaso[caso.id];
     saveCatalog();
     document.getElementById('acusacion-form').reset();
@@ -672,7 +672,7 @@
 
     const file = fileInput.files && fileInput.files[0];
     if (!file) {
-      showFeedback(feedback, 'error', 'Seleccioná un archivo JSON o pegá el contenido del caso.');
+      showFeedback(feedback, 'error', 'Selecciona un archivo JSON o pega el contenido del caso.');
       return;
     }
     const reader = new FileReader();
@@ -686,7 +686,7 @@
     try {
       data = JSON.parse(text);
     } catch (e) {
-      showFeedback(feedback, 'error', 'El JSON no es válido.', [String(e.message || e)]);
+      showFeedback(feedback, 'error', 'El JSON no es valido.', [String(e.message || e)]);
       return;
     }
 
@@ -701,7 +701,7 @@
 
     const result = validateCase(data);
     if (!result.ok) {
-      showFeedback(feedback, 'error', 'El caso no pasó la validación estructural (RN-06). Corregí estos puntos:', result.errors);
+      showFeedback(feedback, 'error', 'El caso no paso la validacion estructural (RN-06). Corregi estos puntos:', result.errors);
       return;
     }
 
@@ -710,33 +710,23 @@
     renderCase();
     if (textArea) textArea.value = '';
     if (fileInput) fileInput.value = '';
-    showFeedback(feedback, 'success', 'Caso importado y guardado en el catálogo local: ' + (data.caratula.titulo || data.id) + '.');
+    showFeedback(feedback, 'success', 'Caso importado y guardado en el catalogo local: ' + (data.caratula.titulo || data.id) + '.');
   }
 
   async function loadExampleCase() {
     const feedback = document.getElementById('import-feedback');
-    try {
-      let data = null;
-      // Primero: caso embebido (funciona incluso abriendo con doble clic file://)
-      if (window.CASO_EJEMPLO && typeof window.CASO_EJEMPLO === 'object') {
-        data = JSON.parse(JSON.stringify(window.CASO_EJEMPLO));
-      } else {
-        const res = await fetch('data/caso-ejemplo.json', { cache: 'no-store' });
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        data = await res.json();
-      }
-      const result = validateCase(data);
-      if (!result.ok) {
-        showFeedback(feedback, 'error', 'El caso de ejemplo no pasó la validación.', result.errors);
-        return;
-      }
-      upsertCase(data);
-      renderCatalog();
-      renderCase();
-      showFeedback(feedback, 'success', 'Caso de ejemplo cargado: ' + data.caratula.titulo + '.');
-      openCase(data.id);
-    } catch (err) {
-      showFeedback(feedback, 'error', 'No se pudo cargar el caso de ejemplo. Si abriste el archivo con doble clic (file://), usá "Importar JSON" pegando el contenido de data/caso-ejemplo.json.', [String(err.message || err)]);
+    const before = state.casos.length;
+    mergeBundledCases();
+    renderCatalog();
+    renderCase();
+    const added = state.casos.length - before;
+    if (added > 0) {
+      showFeedback(feedback, 'success', 'Casos incluidos cargados: ' + added + '.');
+      if (state.casos.length) openCase(state.casos[0].id);
+    } else if (state.casos.length) {
+      showFeedback(feedback, 'success', 'Los casos incluidos ya estaban en el catalogo.');
+    } else {
+      showFeedback(feedback, 'error', 'No se pudieron cargar los casos incluidos. Usa "Importar JSON" con un archivo de /data.');
     }
   }
 
@@ -756,7 +746,7 @@
       document.body.appendChild(ta);
       ta.select();
       try { document.execCommand('copy'); showFeedback(feedback, 'success', 'Plantilla copiada al portapapeles.'); }
-      catch (e) { showFeedback(feedback, 'error', 'No se pudo copiar automáticamente. Seleccioná y copiá manualmente.'); }
+      catch (e) { showFeedback(feedback, 'error', 'No se pudo copiar automaticamente. Selecciona y copia manualmente.'); }
       ta.remove();
     }
   }
@@ -788,10 +778,10 @@
   function printCase() {
     const c = getActiveCase();
     if (!c) {
-      window.alert('Abrí un caso antes de imprimir.');
+      window.alert('Abri un caso antes de imprimir.');
       return;
     }
-    // RN-05: impresión imprime el expediente (CSS oculta resolución/controles)
+    // RN-05: impresion imprime el expediente (CSS oculta resolucion/controles)
     window.print();
   }
 
@@ -824,31 +814,48 @@
   }
 
   // ---------- init ----------
+  function getBundledCases() {
+    if (Array.isArray(window.CASOS_INCLUIDOS)) return window.CASOS_INCLUIDOS;
+    if (window.CASO_EJEMPLO && typeof window.CASO_EJEMPLO === 'object') return [window.CASO_EJEMPLO];
+    return [];
+  }
+
+  function mergeBundledCases() {
+    const bundled = getBundledCases();
+    let added = 0;
+    bundled.forEach((raw) => {
+      try {
+        const data = JSON.parse(JSON.stringify(raw));
+        const result = validateCase(data);
+        if (!result.ok) return;
+        const exists = state.casos.some((c) => c.id === data.id);
+        if (!exists) { state.casos.push(data); added++; }
+      } catch (_) { /* ignorar caso invalido */ }
+    });
+    if (added > 0) saveCatalog();
+    return added;
+  }
+
   async function init() {
     bindUI();
     loadCatalog();
-    renderCatalog();
 
-    // Si no hay casos, cargar el ejemplo embebido (funciona también en file://)
+    // Cargar casos incluidos (embebidos para file://). No pisa casos ya guardados por el usuario.
+    mergeBundledCases();
+
+    // Fallback: si no hay embebidos, intentar fetch del ejemplo
     if (!state.casos.length) {
       try {
-        let data = null;
-        if (window.CASO_EJEMPLO && typeof window.CASO_EJEMPLO === 'object') {
-          data = JSON.parse(JSON.stringify(window.CASO_EJEMPLO));
-        } else {
-          const res = await fetch('data/caso-ejemplo.json', { cache: 'no-store' });
-          if (res.ok) data = await res.json();
-        }
-        if (data) {
+        const res = await fetch('data/caso-ejemplo.json', { cache: 'no-store' });
+        if (res.ok) {
+          const data = await res.json();
           const result = validateCase(data);
-          if (result.ok) {
-            upsertCase(data);
-          }
+          if (result.ok) { state.casos.push(data); saveCatalog(); }
         }
-      } catch (_) { /* se muestra botón de carga manual */ }
+      } catch (_) { /* se muestra boton de carga manual */ }
     }
 
-    // asegurar caso activo válido
+    // asegurar caso activo valido
     if (state.activoId && !state.casos.some((c) => c.id === state.activoId)) {
       state.activoId = state.casos.length ? state.casos[0].id : null;
       saveCatalog();

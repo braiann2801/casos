@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "casos": [
+    "./caso-ejemplo.json",
+    "./caso-clinica-santa-iris.json",
+    "./caso-mansion-el-olivar.json"
+  ]
+}

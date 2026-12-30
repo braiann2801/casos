@@ -1,0 +1,208 @@
+{
+  "id": "caso-mansion-el-olivar",
+  "caratula": {
+    "codigo": "EXP-2026-032-MEO",
+    "titulo": "Caida en la escalera de El Olivar",
+    "locacion": "Mansion El Olivar, Camino de los Olivos 840, hall y escalera interna (casa de 2 pisos)",
+    "fechaHoraHecho": "2026-05-14 22:20 - 22:35 (estimada)",
+    "fechaReporte": "2026-05-14 22:42",
+    "unidad": "Division de Investigaciones - Unidad de Homicidios",
+    "resumenPolicial": "El propietario Hernan Del Olmo (58) fue hallado inconsciente al pie de la escalera interna de la Mansion El Olivar durante una reunion familiar y de trabajo realizada el 14/05/2026. El personal presente dio aviso inmediato. La victima fue asistida en el lugar y se constato su fallecimiento. Se preservo la escena en planta baja y planta alta, incluyendo escalera, estudio y areas comunes. La causa preliminar se encuentra bajo estudio medico-legal. Se toman declaraciones a familiares y personal con acceso a la vivienda."
+  },
+  "victima": {
+    "nombre": "Hernan Alfredo Del Olmo",
+    "edad": 58,
+    "ocupacion": "Empresario y propietario de la mansion",
+    "foto": "assets/caso-mansion/victima.svg",
+    "descripcionFisica": "Cabello canoso peinado hacia atras, complexion media, 1,78 m.",
+    "contexto": "Organizo una cena en su casa para tratar asuntos familiares y laborales. Durante la noche tenia previsto revisar documentacion en el estudio de planta alta. Habia manifestado a allegados su intencion de ordenar asuntos pendientes de la empresa familiar.",
+    "causaPreliminar": "Traumatismo craneoencefalico grave compatible con caida por escalera. Se observan lesiones compatibles con impacto en escalones y baranda. Dictamen definitivo pendiente de autopsia.",
+    "pertenencias": [
+      "Telefono celular con pantalla quebrada",
+      "Reloj de pulsera",
+      "Llave del estudio",
+      "Billetera"
+    ]
+  },
+  "escenaCrimen": {
+    "lugar": "Escalera interna y hall de planta baja, Mansion El Olivar (vivienda de 2 pisos)",
+    "foto": "assets/caso-mansion/escena.svg",
+    "descripcionFoto": "Croquis de la mansion en dos pisos: planta baja (hall de entrada, biblioteca/escalera, bano de visitas, comedor, cocina, galeria/estar, patio interno) y planta alta (dormitorio principal, estudio/despacho, bano, pasillo/balcon interior, escalera, dormitorio de huespedes, cuarto de servicio, terraza alta). Se marca la conexion por escalera interna.",
+    "actaHallazgo": "A las 22:42 la empleada domestica Elena Lagos alerto a los presentes tras escuchar un golpe fuerte y encontrar a Hernan Del Olmo al pie de la escalera interna, en planta baja (punto A). La victima yacia en posicion lateral, con signos de traumatismo. En el borde inferior de la baranda de planta baja se observo una marca de roce reciente (punto B). En el pasillo superior, junto a la baranda de planta alta, se hallo un objeto metalico pequeno y una lapicera danada (punto C). En el comedor permanecia la mesa servida con una copa volcada (punto D). En el estudio de planta alta se encontro documentacion sobre el escritorio (punto E). La puerta principal estaba cerrada por dentro.",
+    "observaciones": [
+      "La escalera interna conecta la biblioteca/hall de planta baja con el pasillo de planta alta; es el acceso principal entre pisos.",
+      "El porton de servicio del patio interno quedo con traba manual por dentro, segun verificacion policial.",
+      "No se observaron signos de ingreso forzado por puertas o ventanas.",
+      "Se preservaron baranda, escalones, objetos y documentacion para peritaje."
+    ]
+  },
+  "sospechosos": [
+    {
+      "id": "s1",
+      "nombre": "Lucas Del Olmo",
+      "edad": 34,
+      "ocupacion": "Comerciante, hijo de la victima",
+      "relacionVictima": "Hijo; convivia temporalmente en la mansion y participaba de la empresa familiar.",
+      "foto": "assets/caso-mansion/sospechoso1.svg",
+      "perfil": "Durante la cena discutio con su padre por cuestiones laborales. Se alojaba en el dormitorio de huespedes de planta alta.",
+      "motivo": "La victima habia anunciado cambios en la administracion familiar que afectaban la participacion de Lucas en el negocio.",
+      "oportunidad": "Estaba en la casa durante toda la noche y se movio por planta alta y planta baja.",
+      "secreto": "Habia firmado un presupuesto a nombre de la empresa sin autorizacion de su padre.",
+      "declaracion": "Cene con todos en planta baja. Cerca de las 22:00 subi a la terraza alta a fumar porque estaba incomodo por la discusion. Me quede alli un rato y despues baje al pasillo cuando escuche ruido. No estuve en la escalera con mi padre."
+    },
+    {
+      "id": "s2",
+      "nombre": "Matias Quiroga",
+      "edad": 45,
+      "ocupacion": "Abogado y socio comercial",
+      "relacionVictima": "Socio comercial y asesor legal de la victima en asuntos de la empresa.",
+      "foto": "assets/caso-mansion/sospechoso2.svg",
+      "perfil": "Asistio a la cena para tratar documentacion de la sociedad. Conocia la casa y el estudio de planta alta.",
+      "motivo": "La victima planeaba revisar y modificar acuerdos de la sociedad que afectaban el rol de Matias.",
+      "oportunidad": "Estuvo presente en la mansion y tuvo acceso a espacios comunes y al estudio en la franja de la cena.",
+      "secreto": "Habia ocultado a la victima una deuda personal vinculada a movimientos de la sociedad.",
+      "declaracion": "Llegue a la casa a las 20:30 y me quede en el comedor y la galeria casi toda la noche. Subi solo un momento antes de cenar para saludar a Hernan en el pasillo, pero no volvi a planta alta. A las 22:30 estaba en planta baja hablando por telefono."
+    },
+    {
+      "id": "s3",
+      "nombre": "Elena Lagos",
+      "edad": 49,
+      "ocupacion": "Empleada domestica",
+      "relacionVictima": "Trabajaba en la mansion desde hacia varios anos; se encargaba del servicio de la casa.",
+      "foto": "assets/caso-mansion/sospechoso3.svg",
+      "perfil": "Organizo el servicio de la cena y circulaba entre cocina, comedor y cuarto de servicio.",
+      "motivo": "La victima le habia advertido que revisaria faltantes en la casa y podia prescindir de sus servicios.",
+      "oportunidad": "Se movia por ambos pisos llevando objetos y tenia acceso a habitaciones de servicio.",
+      "secreto": "Habia retirado objetos pequenos de la casa para venderlos.",
+      "declaracion": "Estuve sirviendo la cena y levantando la mesa. Subi al cuarto de servicio de planta alta cerca de las 22:25 a buscar manteles y baje por la escalera. Escuche un golpe y encontre al senor Del Olmo en planta baja. No vi a nadie empujarlo."
+    },
+    {
+      "id": "s4",
+      "nombre": "Tomas Mendez",
+      "edad": 27,
+      "ocupacion": "Ayudante de catering",
+      "relacionVictima": "Personal externo contratado para la cena; habia trabajado en otros eventos de la familia.",
+      "foto": "assets/caso-mansion/sospechoso4.svg",
+      "perfil": "Ingreso por el porton de servicio para ayudar con el montaje y retiro de catering.",
+      "motivo": "La victima se habia negado a pagar un adicional por horas extra y le habia hecho un reclamo frente a otros.",
+      "oportunidad": "Tuvo acceso a cocina, patio interno y areas de servicio durante la noche.",
+      "secreto": "Retiro bebidas del evento por el porton de servicio sin permiso.",
+      "declaracion": "Llegue a las 19:00 por el porton de servicio. Trabaje en cocina y galeria. A las 22:05 ya habia terminado de cargar las cajas y me fui por el mismo porton. No subi a planta alta."
+    }
+  ],
+  "evidencias": [
+    {
+      "id": "E-01",
+      "tipo": "Forense",
+      "titulo": "Informe medico-legal preliminar",
+      "descripcion": "Traumatismo craneoencefalico y lesiones en hombro y costillas compatibles con caida por escalera. Marcas de impacto en escalones y contusion lateral. Hora estimada del evento: 22:20 a 22:35. Se observan fibras textiles oscuras en el puno de la camisa de la victima, sin correspondencia con su propia ropa.",
+      "foto": null
+    },
+    {
+      "id": "E-02",
+      "tipo": "Fisica",
+      "titulo": "Lapicera fuente danada",
+      "descripcion": "Lapicera fuente metalica con golpe lateral hallada en el pasillo de planta alta, junto a la baranda (punto C). Presenta grabado 'M.Q.' y restos de tinta azul en el capuchon.",
+      "foto": null
+    },
+    {
+      "id": "E-03",
+      "tipo": "Digital",
+      "titulo": "Telefono celular de la victima",
+      "descripcion": "Pantalla quebrada. Registro de actividad: 22:12 llamada saliente al contacto 'Notaria Rivas' (duracion 1 min 40 s). 22:18 borrador de mensaje no enviado a 'Notaria Rivas': 'Confirmo manana 9:30 para firmar la revocacion. Llevo la copia firmada.'",
+      "foto": null
+    },
+    {
+      "id": "E-04",
+      "tipo": "Camara",
+      "titulo": "Registro de camara de porton y frente",
+      "descripcion": "19:02 ingresa Tomas Mendez por porton de servicio con cajas. 20:12 llega vehiculo de Matias Quiroga y queda estacionado en la entrada. 21:10 se observa a Matias Quiroga ingresando a pie por puerta principal (llega despues de bajarse fuera de cuadro y caminar hacia la entrada). 22:05 Tomas Mendez sale por porton de servicio con cajas; el porton queda cerrado. 22:43 llega ambulancia.",
+      "foto": null
+    },
+    {
+      "id": "E-05",
+      "tipo": "Documento",
+      "titulo": "Registro de cerradura del estudio (PA)",
+      "descripcion": "Cerradura electronica del estudio (punto E): 21:42 apertura con llave de Hernan Del Olmo. 22:11 apertura con tarjeta/llave de invitado asignada a Matias Quiroga. 22:19 cierre desde interior (manija). No se registran mas aperturas hasta la intervencion policial.",
+      "foto": null
+    },
+    {
+      "id": "E-06",
+      "tipo": "Documento",
+      "titulo": "Documento impreso en estudio",
+      "descripcion": "Sobre el escritorio del estudio (punto E) se hallo una carta impresa con fecha 14/05/2026: borrador de revocacion de poder y modificacion de acuerdo societario. El margen superior tiene una anotacion manuscrita: 'Hablar con M. antes de firmar'.",
+      "foto": null
+    },
+    {
+      "id": "E-07",
+      "tipo": "Fisica",
+      "titulo": "Gemelo monogramado",
+      "descripcion": "Gemelo metalico plateado con grabado 'M.Q.' hallado en un escalon intermedio, del lado de la baranda (entre punto B y C). El par correspondiente no fue hallado en planta baja; Matias Quiroga tenia puesto un solo gemelo al momento de la declaracion.",
+      "foto": null
+    },
+    {
+      "id": "E-08",
+      "tipo": "Testimonial",
+      "titulo": "Declaracion escrita de personal de catering",
+      "descripcion": "Sofia P., moza de catering (no sospechosa), dejo declaracion escrita antes de retirarse: 'A las 22:25 subi a la terraza alta a buscar manteles y vi a Lucas Del Olmo fumando alli. Hablamos un minuto y bajamos juntos por el pasillo hacia la escalera; eran alrededor de 22:32. En ese momento escuchamos un golpe abajo.'",
+      "foto": null
+    },
+    {
+      "id": "E-09",
+      "tipo": "Fisica",
+      "titulo": "Elementos en terraza alta",
+      "descripcion": "En cenicero de terraza alta se hallaron dos colillas recientes y un encendedor metalico con iniciales 'L.D.'. La puerta de acceso a la terraza tiene pestillo interior manual.",
+      "foto": null
+    },
+    {
+      "id": "E-10",
+      "tipo": "Documento",
+      "titulo": "Listado de llaves y accesos de la casa",
+      "descripcion": "Registro interno de la casa: Hernan Del Olmo tenia llave principal del estudio. Se emitieron llaves/tarjetas de invitado temporales para la reunion: una a Matias Quiroga (estudio/accesos), una a Elena Lagos (servicio). Lucas Del Olmo no tenia tarjeta de estudio. Tomas Mendez solo tenia acceso de porton de servicio.",
+      "foto": null
+    }
+  ],
+  "lineaTiempo": [
+    { "hora": "19:00", "evento": "Tomas Mendez ingresa por porton de servicio para el montaje de catering.", "fuente": "E-04" },
+    { "hora": "19:30", "evento": "Comienza la cena en comedor de planta baja.", "fuente": "Declaraciones" },
+    { "hora": "20:12", "evento": "Llega el vehiculo de Matias Quiroga a la entrada de la mansion.", "fuente": "E-04" },
+    { "hora": "20:30 (declarado)", "evento": "Matias Quiroga declara haber llegado a la casa a esta hora; el registro de camara muestra ingreso a pie a las 21:10.", "fuente": "Declaracion S2 / E-04" },
+    { "hora": "21:10", "evento": "Camara de frente registra ingreso de Matias Quiroga por puerta principal.", "fuente": "E-04" },
+    { "hora": "21:42", "evento": "La cerradura del estudio de planta alta registra apertura con llave de la victima.", "fuente": "E-05" },
+    { "hora": "21:50", "evento": "Se imprime en el estudio el borrador de revocacion de poder/acuerdo societario.", "fuente": "E-06" },
+    { "hora": "22:00", "evento": "Lucas Del Olmo sube a la terraza alta de planta alta.", "fuente": "Declaracion S1 / E-09" },
+    { "hora": "22:05", "evento": "Tomas Mendez sale por porton de servicio con cajas; el porton queda cerrado.", "fuente": "E-04 / Declaracion S4" },
+    { "hora": "22:11", "evento": "La cerradura del estudio registra apertura con tarjeta de invitado asignada a Matias Quiroga.", "fuente": "E-05 / E-10" },
+    { "hora": "22:12", "evento": "Llamada saliente del celular de la victima a 'Notaria Rivas'.", "fuente": "E-03" },
+    { "hora": "22:18", "evento": "Borrador de mensaje no enviado en el celular de la victima sobre revocacion para firmar al dia siguiente.", "fuente": "E-03" },
+    { "hora": "22:19", "evento": "La cerradura del estudio registra cierre desde interior.", "fuente": "E-05" },
+    { "hora": "22:20-22:35", "evento": "Franja estimada de la caida segun informe medico-legal.", "fuente": "E-01" },
+    { "hora": "22:25", "evento": "Sofia P. (moza, no sospechosa) ve a Lucas Del Olmo en terraza alta.", "fuente": "E-08" },
+    { "hora": "22:25", "evento": "Elena Lagos declara subir al cuarto de servicio de planta alta a buscar manteles.", "fuente": "Declaracion S3" },
+    { "hora": "22:32", "evento": "Sofia P. y Lucas Del Olmo bajan juntos por el pasillo hacia la escalera y escuchan un golpe abajo.", "fuente": "E-08" },
+    { "hora": "22:42", "evento": "Elena Lagos da aviso tras hallar a la victima al pie de la escalera.", "fuente": "Acta de hallazgo" }
+  ],
+  "resolucion": {
+    "culpableId": "s2",
+    "culpableNombre": "Matias Quiroga",
+    "motivoReal": "La victima iba a revocar un poder y modificar el acuerdo societario, lo que dejaba expuestas irregularidades administrativas y afectaba directamente la posicion de Matias en la sociedad.",
+    "metodo": "Tras un encuentro en planta alta vinculado al estudio, empujo a la victima en la zona superior de la escalera interna, provocando la caida hasta el hall de planta baja.",
+    "reconstruccion": [
+      "La documentacion del estudio y el celular de la victima (E-06, E-03) muestran que Hernan Del Olmo preparaba la revocacion de un poder/acuerdo societario y coordinaba con la notaria para firmar al dia siguiente, estableciendo un conflicto concreto ligado a la sociedad.",
+      "Matias Quiroga declaro haber llegado a las 20:30 y no haber vuelto a planta alta, pero la camara de frente (E-04) lo registra ingresando a las 21:10 y la cerradura del estudio (E-05, E-10) registra apertura con su tarjeta de invitado a las 22:11 y cierre a las 22:19.",
+      "La franja de la caida (E-01) es 22:20-22:35, inmediatamente posterior a la salida del estudio registrada a las 22:19 y compatible con un encuentro en el pasillo/baranda superior (punto C).",
+      "La lapicera fuente danada con grabado 'M.Q.' (E-02) hallada junto a la baranda superior y el gemelo monogramado 'M.Q.' (E-07) hallado en un escalon intermedio vinculan fisicamente a Matias con la zona de la escalera en el episodio.",
+      "El gemelo faltante coincide con el estado observado en la declaracion de Matias (llevaba un solo gemelo), lo que refuerza la correspondencia entre el objeto hallado y su vestimenta esa noche.",
+      "Lucas Del Olmo queda descartado para la franja critica: la declaracion escrita de Sofia P. (E-08) y los elementos en terraza alta (E-09) lo ubican en la terraza a las 22:25 y bajando por el pasillo alrededor de 22:32, cuando el golpe ya se produjo abajo.",
+      "Elena Lagos tenia acceso de servicio (E-10) y subio al cuarto de servicio segun su declaracion, pero no hay registro de acceso al estudio ni objetos personales vinculados a la escalera; ademas su presencia es compatible con el hallazgo posterior y no contradice los registros electronicos.",
+      "Tomas Mendez queda descartado por horario y acceso: la camara lo registra saliendo por porton de servicio a las 22:05 (E-04) y su acceso era solo de servicio (E-10), fuera de la franja estimada de la caida."
+    ],
+    "pistasClave": ["E-01", "E-02", "E-03", "E-04", "E-05", "E-06", "E-07", "E-08", "E-10"],
+    "distractores": [
+      "El conflicto de Lucas con su padre por la administracion familiar (E-06/contexto) da motivo, pero su ubicacion en terraza alta queda respaldada por E-08 y E-09.",
+      "El temor de Elena Lagos a perder su trabajo y su secreto sobre objetos retirados le da motivo, pero no la situan en la baranda superior ni en el estudio en la franja clave.",
+      "El reclamo de pago de Tomas Mendez genera tension, pero la camara y su tipo de acceso lo descartan para el horario del hecho.",
+      "La copa volcada en el comedor (punto D) marca la tension de la cena, pero no identifica quien estuvo en la escalera en la franja critica."
+    ]
+  }
+}

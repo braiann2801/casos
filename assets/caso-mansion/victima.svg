@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0%" stop-color="#d8d3c9"/><stop offset="100%" stop-color="#c5beb1"/></linearGradient>
+    <linearGradient id="skin" x1="0.3" y1="0" x2="0.8" y2="1"><stop offset="0%" stop-color="#ecdcc8"/><stop offset="100%" stop-color="#d6bea2"/></linearGradient>
+    <radialGradient id="cL" cx="35%" cy="46%" r="20%"><stop offset="0%" stop-color="#dea8a0" stop-opacity="0.25"/><stop offset="100%" stop-color="#dea8a0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cR" cx="65%" cy="46%" r="20%"><stop offset="0%" stop-color="#dea8a0" stop-opacity="0.25"/><stop offset="100%" stop-color="#dea8a0" stop-opacity="0"/></radialGradient>
+    <filter id="soft"><feDropShadow dx="0" dy="1.5" stdDeviation="1.4" flood-color="#000" flood-opacity="0.12"/></filter>
+    <style>.label{font-family:Georgia,'Times New Roman',serif;fill:#5a5650}.sub{font-family:Georgia,'Times New Roman',serif;fill:#6a665f}</style>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <rect x="18" y="18" width="364" height="464" fill="#ece7de" stroke="#a9a49a" stroke-width="2"/>
+  <rect x="40" y="40" width="320" height="340" fill="#ddd7cc" stroke="#b8b2a8" stroke-width="1"/>
+  <!-- suit -->
+  <g filter="url(#soft)">
+    <path d="M78 382 C104 316 148 300 200 298 C252 300 296 316 322 382 Z" fill="#4a4a48"/>
+    <path d="M200 298 L174 382 L200 350 L226 382 Z" fill="#d9d5ce"/>
+    <path d="M200 298 L188 340 L200 332 L212 340 Z" fill="#7a6a5a"/>
+  </g>
+  <path d="M182 272 L178 312 C188 322 212 322 222 312 L218 272 Z" fill="url(#skin)"/>
+  <path d="M182 276 C190 290 210 290 218 276 L218 296 C210 306 190 306 182 296 Z" fill="#c9ab91" opacity="0.4"/>
+  <ellipse cx="140" cy="176" rx="9" ry="15" fill="#e6d3bf"/>
+  <ellipse cx="260" cy="176" rx="9" ry="15" fill="#dfcbb5"/>
+  <g filter="url(#soft)"><path d="M142 156 C142 106 168 78 200 78 C232 78 258 106 258 156 C258 208 242 252 200 270 C158 252 142 208 142 156 Z" fill="url(#skin)"/></g>
+  <path d="M142 214 C156 248 178 264 200 270 C222 264 244 248 258 214 C246 248 224 264 200 270 C176 264 154 248 142 214 Z" fill="#c6a68b" opacity="0.24"/>
+  <ellipse cx="170" cy="190" rx="22" ry="14" fill="url(#cL)"/><ellipse cx="228" cy="190" rx="22" ry="14" fill="url(#cR)"/>
+  <!-- hair gray combed back -->
+  <path d="M142 164 C142 122 160 86 200 80 C240 86 258 122 258 164 C253 144 244 132 234 126 C226 140 214 144 200 144 C182 144 170 138 162 126 C152 134 146 146 142 164 Z" fill="#b8b3ad"/>
+  <path d="M162 126 C172 108 186 98 200 96 C214 98 228 108 238 126" fill="none" stroke="#d2cdc7" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M155 140 C160 128 172 118 188 112" fill="none" stroke="#d2cdc7" stroke-width="1.5" opacity="0.7"/>
+  <!-- eyebrows -->
+  <path d="M160 154 Q178 144 194 150" stroke="#9a958f" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+  <path d="M206 150 Q222 144 240 154" stroke="#9a958f" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+  <!-- eyes -->
+  <path d="M164 176 Q178 168 192 176 Q178 182 164 176 Z" fill="#f4f1ed" stroke="#6a625c" stroke-width="1.2"/>
+  <circle cx="179" cy="175.5" r="4.3" fill="#7a8a9a"/><circle cx="179" cy="175.5" r="2.7" fill="#5d6d7d"/>
+  <circle cx="180.7" cy="173.9" r="1.3" fill="#fff" opacity="0.9"/>
+  <path d="M208 176 Q224 168 238 176 Q224 182 208 176 Z" fill="#f4f1ed" stroke="#6a625c" stroke-width="1.2"/>
+  <circle cx="223" cy="175.5" r="4.3" fill="#7a8a9a"/><circle cx="223" cy="175.5" r="2.7" fill="#5d6d7d"/>
+  <circle cx="224.7" cy="173.9" r="1.3" fill="#fff" opacity="0.9"/>
+  <path d="M164 175 Q178 167 192 175" fill="none" stroke="#7a726d" stroke-width="1.4"/>
+  <path d="M208 175 Q224 167 238 175" fill="none" stroke="#7a726d" stroke-width="1.4"/>
+  <!-- nose -->
+  <path d="M198 152 L196 170 L190 200" fill="none" stroke="#c4a68f" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M190 200 Q196 206 200 207 Q205 206 210 200" fill="none" stroke="#b08f7a" stroke-width="2" stroke-linecap="round"/>
+  <!-- mouth -->
+  <path d="M184 232 Q200 238 216 232" fill="none" stroke="#a9786c" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M186 225 Q200 222 214 225 Q210 230 200 231 Q190 230 186 225 Z" fill="#b0a8a2" opacity="0.2"/>
+  <path d="M164 210 Q160 196 162 184" stroke="#ceb39c" stroke-width="1" fill="none" opacity="0.55"/>
+  <path d="M236 210 Q240 196 238 184" stroke="#ceb39c" stroke-width="1" fill="none" opacity="0.55"/>
+  <path d="M170 222 Q180 236 200 242 Q220 236 230 222" fill="none" stroke="#ceb39c" stroke-width="0.8" opacity="0.4"/>
+  <text x="200" y="418" class="label" font-size="13" text-anchor="middle" letter-spacing="2">ARCHIVO POLICIAL</text>
+  <text x="200" y="442" class="label" font-size="18" text-anchor="middle" font-weight="700">DEL OLMO, HERNAN</text>
+  <text x="200" y="468" class="sub" font-size="12" text-anchor="middle">VICTIMA — MO-2026-032-EO</text>
+</svg>
