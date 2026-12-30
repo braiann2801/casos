@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+  <defs><style>
+    .title{font-family:Georgia,'Times New Roman',serif;fill:#3f3c37;font-weight:700}
+    .label{font-family:Georgia,'Times New Roman',serif;fill:#4f4b45}
+    .small{font-family:Georgia,'Times New Roman',serif;fill:#5a5650;font-size:12px}
+    .room{fill:#f4f1ea;stroke:#6d6860;stroke-width:2}
+    .area{fill:none;stroke:#6d6860;stroke-width:2}
+    .mark{fill:none;stroke:#8b3a3a;stroke-width:2}
+    .markt{font-family:Georgia,'Times New Roman',serif;fill:#8b3a3a;font-size:11px;font-weight:700}
+  </style></defs>
+  <rect width="900" height="620" fill="#ddd8ce"/>
+  <rect x="18" y="18" width="864" height="584" fill="#efece5" stroke="#8a857d" stroke-width="2"/>
+  <text x="450" y="48" class="title" font-size="21" text-anchor="middle">CLINICA SANTA IRIS — CROQUIS DE ESCENA (2 PISOS)</text>
+  <text x="450" y="68" class="small" text-anchor="middle">Expediente EXP-2026-087-CSI · Escena principal: Oficina de Archivo (Planta Alta)</text>
+  <rect x="60" y="90" width="780" height="440" class="area"/>
+  
+  <rect x="60" y="100" width="170" height="120" class="room"/>
+  <text x="145" y="156" class="label" font-size="13" text-anchor="middle">RECEPCION</text>
+  <text x="145" y="174" class="small" text-anchor="middle">mostrador / caja</text>
+  <rect x="230" y="100" width="140" height="120" class="room"/>
+  <text x="300" y="156" class="label" font-size="13" text-anchor="middle">CONSULTORIO 1</text>
+  <text x="300" y="174" class="small" text-anchor="middle">guardia medica</text>
+  <rect x="370" y="100" width="110" height="120" class="room"/>
+  <text x="425" y="156" class="label" font-size="13" text-anchor="middle">FARMACIA</text>
+  <text x="425" y="174" class="small" text-anchor="middle">interna</text>
+  <rect x="60" y="220" width="170" height="120" class="room"/>
+  <text x="145" y="280" class="label" font-size="13" text-anchor="middle">SALA DE ESPERA</text>
+  
+  <rect x="230" y="220" width="140" height="120" class="room"/>
+  <text x="300" y="280" class="label" font-size="13" text-anchor="middle">PASILLO / GUARDIA</text>
+  
+  <rect x="370" y="220" width="110" height="120" class="room"/>
+  <text x="425" y="276" class="label" font-size="13" text-anchor="middle">ESCALERA</text>
+  <text x="425" y="294" class="small" text-anchor="middle">a Planta Alta</text>
+  <rect x="60" y="340" width="240" height="190" class="room"/>
+  <text x="180" y="431" class="label" font-size="13" text-anchor="middle">PASILLO POSTERIOR</text>
+  <text x="180" y="449" class="small" text-anchor="middle">acceso a lavanderia</text>
+  <rect x="300" y="340" width="180" height="110" class="room"/>
+  <text x="390" y="395" class="label" font-size="13" text-anchor="middle">LAVANDERIA / DEPOSITO</text>
+  
+  <rect x="300" y="450" width="180" height="80" class="room"/>
+  <text x="390" y="486" class="label" font-size="13" text-anchor="middle">ENTRADA TRASERA</text>
+  <text x="390" y="504" class="small" text-anchor="middle">control electronico</text>
+  <rect x="500" y="100" width="180" height="170" class="room"/>
+  <text x="590" y="181" class="label" font-size="13" text-anchor="middle">OFICINA / ARCHIVO</text>
+  <text x="590" y="199" class="small" text-anchor="middle">(escena principal)</text>
+  <rect x="680" y="100" width="90" height="170" class="room"/>
+  <text x="725" y="185" class="label" font-size="13" text-anchor="middle">SALA DE REUNIONES</text>
+  
+  <rect x="770" y="100" width="70" height="170" class="room"/>
+  <text x="805" y="185" class="label" font-size="13" text-anchor="middle">BANO</text>
+  
+  <rect x="500" y="270" width="180" height="100" class="room"/>
+  <text x="590" y="316" class="label" font-size="13" text-anchor="middle">PASILLO PA</text>
+  <text x="590" y="334" class="small" text-anchor="middle">reloj de pared</text>
+  <rect x="680" y="270" width="90" height="100" class="room"/>
+  <text x="725" y="316" class="label" font-size="13" text-anchor="middle">ESCALERA</text>
+  <text x="725" y="334" class="small" text-anchor="middle">desde PB</text>
+  <rect x="770" y="270" width="70" height="100" class="room"/>
+  <text x="805" y="320" class="label" font-size="13" text-anchor="middle">ARCHIVO SECUND.</text>
+  
+  <rect x="500" y="370" width="340" height="160" class="room"/>
+  <text x="670" y="450" class="label" font-size="13" text-anchor="middle">ADMINISTRACION / COPIADORA</text>
+  
+  
+  
+  <circle cx="545" cy="175" r="10" class="mark"/><text x="545" y="179" class="markt" text-anchor="middle">A</text>
+  <circle cx="540" cy="250" r="10" class="mark"/><text x="540" y="254" class="markt" text-anchor="middle">B</text>
+  <circle cx="620" cy="300" r="10" class="mark"/><text x="620" y="304" class="markt" text-anchor="middle">C</text>
+  <circle cx="380" cy="400" r="10" class="mark"/><text x="380" y="404" class="markt" text-anchor="middle">D</text>
+  <text x="60" y="572" class="small">A: escritorio · sobre de arqueo</text><text x="470" y="572" class="small">B: ubicacion de la victima</text><text x="60" y="589" class="small">C: boton azul en pasillo PA</text><text x="470" y="589" class="small">D: lavanderia · prenda y residuos</text>
+  <text x="60" y="608" class="small">Desfase horario del reloj del pasillo de planta alta a verificar con el servidor de accesos (E-13).</text>
+</svg>

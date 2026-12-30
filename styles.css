@@ -1161,7 +1161,11 @@ select.field-input {
   .timeline-item { grid-template-columns: 120px minmax(0, 1fr); gap: 4px 14px; padding: 8px 0; break-inside: avoid; page-break-inside: avoid; }
   .timeline-source { grid-column: 2; }
 
-  .section-band { margin-bottom: 14px; padding-bottom: 10px; }
+  #sec-escena, #sec-sospechosos, #sec-evidencias, #sec-timeline {
+    break-before: page;
+    page-break-before: always;
+  }
+  .section-band { margin-bottom: 14px; padding-bottom: 10px; break-after: avoid; page-break-after: avoid; }
   .band-title { font-size: 14pt; }
   .text-block-body, .declaracion-text, .evidence-desc, .resumen-text { font-size: 10pt; line-height: 1.6; }
 

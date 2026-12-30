@@ -1,0 +1,282 @@
+{
+  "id": "caso-archivo-historico",
+  "caratula": {
+    "codigo": "EXP-2026-194-AHP",
+    "titulo": "Legajo 47-D en el Deposito B",
+    "locacion": "Archivo Historico Provincial, Deposito B (subsuelo), Sala de Consulta y areas de restauracion",
+    "fechaHoraHecho": "2026-06-12 18:45 - 18:55 (estimada, hora del servidor)",
+    "fechaReporte": "2026-06-12 19:15",
+    "unidad": "Division de Investigaciones - Unidad de Homicidios",
+    "resumenPolicial": "El director del Archivo Historico Provincial, Ignacio Villalba (61), fue hallado sin vida en el Deposito B del subsuelo durante la tarde del 12/06/2026. El aviso lo dio personal auxiliar tras bajar a buscar un formulario. La victima habia iniciado dias atras una revision de legajos y habia convocado a personal y a un investigador externo para el cierre de la jornada. Se preservaron deposito, sala de consulta, restauracion, recepcion y areas de servicio. Se requiere cotejar el libro manuscrito de acceso al deposito con los sensores electronicos y la centralita, y verificar la cadena de custodia del legajo 47-D."
+  },
+  "victima": {
+    "nombre": "Ignacio Raul Villalba",
+    "edad": 61,
+    "ocupacion": "Director del Archivo Historico Provincial",
+    "foto": "assets/exp-archivo-historico/victima.svg",
+    "descripcionFisica": "Cabello gris corto, anteojos de armazón metalico, complexion media, 1,72 m.",
+    "contexto": "Dirigia el inventario general y la mudanza parcial de fondos documentales. En los ultimos dias habia dejado constancia de diferencias en la foliacion de un legajo y habia citado a restauracion, personal auxiliar y un investigador externo para revisar préstamos y copias antes del cierre de la semana.",
+    "causaPreliminar": "Traumatismo craneoencefalico grave compatible con un golpe contundente aplicado desde atras y a la derecha con objeto metalico pesado de borde romo. No se observan signos de lucha ni defensa. Dictamen definitivo pendiente de autopsia.",
+    "pertenencias": [
+      "Credencial de direccion",
+      "Telefono celular institucional",
+      "Llave del Deposito B",
+      "Carpeta con acta de inventario",
+      "Anteojos (danados)"
+    ]
+  },
+  "escenaCrimen": {
+    "lugar": "Deposito B (subsuelo), Archivo Historico Provincial",
+    "foto": "assets/exp-archivo-historico/escena.svg",
+    "descripcionFoto": "Plano del subsuelo y planta baja: Deposito B con estanterias, escritorio de control, casillero del legajo 47-D, vestidor de uso compartido y sensor magnetico de puerta; escalera de servicio hacia planta baja; pasillo de acceso con camara; sala de restauracion, sala de consulta y mostrador de recepcion/credito en planta baja. Se marcan los puntos A, B, C y D.",
+    "actaHallazgo": "A las 19:05 Laura Penalva bajo al Deposito B para buscar un formulario y hallo a Ignacio Villalba en el piso junto al escritorio de control (punto A), con los anteojos quebrados y sin respuesta. La puerta del deposito estaba cerrada sin signos de forzamiento. Sobre el escritorio se encontraba abierta el acta de inventario y un pisapapeles de bronce con manchas (punto B), ademas de un sello de tinta azul 'REVISADO'. En el contenedor del pasillo de acceso (punto C) se recogio un guante de algodon blanco. En el vestidor compartido (punto D) colgaba una bata de archivo con mancha de parafina en el puno. Se preservaron estanterias, registros, sensores y camaras.",
+    "observaciones": [
+      "El acceso al Deposito B se registra mediante sensor magnetico y lector de credenciales sincronizado con el servidor del archivo.",
+      "El libro manuscrito de acceso al deposito se lleva en el escritorio de control y se completa con anotaciones a mano, no siempre con la misma tinta.",
+      "La camara del pasillo de acceso al deposito registra imagen en blanco y negro, sin permitir distinguir rostros ni colores.",
+      "El vestidor del Deposito B es de uso compartido por personal auxiliar, restauracion y conservacion.",
+      "Se levantaron muestras de parafina, tinta, huellas y documentacion para peritaje."
+    ]
+  },
+  "sospechosos": [
+    {
+      "id": "s1",
+      "nombre": "Beatriz Lemos",
+      "edad": 44,
+      "ocupacion": "Archivera restauradora",
+      "relacionVictima": "Restauradora del archivo; la victima habia cuestionado el manejo de documentos en su area y la habia citado a la revision.",
+      "foto": "assets/exp-archivo-historico/sospechoso1.svg",
+      "perfil": "Trabajaba en la sala de restauracion de planta baja con carro de materiales y credencial B-03 para el Deposito B. Utilizaba guantes de algodon y parafina de conservacion.",
+      "motivo": "La revision de la victima podia dejar al descubierto hojas y fragmentos extraidos sin registro durante trabajos de restauracion.",
+      "oportunidad": "Tenia credencial B-03 habilitada para el Deposito B y bajo al subsuelo en dos oportunidades durante la tarde.",
+      "secreto": "Habia guardado fragmentos de papel antiguo sin registrarlos en el parte de restauracion.",
+      "declaracion": "Estuve en restauracion hasta las 18:45. Baje al Deposito B cerca de las 18:45 a retirar el legajo 47-D, pero la puerta estaba cerrada y volvi a subir sin entrar. Despues baje recien despues del aviso. No hable con Ignacio desde la mañana."
+    },
+    {
+      "id": "s2",
+      "nombre": "Horacio Castano",
+      "edad": 56,
+      "ocupacion": "Historiador investigador externo",
+      "relacionVictima": "Investigador con pase de consulta; la victima le habia retirado autorizacion para reproducir fondos por irregularidades en citas.",
+      "foto": "assets/exp-archivo-historico/sospechoso2.svg",
+      "perfil": "Asistio esa tarde a la sala de consulta con pase externo y entrega de documento de identidad en recepcion.",
+      "motivo": "El retiro de la autorizacion y la inspeccion de sus citas perjudicaban una publicacion que tenia en preparacion.",
+      "oportunidad": "Permanecio en el edificio hasta las 18:45 y habia solicitado una autorizacion de pase al Deposito B para consultar legajos originales.",
+      "secreto": "Habia fotografiado paginas reservadas sin autorizacion para adelantarse a otro investigador.",
+      "declaracion": "Trabaje en sala de consulta, devolvi los legajos a las 18:38 y me retire por la puerta principal a las 18:45, firmando el registro de salida. No baje al Deposito B en ningun momento."
+    },
+    {
+      "id": "s3",
+      "nombre": "Marta Salinas",
+      "edad": 38,
+      "ocupacion": "Administrativa de recepcion y reproducciones",
+      "relacionVictima": "Personal administrativo; la victima habia pedido revisar los cobros de reproducciones y recibos del mes.",
+      "foto": "assets/exp-archivo-historico/sospechoso3.svg",
+      "perfil": "Atendia el mostrador de planta baja, gestionaba pases de consulta, recibos y cobros en efectivo.",
+      "motivo": "La auditoria de cobros de la victima podia evidenciar recibos anulados y diferencias de caja.",
+      "oportunidad": "Estuvo en el edificio durante toda la jornada y tenia acceso al pasillo que conduce a la escalera del Deposito B.",
+      "secreto": "Cobraba reproducciones en efectivo y anulaba recibos sin emitir comprobante.",
+      "declaracion": "Permaneci en el mostrador de recepcion desde las 17:00 hasta el cierre. Registre el pase del senor Castano y la llamada de las 18:40. No baje al subsuelo en toda la tarde."
+    },
+    {
+      "id": "s4",
+      "nombre": "German Ochoa",
+      "edad": 49,
+      "ocupacion": "Encargado de mantenimiento y seguridad",
+      "relacionVictima": "Contratista del edificio; la victima habia reclamado por revisiones pendientes y habia solicitado evaluar su reemplazo.",
+      "foto": "assets/exp-archivo-historico/sospechoso4.svg",
+      "perfil": "Realizaba el control de calderas e instalaciones en planta baja y tenia llave maestra de los accesos del edificio.",
+      "motivo": "Los reclamos reiterados y la posible rescision de su contrato le generaban un conflicto directo con la victima.",
+      "oportunidad": "Poseia llave maestra del edificio, circulaba por areas tecnicas y podia acceder al pasillo del Deposito B.",
+      "secreto": "Utilizaba la sala de carga para guardar herramientas y objetos personales sin registrarlos.",
+      "declaracion": "Estuve en la sala de calderas de planta baja entre las 18:15 y las 19:10 tomando lecturas de presion. No baje al Deposito B y no vi a nadie bajar por la escalera de servicio."
+    },
+    {
+      "id": "s5",
+      "nombre": "Laura Penalva",
+      "edad": 35,
+      "ocupacion": "Archivera auxiliar",
+      "relacionVictima": "Auxiliar de prestamos e inventario bajo la supervision directa de la victima; habia sido citada para la revision de foliacion.",
+      "foto": "assets/exp-archivo-historico/sospechoso5.svg",
+      "perfil": "Cargaba y devolvia legajos entre el Deposito B y la sala de consulta, y completaba las anotaciones de cargo. Credencial A-07 habilitada para el deposito.",
+      "motivo": "La revision del legajo 47-D y del registro de prestamos podia exponer el faltante de hojas detectado dias atras y derivar en una denuncia.",
+      "oportunidad": "Tenia credencial A-07 con acceso al Deposito B y entro al deposito en la franja estimada del hecho, ademas de haberlo hallado.",
+      "secreto": "Habia dado por devuelto el legajo 47-D sin cotejar la cantidad de hojas real y habia ocultado constancias de prestamo anteriores.",
+      "declaracion": "El legajo 47-D no paso por mis manos esta semana. Baje al Deposito B a las 18:43 a dejar unas fichas y subi a las 18:51. A las 19:05 volvi a bajar a buscar un formulario y encontre al director en el piso; llame inmediatamente a recepcion."
+    }
+  ],
+  "evidencias": [
+    {
+      "id": "E-01",
+      "tipo": "Forense",
+      "titulo": "Informe medico-legal preliminar",
+      "descripcion": "Traumatismo craneoencefalico grave compatible con golpe contundente de borde romo aplicado desde atras y a la derecha, con un objeto metalico de aproximadamente 1,2 kg. No se observan lesiones de defensa. En la herida y en el cabello se recuperaron microtrazas de parafina de conservacion. Deceso estimado entre 18:45 y 18:55 (hora del servidor).",
+      "foto": null
+    },
+    {
+      "id": "E-02",
+      "tipo": "Fisica",
+      "titulo": "Pisapapeles de bronce del escritorio",
+      "descripcion": "Pisapapeles de bronce hallado sobre el escritorio de control del Deposito B (punto B), con manchas de sangre y trazas de parafina. No presenta grabado ni iniciales. La huella parcial recuperada en su base es de baja calidad y no permite identificacion; el objeto pertenece al mobiliario del deposito y no habia sido retirado del lugar.",
+      "foto": "assets/exp-archivo-historico/evidencia-pisapapeles.svg"
+    },
+    {
+      "id": "E-03",
+      "tipo": "Fisica",
+      "titulo": "Guante de algodon con mancha de tinta",
+      "descripcion": "Guante de algodon blanco hallado en el contenedor del pasillo de acceso al Deposito B (punto C), con una mancha de tinta azul. El modelo es de dotacion estandar para todo el personal que manipula documentos: restauracion, auxiliares y conservacion. No presenta huellas aprovechables.",
+      "foto": null
+    },
+    {
+      "id": "E-04",
+      "tipo": "Documento",
+      "titulo": "Registro electronico de acceso al Deposito B (hora del servidor)",
+      "descripcion": "17:55 credencial A-07 abre Deposito B. 18:05 credencial B-03 abre Deposito B. 18:12 credencial A-07 cierra. 18:14 credencial B-03 cierra. 18:43 credencial A-07 abre Deposito B. 18:51 credencial A-07 cierra. 18:55 credencial B-03 abre Deposito B. 19:00 credencial B-03 cierra. 19:05 credencial A-07 abre Deposito B. No se registran otras aperturas entre las 17:55 y las 19:15.",
+      "foto": "assets/exp-archivo-historico/evidencia-accesos.svg"
+    },
+    {
+      "id": "E-05",
+      "tipo": "Documento",
+      "titulo": "Libro manuscrito de acceso al Deposito B",
+      "descripcion": "Asientos manuscritos en el escritorio de control: numero 213 '17:55 - A. Penalva', 214 '18:05 - B. Lemos', un renglon intercalado sin numero de asiento que dice '18:47 - H. Castano (consulta)' escrito con tinta azul, y a continuacion numero 216 '18:55 - B. Lemos'. El renglon intercalado no lleva firma ni coincide con el registro electronico de credenciales.",
+      "foto": null
+    },
+    {
+      "id": "E-06",
+      "tipo": "Camara",
+      "titulo": "Camara del pasillo de acceso al Deposito B",
+      "descripcion": "Imagen en blanco y negro, hora del servidor: 18:05 se observa a una persona con carro de restauracion acercarse al deposito; 18:12 y 18:14 dos figuras salen del deposito en direcciones opuestas; 18:43 una persona con bata clara ingresa al deposito; 18:45 una persona con abrigo cruza el pasillo hacia la escalera de planta baja; 18:51 la figura con bata clara sale del deposito; 18:55 una persona con carro entra al deposito y sale a las 19:00; 19:05 la misma persona con bata clara del aviso baja al deposito. No se distinguen rostros.",
+      "foto": null
+    },
+    {
+      "id": "E-07",
+      "tipo": "Documento",
+      "titulo": "Registro de consulta externa y salida",
+      "descripcion": "Pase externo de Horacio Castano: ingreso 17:40 con entrega de documento en recepcion, devolucion de dos legajos firmada a las 18:38 y egreso por puerta principal firmado a las 18:45, con visado del guardia. No se registra autorizacion de ingreso al Deposito B a su nombre.",
+      "foto": null
+    },
+    {
+      "id": "E-08",
+      "tipo": "Documento",
+      "titulo": "Registro de centralita telefonica (hora del servidor)",
+      "descripcion": "18:40 llamada desde el telefono fijo del Deposito B a recepcion: 'Falta el legajo 47-D en su casillero; solicito que nadie baje hasta que avise'. 18:48 llamada del celular institucional de la victima a 'B. Lemos', duracion 1 min 12 s. 19:15 llamada al servicio de emergencias desde recepcion.",
+      "foto": null
+    },
+    {
+      "id": "E-09",
+      "tipo": "Documento",
+      "titulo": "Nota de inventario de la victima",
+      "descripcion": "Nota manuscrita del 06/06/2026 en el acta de inventario: 'Legajo 47-D: se verifican 46 hojas frente a 48 registradas en el indice. Cotejar prestamos internos, fichas de restauracion y libro de cargo antes del cierre del viernes'. Sin mencion de personas.",
+      "foto": null
+    },
+    {
+      "id": "E-10",
+      "tipo": "Digital",
+      "titulo": "Correo interno de la victima",
+      "descripcion": "Correo enviado el 08/06 a las 16:20 a la direccion del archivo: 'He detectado extraccion de hojas en el legajo 47-D. Solicito revisar los prestamos de la semana, las fichas de restauracion y los registros de salida de carga; el lunes convoco a los areas involucradas'. No individualiza responsables.",
+      "foto": null
+    },
+    {
+      "id": "E-11",
+      "tipo": "Documento",
+      "titulo": "Registro de prestamos internos del legajo 47-D",
+      "descripcion": "05/06: retiro del Deposito B con credencial A-07 y devolucion el mismo dia, con anotacion de cargo '48 hojas, sin novedades'. 07/06: retiro con credencial B-03 para 'encuadernacion preventiva' y devolucion con anotacion '46 hojas, segun conteo de restauracion'. Las anotaciones de cargo del area auxiliar estan firmadas con iniciales y sello 'REVISADO' en tinta azul.",
+      "foto": null
+    },
+    {
+      "id": "E-12",
+      "tipo": "Documento",
+      "titulo": "Ficha de sala de restauracion",
+      "descripcion": "Parte del 07/06 firmado por Beatriz Lemos: 'Ingreso legajo 47-D para encuadernacion preventiva; foliacion verificada en 46 hojas; se deja constancia de faltante previo sin intervenir el orden de las hojas'. El parte adjunta un consumo de parafina de conservacion para el sellado de cantos.",
+      "foto": null
+    },
+    {
+      "id": "E-13",
+      "tipo": "Documento",
+      "titulo": "Registro de caja y recibos de reproduccion",
+      "descripcion": "A las 18:28 se anulo el recibo Nro. 1092 por un cobro en efectivo de reproducciones y se reabrió el cajon con la clave de turno, sin emision de un nuevo comprobante. El arqueo posterior arrojo una diferencia menor registrada en el acta de cierre.",
+      "foto": null
+    },
+    {
+      "id": "E-14",
+      "tipo": "Camara",
+      "titulo": "Camara del mostrador de recepcion",
+      "descripcion": "17:40-18:50: se observa a Marta Salinas de forma continua en el mostrador, atendiendo pases y llamadas. 18:45: Horacio Castano cruza frente al mostrador y sale por la puerta principal con su abrigo. 18:50-19:15: Marta Salinas permanece en el mostrador y realiza la llamada de emergencias a las 19:15.",
+      "foto": null
+    },
+    {
+      "id": "E-15",
+      "tipo": "Documento",
+      "titulo": "Registro electronico de mantenimiento de calderas",
+      "descripcion": "Lecturas de presion con sello de servidor tomadas por German Ochoa en la sala de calderas de planta baja: 18:15, 18:25, 18:35, 18:45, 18:55, 19:05 y 19:10. Todas las lecturas corresponden a la misma estacion y no registran salida del area entre las 18:15 y las 19:10.",
+      "foto": null
+    },
+    {
+      "id": "E-16",
+      "tipo": "Fisica",
+      "titulo": "Bata con parafina en el vestidor compartido",
+      "descripcion": "En el vestidor del Deposito B (punto D), de uso compartido, se hallo una bata de archivo con trazas de parafina en el puno y una pequena mancha de tinta azul. El vestidor no tiene asignacion individual ni control de apertura; las batas del area se utilizan de forma rotativa.",
+      "foto": null
+    },
+    {
+      "id": "E-17",
+      "tipo": "Forense",
+      "titulo": "Peritaje de tinta y trazos",
+      "descripcion": "La tinta azul del renglon intercalado del libro de acceso (E-05), la mancha del guante (E-03) y el sello 'REVISADO' del escritorio de control (E-02) corresponden al mismo tipo de tinta de sello de las fichas de cargo del area auxiliar (E-11). El trazo del renglon intercalado es compatible con las anotaciones de cargo de ese registro, pero no permite por si solo individualizar a un firmante.",
+      "foto": null
+    },
+    {
+      "id": "E-18",
+      "tipo": "Testimonial",
+      "titulo": "Declaracion escrita de recepcion",
+      "descripcion": "Marta Salinas dejo constancia: 'A las 18:40 el director llamo desde el Deposito B para pedir que nadie subiera ni bajara hasta nuevo aviso. A las 19:05 Laura Penalva llamo desde el subsuelo diciendo que habia hallado al director en el piso. El senor Castano habia firmado su salida a las 18:45 y el senor Ochoa estaba en calderas segun sus lecturas'.",
+      "foto": null
+    }
+  ],
+  "lineaTiempo": [
+    { "hora": "17:40", "evento": "Horacio Castano ingresa a sala de consulta y entrega su documento en recepcion.", "fuente": "E-07 / E-14" },
+    { "hora": "17:55", "evento": "Credencial A-07 abre el Deposito B; asiento 213 del libro manuscrito.", "fuente": "E-04 / E-05" },
+    { "hora": "18:05", "evento": "Credencial B-03 abre el Deposito B; camara registra un carro de restauracion.", "fuente": "E-04 / E-05 / E-06" },
+    { "hora": "18:12", "evento": "Credencial A-07 cierra el Deposito B.", "fuente": "E-04" },
+    { "hora": "18:14", "evento": "Credencial B-03 cierra el Deposito B.", "fuente": "E-04" },
+    { "hora": "18:15", "evento": "German Ochoa inicia el registro de lecturas de presion en calderas.", "fuente": "E-15" },
+    { "hora": "18:28", "evento": "Se anula el recibo Nro. 1092 y se reabre la caja de recepcion.", "fuente": "E-13" },
+    { "hora": "18:38", "evento": "Horacio Castano firma la devolucion de dos legajos en sala de consulta.", "fuente": "E-07" },
+    { "hora": "18:40", "evento": "Llamada del fijo del Deposito B a recepcion: falta el legajo 47-D y pide no bajar hasta aviso.", "fuente": "E-08 / E-18" },
+    { "hora": "18:43", "evento": "Credencial A-07 abre el Deposito B; camara registra una figura con bata clara.", "fuente": "E-04 / E-06" },
+    { "hora": "18:45", "evento": "Horacio Castano firma salida del edificio y cruza el mostrador hacia la puerta principal.", "fuente": "E-07 / E-14 / E-06" },
+    { "hora": "18:45-18:55", "evento": "Franja estimada del deceso segun informe medico-legal.", "fuente": "E-01" },
+    { "hora": "18:47 (asiento intercalado)", "evento": "Renglon sin numero ni firma en el libro manuscrito atribuye el paso a H. Castano; no coincide con accesos ni camaras.", "fuente": "E-05 / E-04 / E-07" },
+    { "hora": "18:48", "evento": "Celular de la victima llama a 'B. Lemos' durante 1 min 12 s.", "fuente": "E-08" },
+    { "hora": "18:51", "evento": "Credencial A-07 cierra el Deposito B; camara registra la salida de la figura con bata clara.", "fuente": "E-04 / E-06" },
+    { "hora": "18:55", "evento": "Credencial B-03 abre el Deposito B; camara registra un carro de restauracion.", "fuente": "E-04 / E-06 / E-05" },
+    { "hora": "19:00", "evento": "Credencial B-03 cierra el Deposito B; lectura de calderas registrada en planta baja.", "fuente": "E-04 / E-15" },
+    { "hora": "19:05", "evento": "Credencial A-07 abre el Deposito B; Laura Penalva halla a la victima y da aviso.", "fuente": "E-04 / E-06 / Acta de hallazgo" },
+    { "hora": "19:10", "evento": "Ultima lectura de presion registrada por German Ochoa en calderas.", "fuente": "E-15" },
+    { "hora": "19:15", "evento": "Recepcion llama al servicio de emergencias.", "fuente": "E-08 / E-14" }
+  ],
+  "resolucion": {
+    "culpableId": "s5",
+    "culpableNombre": "Laura Penalva",
+    "motivoReal": "El registro de prestamos del 05/06 (E-11) y la nota de la victima (E-09) documentaban el faltante de dos hojas del legajo 47-D bajo su cargo, y la convocatoria de la victima para cotejar prestamos y registros (E-10) la exponia ante la direccion y ante la justicia.",
+    "metodo": "Ingreso al Deposito B con su credencial A-07 a las 18:43, tras la llamada de la victima en que pedia no bajar a nadie. Golpeo a Ignacio Villalba con el pisapapeles de bronce del escritorio de control (E-02) entre 18:45 y 18:51, dejo el guante de algodon con tinta del sello 'REVISADO' en el contenedor del pasillo (E-03) e intercalo en el libro manuscrito el asiento '18:47 - H. Castano (consulta)' (E-05) para desviar la pesquisa hacia el investigador externo. Cerro el deposito a las 18:51 y a las 19:05 bajo nuevamente para simular el hallazgo.",
+    "reconstruccion": [
+      "El informe forense (E-01) situa el golpe entre 18:45 y 18:55 y describe un objeto metalico pesado con trazas de parafina; el pisapapeles de bronce del escritorio de control (E-02) reune esas caracteristicas y pertenece al mobiliario del deposito, por lo que no fue introducido desde fuera.",
+      "La llamada de las 18:40 (E-08) acredita que la victima estaba viva y en el Deposito B, y que habia pedido que nadie bajara. El registro del sensor magnetico (E-04) muestra que la unica credencial que abrio el deposito despues de esa llamada y antes del cierre de las 18:51 fue A-07, a las 18:43, con salida registrada a las 18:51. La camara (E-06) confirma el ingreso y la salida de una unica figura con bata clara en ese intervalo.",
+      "El libro manuscrito (E-05) parece ubicar a Horacio Castano en el deposito a las 18:47, pero el peritaje (E-17) demuestra que fue un renglon intercalado sin numero ni firma, escrito con la tinta azul del sello 'REVISADO' de las fichas de cargo del area auxiliar. El registro de salida y la camara del mostrador (E-07, E-14) acreditan que Castano habia firmado su egreso a las 18:45 y ya estaba fuera del edificio antes de la hora consignada.",
+      "La declaracion de Laura Penalva (S5) niega haber tocado el legajo 47-D esa semana, pero el registro de prestamos internos (E-11) acredita que el 05/06 retiro y devolvio ese legajo con credencial A-07 anotando '48 hojas, sin novedades', mientras la ficha de restauracion del 07/06 (E-12) ya consignaba 46 hojas. El cotejo de E-09, E-11 y E-12 prueba que la mentira es demostrable y que el faltante se produjo entre ambos asientos.",
+      "Beatriz Lemos era un candidato solido: tenia motivo por los fragmentos no registrados, credencial B-03, parafina en su area y una mentira demostrable sobre su horario. Dijo haber bajado a las 18:45, pero el sensor (E-04) y la camara (E-06) registran su ingreso recien a las 18:55 y su salida a las 19:00, es decir, con posterioridad a la franja del golpe (E-01). La ficha de restauracion (E-12) aclara ademas que el faltante de hojas ya constaba antes de su intervencion.",
+      "Marta Salinas tenia motivo por los cobros y una irregularidad demostrada en caja a las 18:28 (E-13), pero la camara del mostrador (E-14) la mantiene en recepcion de forma continua entre 17:40 y 19:15 y el registro de la centralita (E-18) coincide con su version de la llamada de las 18:40 y del aviso de las 19:05.",
+      "German Ochoa tenia llave maestra y un conflicto con la victima, pero el registro electronico de calderas (E-15) con lecturas cada diez minutos entre 18:15 y 19:10 lo ubica en planta baja durante toda la franja critica, sin ingresos al Deposito B en E-04.",
+      "El guante de algodon con tinta (E-03) y la bata con parafina del vestidor compartido (E-16) son ambiguos a proposito: son dotacion estandar y de uso rotativo para restauracion, auxiliares y conservacion. No identifican por si solos al autor; la resolucion se apoya en la cadena de credenciales, la hora de la llamada y el peritaje del asiento agregado."
+    ],
+    "pistasClave": ["E-01", "E-02", "E-04", "E-05", "E-06", "E-07", "E-08", "E-09", "E-11", "E-12", "E-14", "E-17"],
+    "distractores": [
+      "El asiento '18:47 - H. Castano' del libro manuscrito (E-05) y el secreto del investigador de haber fotografiado paginas reservadas lo vuelven el sospechoso mas visible, pero E-07, E-14 y E-17 demuestran que el renglon fue agregado cuando ya habia salido del edificio.",
+      "La mentira de Beatriz Lemos sobre la hora de su bajada (declaracion S1 vs. E-04/E-06) y la parafina compatible con E-01 y E-02 la convierten en una candidata fuerte con acceso real; el sensor de las 18:55 (E-04) la situa despues del deceso (E-01).",
+      "La anulacion del recibo a las 18:28 (E-13) da a Marta Salinas un motivo y una contradiccion demostrable, pero E-14 la ubica sin interrupcion en el mostrador.",
+      "La llave maestra de German Ochoa y su reclamo contractual lo hacen plausible; las lecturas de calderas con sello del servidor (E-15) lo descartan.",
+      "El guante de algodon (E-03) y la bata con parafina del vestidor compartido (E-16) son compatibles con varios roles y no pueden asignarse a una sola persona sin el cotejo de accesos."
+    ]
+  }
+}

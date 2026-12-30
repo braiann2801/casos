@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="685" viewBox="0 0 900 685">
+  <defs><style>
+    .title{font-family:Georgia,'Times New Roman',serif;fill:#3f3c37;font-weight:700}
+    .small{font-family:Georgia,'Times New Roman',serif;fill:#5a5650;font-size:12px}
+    .mono{font-family:'Courier New',monospace;fill:#3f3c37;font-size:13px}
+    .txt{font-family:Georgia,'Times New Roman',serif;fill:#4f4b45;font-size:13px}
+  </style></defs>
+  <rect width="900" height="685" fill="#ddd8ce"/>
+  <rect x="18" y="18" width="864" height="649" fill="#efece5" stroke="#8a857d" stroke-width="2"/>
+  <text x="450" y="52" class="title" font-size="20" text-anchor="middle">REGISTRO ELECTRONICO DE ACCESOS — CLINICA SANTA IRIS</text>
+  <text x="450" y="72" class="small" text-anchor="middle">Servidor sincronizado · hora sin desfase ·Exp. EXP-2026-087-CSI</text>
+  <rect x="60" y="115" width="780" height="34" fill="#dcd6ca" stroke="#8a857d" stroke-width="1.5"/>
+  <text x="76" y="137" class="title" font-size="13">HORA (SERVIDOR)</text>
+  <text x="200" y="137" class="title" font-size="13">CREDENCIAL / FUENTE</text>
+  <text x="330" y="137" class="title" font-size="13">EVENTO REGISTRADO</text>
+  
+  <rect x="60" y="162" width="780" height="28" fill="#f8f5ef" stroke="#d5cfc3" stroke-width="1"/>
+  <text x="76" y="180" class="mono">20:31</text>
+  <text x="200" y="180" class="mono">VISITANTE</text>
+  <text x="330" y="180" class="txt">Ingreso G. Soto por puerta principal</text>
+  <rect x="60" y="191" width="780" height="28" fill="#f2eee6" stroke="#d5cfc3" stroke-width="1"/>
+  <text x="76" y="209" class="mono">21:08</text>
+  <text x="200" y="209" class="mono">VISITANTE</text>
+  <text x="330" y="209" class="txt">Egreso G. Soto por puerta principal</text>
+  <rect x="60" y="220" width="780" height="28" fill="#f8f5ef" stroke="#d5cfc3" stroke-width="1"/>
+  <text x="76" y="238" class="mono">21:36</text>
+  <text x="200" y="238" class="mono">S2</text>
+  <text x="330" y="238" class="txt">Abre Archivo Secundario PA</text>
+  <rect x="60" y="249" width="780" height="28" fill="#f2eee6" stroke="#d5cfc3" stroke-width="1"/>
+  <text x="76" y="267" class="mono">21:44</text>
+  <text x="200" y="267" class="mono">S2</text>
+  <text x="330" y="267" class="txt">Abre estacion de enfermeria PB</text>
+  <rect x="60" y="278" width="780" height="28" fill="#f8f5ef" stroke="#d5cfc3" stroke-width="1"/>
+  <text x="76" y="296" class="mono">22:04</text>
+  <text x="200" y="296" class="mono">S5</text>
+  <text x="330" y="296" class="txt">Abre entrada trasera</text>
+  <rect x="60" y="307" width="780" height="28" fill="#f2eee6" stroke="#d5cfc3" stroke-width="1"/>
+  <text x="76" y="325" class="mono">22:08</text>
+  <text x="200" y="325" class="mono">S5</text>
+  <text x="330" y="325" class="txt">Abre Oficina/Archivo PA</text>
+  <rect x="60" y="336" width="780" height="28" fill="#f8f5ef" stroke="#d5cfc3" stroke-width="1"/>
+  <text x="76" y="354" class="mono">22:18</text>
+  <text x="200" y="354" class="mono">S5</text>
+  <text x="330" y="354" class="txt">Cierra Oficina/Archivo PA</text>
+  <rect x="60" y="365" width="780" height="28" fill="#f2eee6" stroke="#d5cfc3" stroke-width="1"/>
+  <text x="76" y="383" class="mono">22:26</text>
+  <text x="200" y="383" class="mono">S3</text>
+  <text x="330" y="383" class="txt">Abre Oficina/Archivo PA</text>
+  <rect x="60" y="394" width="780" height="28" fill="#f8f5ef" stroke="#d5cfc3" stroke-width="1"/>
+  <text x="76" y="412" class="mono">22:31</text>
+  <text x="200" y="412" class="mono">S3</text>
+  <text x="330" y="412" class="txt">Cierra Oficina/Archivo PA</text>
+  <rect x="60" y="423" width="780" height="28" fill="#f2eee6" stroke="#d5cfc3" stroke-width="1"/>
+  <text x="76" y="441" class="mono">22:34</text>
+  <text x="200" y="441" class="mono">S2</text>
+  <text x="330" y="441" class="txt">Abre Oficina/Archivo PA</text>
+  <rect x="60" y="452" width="780" height="28" fill="#f8f5ef" stroke="#d5cfc3" stroke-width="1"/>
+  <text x="76" y="470" class="mono">22:43</text>
+  <text x="200" y="470" class="mono">S1</text>
+  <text x="330" y="470" class="txt">Abre Farmacia PB</text>
+  <rect x="60" y="481" width="780" height="28" fill="#f2eee6" stroke="#d5cfc3" stroke-width="1"/>
+  <text x="76" y="499" class="mono">22:44</text>
+  <text x="200" y="499" class="mono">S2</text>
+  <text x="330" y="499" class="txt">Cierra Oficina/Archivo PA</text>
+  <rect x="60" y="510" width="780" height="28" fill="#f8f5ef" stroke="#d5cfc3" stroke-width="1"/>
+  <text x="76" y="528" class="mono">22:46</text>
+  <text x="200" y="528" class="mono">S2</text>
+  <text x="330" y="528" class="txt">Abre estacion de enfermeria PB</text>
+  <rect x="60" y="539" width="780" height="28" fill="#f2eee6" stroke="#d5cfc3" stroke-width="1"/>
+  <text x="76" y="557" class="mono">22:50</text>
+  <text x="200" y="557" class="mono">S5</text>
+  <text x="330" y="557" class="txt">Egreso entrada trasera</text>
+  <rect x="60" y="568" width="780" height="28" fill="#f8f5ef" stroke="#d5cfc3" stroke-width="1"/>
+  <text x="76" y="586" class="mono">23:14</text>
+  <text x="200" y="586" class="mono">S1</text>
+  <text x="330" y="586" class="txt">Abre acceso pasillo PA</text>
+  <text x="60" y="647" class="small">E-04 · El reloj de pared del pasillo PA se encuentra 7 minutos atrasado (E-13).</text>
+</svg>

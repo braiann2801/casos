@@ -4,36 +4,38 @@
     "codigo": "EXP-2026-087-CSI",
     "titulo": "Turno cerrado en Clinica Santa Iris",
     "locacion": "Clinica Privada Santa Iris, Calle Los Aromos 355, Planta Alta - Oficina de Archivo",
-    "fechaHoraHecho": "2026-05-07 22:10 - 22:30 (estimada)",
+    "fechaHoraHecho": "2026-05-07 22:30 - 22:45 (estimada, hora del sistema)",
     "fechaReporte": "2026-05-07 23:15",
     "unidad": "Division de Investigaciones - Unidad de Homicidios",
-    "resumenPolicial": "La directora administrativa Adriana Molina (46) fue hallada sin vida en la Oficina de Archivo de la planta alta de la Clinica Santa Iris durante el turno noche del 07/05/2026. El medico de guardia dio aviso tras encontrarla al subir a entregar documentacion. Se preservo la escena en ambos pisos y se relevaron accesos, camaras y registros internos. La causa preliminar se encuentra bajo estudio medico-legal. Se toman declaraciones al personal presente y a una visitante registrada."
+    "resumenPolicial": "La directora administrativa Adriana Molina (46) fue hallada sin vida en la Oficina de Archivo de la planta alta de la Clinica Santa Iris durante el turno noche del 07/05/2026. El medico de guardia dio aviso tras subir a dejar un formulario firmado. Se preservaron ambos pisos y se relevaron accesos electronicos, camaras, inventarios de dotacion y registros de mantenimiento. Se toman declaraciones al personal del turno y a una visitante registrada. Se solicita cotejar los horarios de los relojes del edificio con el servidor de accesos antes de establecer conclusiones temporales."
   },
   "victima": {
     "nombre": "Adriana Beatriz Molina",
     "edad": 46,
     "ocupacion": "Directora administrativa de clinica",
-    "foto": "assets/caso-clinica/victima.svg",
+    "foto": "assets/exp-clinica-santa-iris/victima.svg",
     "descripcionFisica": "Cabello castano oscuro por los hombros, contextura media, 1,65 m.",
-    "contexto": "Realizaba el cierre administrativo del turno noche y revisaba faltantes de insumos y reportes de facturacion. Habia citado a personal interno para dejar asentadas observaciones del dia. Permanecia en la planta alta al momento del hecho.",
-    "causaPreliminar": "Fallecimiento compatible con asfixia mecanica por constriccion cervical con elemento blando. No se observan lesiones compatibles con caida desde altura. Dictamen definitivo pendiente de autopsia.",
+    "contexto": "Realizaba el cierre administrativo del turno noche y revisaba faltantes de insumos, planillas de guardia y reportes de farmacia. Habia dejado programadas dos reuniones breves en la Oficina de Archivo de planta alta, una con personal de limpieza y otra con personal de enfermeria. Permanecia en la planta alta al momento del hecho.",
+    "causaPreliminar": "Fallecimiento compatible con asfixia mecanica por constriccion cervical con elemento blando de aproximadamente 4 cm de ancho. Se observan residuos de oxido de zinc y almidon en la region cervical. No se observan lesiones compatibles con caida desde altura ni signos de lucha extensa. Dictamen definitivo pendiente de autopsia.",
     "pertenencias": [
       "Llave de oficina de archivo",
       "Telefono celular institucional",
       "Credencial administrativa",
-      "Carpeta con planillas de control"
+      "Carpeta con planillas de control",
+      "Sobre de arqueo de caja"
     ]
   },
   "escenaCrimen": {
     "lugar": "Oficina de Archivo, Planta Alta, Clinica Privada Santa Iris (edificio de 2 pisos)",
-    "foto": "assets/caso-clinica/escena.svg",
-    "descripcionFoto": "Croquis de la clinica en dos pisos: planta baja (recepcion, consultorio, farmacia, sala de espera, escalera, lavanderia/deposito, entrada trasera) y planta alta (oficina/archivo, sala de reuniones, bano, pasillo, escalera, archivo secundario, administracion). Se marca la conexion por escalera interna.",
-    "actaHallazgo": "A las 23:15 el Dr. Marcelo Rios subio a la planta alta para dejar un formulario firmado y hallo a Adriana Molina en el piso, junto al escritorio de la Oficina de Archivo (punto B), con la silla volcada. La puerta de la oficina estaba semicerrada, sin signos de forzamiento. La ventana se encontraba cerrada. Sobre el escritorio habia carpetas y un sobre de arqueo abierto (punto A). En el pasillo de planta alta, cerca del acceso a escalera, se observo un boton plastico azul (punto C). En planta baja, en el area de lavanderia/deposito, se encontro un canasto de ropa sucia con prendas del turno (punto D). Se preservaron ambos pisos.",
+    "foto": "assets/exp-clinica-santa-iris/escena.svg",
+    "descripcionFoto": "Croquis de la clinica en dos pisos: planta baja (recepcion, consultorio 1, farmacia, sala de espera, pasillo de guardia, escalera, lavanderia/deposito, entrada trasera) y planta alta (oficina/archivo, sala de reuniones, bano, pasillo, escalera, archivo secundario, administracion). Se marca el reloj de pared del pasillo de planta alta y la conexion por escalera interna.",
+    "actaHallazgo": "A las 23:15 el Dr. Marcelo Rios subio a la planta alta para dejar un formulario firmado y hallo a Adriana Molina en el piso, junto al escritorio de la Oficina de Archivo (punto B), con la silla volcada. La puerta de la oficina estaba semicerrada, sin signos de forzamiento. La ventana se encontraba cerrada. Sobre el escritorio habia carpetas y un sobre de arqueo abierto (punto A). En el pasillo de planta alta, cerca del acceso a escalera, se observo un boton plastico azul con hilo desprendido (punto C). En planta baja, en el area de lavanderia/deposito, se encontro un canasto de ropa sucia y un contenedor de residuos (punto D). Se preservaron ambos pisos.",
     "observaciones": [
       "La escalera interna conecta la planta baja (guardia/pasillo) con la planta alta (pasillo de oficinas); es la via principal entre pisos.",
-      "La entrada trasera de planta baja tiene control de acceso electronico.",
+      "El reloj de pared del pasillo de planta alta se encuentra visible desde la escalera; su desfase respecto del servidor de accesos debe verificarse.",
+      "La entrada trasera de planta baja y el cuarto de medicacion/farmacia tienen control de acceso electronico.",
       "No se hallo el elemento presuntamente usado para la constriccion en la oficina.",
-      "Se levantaron huellas y muestras de fibra en escritorio y zona del hallazgo."
+      "Se levantaron huellas, muestras de fibra y residuos en escritorio, zona del hallazgo y contenedores de planta baja."
     ]
   },
   "sospechosos": [
@@ -43,36 +45,36 @@
       "edad": 38,
       "ocupacion": "Medico de guardia",
       "relacionVictima": "Medico de turno nocturno; la victima estaba revisando sus planillas de horas y servicios.",
-      "foto": "assets/caso-clinica/sospechoso1.svg",
-      "perfil": "Realizaba guardia en consultorio 1 de planta baja. Tenia movilidad entre consultorio, farmacia y areas comunes.",
+      "foto": "assets/exp-clinica-santa-iris/sospechoso1.svg",
+      "perfil": "Realizaba guardia en consultorio 1 de planta baja, con atencion de pacientes y movilidad entre consultorio y farmacia.",
       "motivo": "La revision administrativa de la victima podia dejar en evidencia irregularidades en sus registros de guardia.",
-      "oportunidad": "Estaba de turno en la clinica durante toda la franja y podia circular por los pisos.",
+      "oportunidad": "Estaba de turno en la clinica durante toda la franja y tenia credencial con acceso a ambos pisos.",
       "secreto": "Cargaba horas de guardia no realizadas en algunas planillas.",
-      "declaracion": "Estuve en consultorio 1 casi toda la noche. Cerca de las 22:15 baje a farmacia de planta baja a buscar medicacion para una paciente y volvi al consultorio. No subi a la oficina de archivo antes de las 23:15. A las 23:15 subi a dejar un formulario firmado y encontre a Adriana en el piso."
+      "declaracion": "Estuve en consultorio 1 casi toda la noche atendiendo pacientes. Cerca de las 22:40 baje a farmacia de planta baja a buscar medicacion inyectable y volvi al consultorio. No subi a la oficina de archivo antes de las 23:15. A esa hora subi a dejar un formulario firmado y encontre a Adriana en el piso."
     },
     {
       "id": "s2",
       "nombre": "Noelia Benitez",
       "edad": 31,
       "ocupacion": "Enfermera de planta",
-      "relacionVictima": "Enfermera del turno noche; habia pedido cambios de horario que la victima no autorizo.",
-      "foto": "assets/caso-clinica/sospechoso2.svg",
-      "perfil": "Cumplia turno en planta baja con tareas de enfermeria y reposicion de materiales.",
-      "motivo": "La negativa de la victima a sus cambios de turno le generaba un conflicto laboral y personal.",
-      "oportunidad": "Tenia credencial para circular por areas internas durante la noche.",
+      "relacionVictima": "Enfermera del turno noche; habia pedido cambios de horario que la victima no autorizo y tenia pendiente una revision de retiros de farmacia.",
+      "foto": "assets/exp-clinica-santa-iris/sospechoso2.svg",
+      "perfil": "Cumplia turno en estacion de enfermeria y botiquin de planta baja, con tareas de reposicion de materiales y registro de medicacion.",
+      "motivo": "La negativa de la victima a sus cambios de turno y la revision de los retiros de ansioliticos le generaban un conflicto laboral y personal.",
+      "oportunidad": "Tenia credencial para circular por areas internas y habia sido citada a la planta alta durante la noche.",
       "secreto": "Retiraba ansioliticos del stock de farmacia sin registro para consumo personal.",
-      "declaracion": "Hice rondas en planta baja. Subi a planta alta alrededor de las 21:35 para buscar formularios al archivo secundario y baje enseguida. Despues de las 21:45 no volvi a subir. Estuve en estacion de enfermeria y sala de espera."
+      "declaracion": "Hice rondas en planta baja. Subi a planta alta alrededor de las 21:35 para buscar formularios al archivo secundario y baje cerca de las 21:45. Despues de las 21:45 no volvi a subir. Estuve en estacion de enfermeria y sala de espera hasta que se dio el aviso."
     },
     {
       "id": "s3",
       "nombre": "Facundo Vera",
       "edad": 29,
       "ocupacion": "Encargado de limpieza",
-      "relacionVictima": "Personal de limpieza; la victima habia dejado un reclamo por faltantes de insumos.",
-      "foto": "assets/caso-clinica/sospechoso3.svg",
+      "relacionVictima": "Personal de limpieza; la victima habia dejado un reclamo por faltantes de insumos y le habia citado para una notificacion.",
+      "foto": "assets/exp-clinica-santa-iris/sospechoso3.svg",
       "perfil": "Realizaba tareas de limpieza en ambos pisos con carro de insumos y credencial de servicio.",
       "motivo": "El reclamo por faltantes podia derivar en una sancion o la perdida de su trabajo.",
-      "oportunidad": "Circulaba por la clinica con credencial de servicio y acceso a areas operativas.",
+      "oportunidad": "Circulaba por la clinica con credencial de servicio y acceso a areas operativas y a la oficina de archivo.",
       "secreto": "Se llevaba insumos descartables de la clinica para revenderlos.",
       "declaracion": "Limpie sectores de planta baja hasta las 22:00. Despues estuve en lavanderia y deposito de planta baja ordenando ropa y materiales hasta las 22:40. No subi a planta alta despues de las 21:50."
     },
@@ -82,12 +84,25 @@
       "edad": 52,
       "ocupacion": "Contadora externa",
       "relacionVictima": "Prestaba servicio contable externo; la victima revisaba reportes de facturacion que ella preparaba.",
-      "foto": "assets/caso-clinica/sospechoso4.svg",
-      "perfil": "Asistio a la clinica esa noche para entregar documentacion administrativa.",
+      "foto": "assets/exp-clinica-santa-iris/sospechoso4.svg",
+      "perfil": "Asistio a la clinica esa noche para entregar documentacion administrativa y firmar planillas.",
       "motivo": "La revision de la victima podia detectar desajustes en reportes de facturacion a su cargo.",
-      "oportunidad": "Estuvo en la clinica durante la noche, en planta alta, antes del cierre.",
+      "oportunidad": "Estuvo en la clinica durante el comienzo de la noche, en el area de administracion de planta alta.",
       "secreto": "Habia desviado montos menores en rendiciones de facturacion.",
-      "declaracion": "Llegue a las 20:30 para entregar papeles a Adriana. Nos vimos en el area de administracion de planta alta, le deje la carpeta y me fui. Sali por la puerta principal alrededor de las 21:10 y no regrese."
+      "declaracion": "Llegue a las 20:30 para entregar papeles a Adriana. Nos vimos en el area de administracion de planta alta, firme unas planillas y me fui. Sali por la puerta principal alrededor de las 21:10 y no regrese."
+    },
+    {
+      "id": "s5",
+      "nombre": "Damin Ferrer",
+      "edad": 44,
+      "ocupacion": "Tecnico de mantenimiento externo",
+      "relacionVictima": "Contratista de mantenimiento; la victima habia reclamado por un arreglo de calefaccion incompleto en el archivo.",
+      "foto": "assets/exp-clinica-santa-iris/sospechoso5.svg",
+      "perfil": "Ingreso por la entrada trasera con maletin de herramientas para revisar la calefaccion de la Oficina de Archivo.",
+      "motivo": "El reclamo de la victima podia derivar en la rescision de su contrato con la clinica.",
+      "oportunidad": "Tenia orden de trabajo para acceder a la Oficina de Archivo de planta alta y credencial de entrada trasera esa noche.",
+      "secreto": "Habia facturado materiales que no reemplazo en una reparacion anterior.",
+      "declaracion": "Ingrese por la entrada trasera cerca de las 22:00 segun la orden de trabajo. Subi a revisar el radiador del archivo, cerre la puerta al bajar antes de las 22:20 y estuve en el pasillo posterior hasta retirarme por la misma entrada a las 22:50. No hable con Adriana esa noche."
     }
   ],
   "evidencias": [
@@ -95,115 +110,191 @@
       "id": "E-01",
       "tipo": "Forense",
       "titulo": "Informe medico-legal preliminar",
-      "descripcion": "Causa preliminar compatible con asfixia mecanica por constriccion cervical con elemento blando. Se observa marca compatible en region cervical. Estimacion de hora de muerte: entre 22:10 y 22:30. No se observan lesiones compatibles con caida desde altura ni signos de lucha extensa en el resto del cuerpo.",
+      "descripcion": "Causa preliminar compatible con asfixia mecanica por constriccion cervical con elemento blando de ancho aproximado de 4 cm. Se observan residuos de oxido de zinc y almidon en la piel del cuello. Hora estimada del hecho: entre 22:30 y 22:45 (hora sincronizada del servidor). No se observan lesiones por caida ni signos de lucha extensa. Dictamen definitivo pendiente de autopsia.",
       "foto": null
     },
     {
       "id": "E-02",
       "tipo": "Fisica",
       "titulo": "Fragmento de guante descartable",
-      "descripcion": "Fragmento de guante descartable azul hallado en el piso junto al escritorio (zona A). Presenta olor y residuo compatible con lavandina/limpiador clorado. El material corresponde a guante de uso de limpieza, talla mediana.",
+      "descripcion": "Fragmento de guante descartable azul, talla mediana, hallado en el piso junto al escritorio (zona A). Sin residuos quimicos identificables ni huellas aprovechables. El modelo y la talla corresponden tanto a la dotacion de limpieza como a los guantes de nitrilo del puesto de enfermeria.",
       "foto": null
     },
     {
       "id": "E-03",
       "tipo": "Fisica",
-      "titulo": "Boton plastico azul",
-      "descripcion": "Boton plastico azul de cuatro agujeros hallado en el pasillo de planta alta, cerca del acceso a la escalera (sector C). Presenta hilo azul oscuro desprendido.",
+      "titulo": "Boton plastico azul con hilo",
+      "descripcion": "Boton plastico azul de cuatro agujeros hallado en el pasillo de planta alta, cerca del acceso a la escalera (sector C), con hilo azul oscuro desprendido. La institucion utiliza el mismo modelo de boton tanto en los uniformes de limpieza como en las batas de enfermeria.",
       "foto": null
     },
     {
       "id": "E-04",
       "tipo": "Documento",
-      "titulo": "Registro electronico de accesos",
-      "descripcion": "20:31 ingreso tarjeta visitante (G. Soto) puerta principal. 21:08 egreso tarjeta visitante (G. Soto) puerta principal. 21:38 tarjeta S2 (Benitez) abre Archivo Secundario PA. 21:44 tarjeta S2 (Benitez) abre estacion enfermeria PB. 22:12 tarjeta S3 (Vera, servicio) abre Oficina/Archivo PA. 22:16 tarjeta S1 (Rios) abre Farmacia PB. 22:27 tarjeta S3 (Vera, servicio) abre Oficina/Archivo PA. 23:14 tarjeta S1 (Rios) abre acceso pasillo PA.",
-      "foto": null
+      "titulo": "Registro electronico de accesos (hora del servidor)",
+      "descripcion": "20:31 ingreso tarjeta visitante (G. Soto) puerta principal. 21:08 egreso tarjeta visitante. 21:36 tarjeta S2 abre Archivo Secundario PA. 21:44 tarjeta S2 abre estacion de enfermeria PB. 22:04 tarjeta S5 abre entrada trasera. 22:08 tarjeta S5 abre Oficina/Archivo PA. 22:18 tarjeta S5 cierra Oficina/Archivo PA. 22:26 tarjeta S3 abre Oficina/Archivo PA. 22:31 tarjeta S3 cierra Oficina/Archivo PA. 22:34 tarjeta S2 abre Oficina/Archivo PA. 22:43 tarjeta S1 abre Farmacia PB. 22:44 tarjeta S2 cierra Oficina/Archivo PA. 22:46 tarjeta S2 abre estacion de enfermeria PB. 22:50 tarjeta S5 egreso entrada trasera. 23:14 tarjeta S1 abre acceso pasillo PA.",
+      "foto": "assets/exp-clinica-santa-iris/evidencia-accesos.svg"
     },
     {
       "id": "E-05",
       "tipo": "Camara",
       "titulo": "Camara de planta baja (pasillo y escalera)",
-      "descripcion": "21:05 se observa a Graciela Soto retirarse hacia la puerta principal. 21:36 se observa a Noelia Benitez subir por escalera interna. 21:45 se observa a Noelia Benitez bajar por escalera interna. 22:08 se observa a Facundo Vera subir por escalera interna con carro/caddy de limpieza. 22:14 se observa a Marcelo Rios caminar desde consultorio 1 hacia farmacia. 22:29 se observa a Facundo Vera bajar por escalera interna hacia pasillo posterior. 23:14 se observa a Marcelo Rios subir por escalera interna.",
+      "descripcion": "21:05 se observa a Graciela Soto retirarse hacia la puerta principal. 21:34 Noelia Benitez sube por escalera interna. 21:44 Noelia Benitez baja por escalera interna. 22:05 se observa a Damin Ferrer en el pasillo posterior con maletin de herramientas. 22:20 Facundo Vera sube por escalera interna con carro de limpieza. 22:32 se registran dos figuras en la escalera en sentidos opuestos; el solapamiento de cuadros no permite distinguir el orden de paso. 22:41 Marcelo Rios camina desde consultorio 1 hacia farmacia. 23:14 Marcelo Rios sube por escalera interna. Todos los horarios corresponden al servidor sincronizado.",
       "foto": null
     },
     {
       "id": "E-06",
       "tipo": "Documento",
       "titulo": "Roster de turno y agenda de la victima",
-      "descripcion": "Roster turno noche 07/05: Medico de guardia Marcelo Rios; Enfermeria Noelia Benitez; Limpieza Facundo Vera (20:00-00:00). Agenda de Adriana Molina: '22:10 - Archivo PA - reunion por informe de faltantes con personal de limpieza de turno'.",
+      "descripcion": "Roster turno noche 07/05: Medico de guardia Marcelo Rios; Enfermeria Noelia Benitez; Limpieza Facundo Vera (20:00-00:00); mantenimiento externo Damin Ferrer (orden 22:00-22:50). Agenda manuscrita de Adriana Molina: '22:30 (hora del reloj del pasillo) - Archivo PA - entrega de notificacion a personal de limpieza', y a continuacion: 'reunion posterior con enfermeria por retiros de farmacia'.",
       "foto": null
     },
     {
       "id": "E-07",
       "tipo": "Documento",
-      "titulo": "Inventario de carro de limpieza",
-      "descripcion": "Planilla de carro de Facundo Vera: guantes descartables azules (1 par asignado), lavandina, desinfectante, bolsas, panos. Observacion al control: falta un guante azul del par asignado; el segundo guante esta en el carro.",
+      "titulo": "Inventario y control de carro de limpieza",
+      "descripcion": "Planilla del carro de Facundo Vera: guantes descartables azules (1 par asignado), lavandina, desinfectante, bolsas, panos. Observacion del supervisor a las 21:40: 'un guante azul deteriorado se descarta en lavanderia; se repone par completo desde deposito'. Al cierre del turno el par asignado figura completo y sin faltantes.",
       "foto": null
     },
     {
       "id": "E-08",
       "tipo": "Documento",
       "titulo": "Reporte de farmacia y movimientos",
-      "descripcion": "Registro de farmacia: faltantes de ansioliticos en controles previos. Movimientos del 07/05: 21:39 retiro registrado por sistema con credencial S2 (anotado como 'reposicion', sin vale firmado). 22:16 acceso y retiro de medicacion inyectable por S1 con registro de paciente de guardia. No se registran movimientos de S3 en farmacia.",
+      "descripcion": "Registro de farmacia: faltantes de ansioliticos en controles previos. Movimientos del 07/05: 21:39 retiro registrado por sistema con credencial S2 anotado como 'reposicion', sin vale firmado. 22:43 acceso y retiro de medicacion inyectable por S1 con receta de paciente de guardia. No se registran movimientos de S3 ni de S5 en farmacia.",
       "foto": null
     },
     {
       "id": "E-09",
       "tipo": "Digital",
       "titulo": "Borrador en computadora de la victima",
-      "descripcion": "Borrador sin enviar (21:55): 'Dejar asentado reclamo formal por faltantes de insumos. Reunion 22:10 en Archivo PA con personal de limpieza de turno para firma de notificacion.'",
+      "descripcion": "Borrador sin enviar guardado a las 21:55: 'Dejar asentado reclamo formal por faltantes de insumos. Entrega de notificacion a limpieza a las 22:30 segun reloj del pasillo. Luego revisar con enfermeria los retiros de ansioliticos y el inventario de botiquin'.",
       "foto": null
     },
     {
       "id": "E-10",
       "tipo": "Fisica",
       "titulo": "Prenda hallada en lavanderia (PB)",
-      "descripcion": "Chaqueta de uniforme de servicio azul con etiqueta interna 'F. Vera' hallada en canasto de ropa sucia de lavanderia (punto D). Le falta el boton superior delantero; el ojal presenta hilo azul oscuro roto. El boton faltante es compatible por tipo y color con E-03.",
+      "descripcion": "En el canasto de ropa sucia de lavanderia (punto D) se hallo una bata de enfermeria de color azul con etiqueta interna ilegible por lavados y mancha de almidon en la manga. Le falta el boton superior delantero; el ojal presenta hilo azul oscuro roto, compatible por tipo y color con E-03. En el mismo canasto hay prendas de uniforme de limpieza del turno.",
+      "foto": null
+    },
+    {
+      "id": "E-11",
+      "tipo": "Documento",
+      "titulo": "Inventario del botiquin de enfermeria",
+      "descripcion": "Control de botiquin firmado por Noelia Benitez a las 21:15: figura presente un rollo de vendaje elastico de 4 cm, lote AB-118. En el control posterior al hallazgo el rollo no se encuentra en el botiquin y no se registra reposicion ni devolucion. Los vendajes de ese lote contienen oxido de zinc y almidon.",
+      "foto": null
+    },
+    {
+      "id": "E-12",
+      "tipo": "Fisica",
+      "titulo": "Filamento de gasa en contenedor de lavanderia",
+      "descripcion": "Filamento de gasa blanca con residuos de oxido de zinc y almidon hallado dentro de una bolsa de residuos de enfermeria depositada en el contenedor de lavanderia de planta baja (punto D). Las caracteristicas del material son compatibles con los residuos descriptos en E-01 y con el lote registrado en E-11.",
+      "foto": null
+    },
+    {
+      "id": "E-13",
+      "tipo": "Documento",
+      "titulo": "Informe de sincronizacion horaria",
+      "descripcion": "Verificacion realizada a las 23:20 entre el reloj de pared del pasillo de planta alta, el reloj del consultorio 1 y el servidor de accesos/camaras: el reloj del pasillo de planta alta se encuentra 7 minutos atrasado respecto del servidor; el reloj del consultorio 1 y el servidor estan sincronizados. Las anotaciones manuscritas de la planta alta se realizan tomando como referencia el reloj del pasillo.",
+      "foto": null
+    },
+    {
+      "id": "E-14",
+      "tipo": "Documento",
+      "titulo": "Orden de trabajo de mantenimiento",
+      "descripcion": "Orden Nro. 418 firmada para Damin Ferrer: 'Revision de radiador y calefaccion en Oficina/Archivo PA, ingreso 22:00, egreso 22:50 por entrada trasera'. El registro de entrada trasera (E-04) y la camara del pasillo posterior (E-05) coinciden con la franja de la orden.",
+      "foto": null
+    },
+    {
+      "id": "E-15",
+      "tipo": "Testimonial",
+      "titulo": "Declaracion escrita de recepcion",
+      "descripcion": "La recepcionista de turno dejo constancia: 'A las 22:28 (hora del servidor) la senora Molina llamo para pedir que se demore el ingreso de visitantes a planta alta hasta que ella avise. No se registro ningun visitante despues de esa llamada. El reloj del pasillo de arriba siempre se ha visto atrasado respecto del mostrador'.",
+      "foto": null
+    },
+    {
+      "id": "E-16",
+      "tipo": "Documento",
+      "titulo": "Ficha de atencion de consultorio 1",
+      "descripcion": "Registro de pacientes del consultorio 1 de planta baja con sello del servidor: firmas de ingreso y egreso de pacientes a las 22:35 y 22:48, con anotaciones de evolucion manuscritas por el Dr. Marcelo Rios en ambas horas.",
+      "foto": null
+    },
+    {
+      "id": "E-17",
+      "tipo": "Fisica",
+      "titulo": "Sobre de arqueo sobre el escritorio",
+      "descripcion": "Sobre de arqueo abierto sobre el escritorio de la Oficina de Archivo (punto A). El conteo de efectivo y cheques realizado en el lugar coincide con el ultimo arqueo registrado a las 20:55, sin faltantes ni diferencias.",
+      "foto": null
+    },
+    {
+      "id": "E-18",
+      "tipo": "Documento",
+      "titulo": "Registro de bolsa de residuos biologicos",
+      "descripcion": "Planilla de cierre de enfermeria: bolsa RB-2272 pesada a las 22:45 con un incremento de 280 g respecto del turno anterior, depositada en el contenedor de residuos de lavanderia de planta baja (punto D). El asiento no lleva firma del operador que la deposito.",
       "foto": null
     }
   ],
   "lineaTiempo": [
     { "hora": "20:30", "evento": "Graciela Soto llega a la clinica para entregar documentacion administrativa.", "fuente": "Declaracion S4" },
     { "hora": "20:31", "evento": "Ingreso registrado de tarjeta visitante de Graciela Soto por puerta principal.", "fuente": "E-04" },
-    { "hora": "21:05", "evento": "Camara registra a Graciela Soto retirandose hacia la puerta principal.", "fuente": "E-05" },
-    { "hora": "21:08", "evento": "Egreso registrado de tarjeta visitante de Graciela Soto.", "fuente": "E-04" },
-    { "hora": "21:36", "evento": "Camara registra a Noelia Benitez subiendo por la escalera interna a planta alta.", "fuente": "E-05" },
-    { "hora": "21:38", "evento": "Tarjeta de Noelia Benitez abre Archivo Secundario de planta alta.", "fuente": "E-04" },
-    { "hora": "21:39", "evento": "Movimiento en farmacia con credencial de S2 anotado como reposicion sin vale firmado.", "fuente": "E-08" },
-    { "hora": "21:44", "evento": "Tarjeta de Noelia Benitez abre estacion de enfermeria en planta baja.", "fuente": "E-04" },
-    { "hora": "21:45", "evento": "Camara registra a Noelia Benitez bajando por la escalera interna.", "fuente": "E-05" },
-    { "hora": "21:55", "evento": "Se guarda borrador en computadora de la victima sobre reunion 22:10 en Archivo PA con personal de limpieza.", "fuente": "E-09" },
-    { "hora": "22:08", "evento": "Camara registra a Facundo Vera subiendo por escalera interna con caddy de limpieza.", "fuente": "E-05" },
-    { "hora": "22:10-22:30", "evento": "Franja estimada de la muerte segun informe medico-legal.", "fuente": "E-01" },
-    { "hora": "22:12", "evento": "Tarjeta de servicio de Facundo Vera abre Oficina/Archivo PA.", "fuente": "E-04" },
-    { "hora": "22:14", "evento": "Camara registra a Marcelo Rios caminando de consultorio 1 a farmacia en planta baja.", "fuente": "E-05" },
-    { "hora": "22:16", "evento": "Tarjeta de Marcelo Rios abre farmacia PB; retiro registrado de medicacion para paciente.", "fuente": "E-04 / E-08" },
-    { "hora": "22:27", "evento": "Tarjeta de servicio de Facundo Vera abre Oficina/Archivo PA.", "fuente": "E-04" },
-    { "hora": "22:29", "evento": "Camara registra a Facundo Vera bajando por escalera interna hacia pasillo posterior.", "fuente": "E-05" },
-    { "hora": "23:14", "evento": "Camara registra a Marcelo Rios subiendo por escalera interna.", "fuente": "E-05" },
-    { "hora": "23:15", "evento": "Marcelo Rios halla a la victima en la Oficina/Archivo PA y da aviso.", "fuente": "Acta de hallazgo / E-04" }
+    { "hora": "21:00", "evento": "Firma de planillas en administracion de planta alta entre Adriana Molina y Graciela Soto.", "fuente": "Declaracion S4 / E-06" },
+    { "hora": "21:08", "evento": "Egreso registrado de Graciela Soto por puerta principal.", "fuente": "E-04" },
+    { "hora": "21:15", "evento": "Noelia Benitez firma el inventario del botiquin con el rollo de vendaje elastico lote AB-118 presente.", "fuente": "E-11" },
+    { "hora": "21:20", "evento": "Reunion breve entre Adriana Molina y Marcelo Rios en administracion de planta alta por planillas de guardia.", "fuente": "E-06 / Declaracion S1" },
+    { "hora": "21:34", "evento": "Camara registra a Noelia Benitez subiendo por la escalera interna.", "fuente": "E-05" },
+    { "hora": "21:36", "evento": "Tarjeta de Noelia Benitez abre Archivo Secundario de planta alta.", "fuente": "E-04" },
+    { "hora": "21:39", "evento": "Movimiento en farmacia con credencial S2 anotado como reposicion sin vale firmado.", "fuente": "E-08" },
+    { "hora": "21:40", "evento": "Supervisor registra en la planilla del carro de limpieza el descarte de un guante azul deteriorado y la reposicion del par.", "fuente": "E-07" },
+    { "hora": "21:44", "evento": "Tarjeta S2 abre estacion de enfermeria PB y camara registra a Noelia Benitez bajando.", "fuente": "E-04 / E-05" },
+    { "hora": "21:50", "evento": "Damin Ferrer ingresa por la entrada trasera con maletin de herramientas.", "fuente": "E-05 / E-14" },
+    { "hora": "21:55", "evento": "Se guarda el borrador en la computadora de la victima con la notificacion a limpieza y la revision posterior con enfermeria.", "fuente": "E-09" },
+    { "hora": "22:04", "evento": "Tarjeta de Damin Ferrer abre la entrada trasera.", "fuente": "E-04" },
+    { "hora": "22:05", "evento": "Camara observa a Damin Ferrer en el pasillo posterior con maletin de herramientas.", "fuente": "E-05" },
+    { "hora": "22:08", "evento": "Tarjeta de Damin Ferrer abre Oficina/Archivo de planta alta segun orden de trabajo.", "fuente": "E-04 / E-14" },
+    { "hora": "22:18", "evento": "Tarjeta de Damin Ferrer cierra Oficina/Archivo de planta alta.", "fuente": "E-04" },
+    { "hora": "22:20", "evento": "Camara registra a Facundo Vera subiendo por la escalera interna con carro de limpieza.", "fuente": "E-05" },
+    { "hora": "22:26", "evento": "Tarjeta de Facundo Vera abre Oficina/Archivo de planta alta.", "fuente": "E-04" },
+    { "hora": "22:28", "evento": "La victima llama a recepcion para pedir que se demore el ingreso de visitantes a planta alta.", "fuente": "E-15" },
+    { "hora": "22:30 (hora del reloj PA)", "evento": "Cita de la agenda de la victima para entrega de notificacion a limpieza; equivale a 22:37 en hora del servidor.", "fuente": "E-06 / E-13" },
+    { "hora": "22:30-22:45", "evento": "Franja estimada del hecho segun informe medico-legal (hora del servidor).", "fuente": "E-01" },
+    { "hora": "22:31", "evento": "Tarjeta de Facundo Vera cierra Oficina/Archivo de planta alta.", "fuente": "E-04" },
+    { "hora": "22:32", "evento": "Camara registra dos figuras en la escalera en sentidos opuestos: Facundo Vera baja y Noelia Benitez sube.", "fuente": "E-05" },
+    { "hora": "22:34", "evento": "Tarjeta de Noelia Benitez abre Oficina/Archivo de planta alta.", "fuente": "E-04" },
+    { "hora": "22:35", "evento": "Firma de paciente en consultorio 1 de planta baja por el Dr. Marcelo Rios.", "fuente": "E-16" },
+    { "hora": "22:41", "evento": "Camara registra a Marcelo Rios caminando de consultorio 1 a farmacia en planta baja.", "fuente": "E-05" },
+    { "hora": "22:43", "evento": "Tarjeta de Marcelo Rios abre farmacia PB; retiro de medicacion inyectable con receta de paciente.", "fuente": "E-04 / E-08" },
+    { "hora": "22:44", "evento": "Tarjeta de Noelia Benitez cierra Oficina/Archivo de planta alta; camara la registra bajando por la escalera.", "fuente": "E-04 / E-05" },
+    { "hora": "22:45", "evento": "Bolsa RB-2272 de residuos biologicos pesada con incremento de 280 g y depositada en contenedor de lavanderia PB.", "fuente": "E-18" },
+    { "hora": "22:46", "evento": "Tarjeta de Noelia Benitez abre estacion de enfermeria de planta baja.", "fuente": "E-04" },
+    { "hora": "22:48", "evento": "Firma de egreso de paciente en consultorio 1 de planta baja por el Dr. Marcelo Rios.", "fuente": "E-16" },
+    { "hora": "22:50", "evento": "Tarjeta de Damin Ferrer registra egreso por entrada trasera.", "fuente": "E-04 / E-14" },
+    { "hora": "23:14", "evento": "Camara y tarjeta registran a Marcelo Rios subiendo por escalera interna hacia pasillo PA.", "fuente": "E-04 / E-05" },
+    { "hora": "23:15", "evento": "Marcelo Rios halla a la victima en la Oficina/Archivo de planta alta y da aviso.", "fuente": "Acta de hallazgo" },
+    { "hora": "23:20", "evento": "Verificacion de relojes: el reloj del pasillo de planta alta esta 7 minutos atrasado respecto del servidor.", "fuente": "E-13" }
   ],
   "resolucion": {
-    "culpableId": "s3",
-    "culpableNombre": "Facundo Vera",
-    "motivoReal": "La victima iba a formalizar un reclamo por faltantes de insumos que lo exponia a una sancion y a la perdida de su empleo, ademas de dejar al descubierto la sustraccion de materiales.",
-    "metodo": "Durante la reunion en la Oficina/Archivo de planta alta, ataco a la victima por constriccion cervical con un elemento blando disponible en su turno y luego bajo a planta baja para desprenderse de elementos comprometidos.",
+    "culpableId": "s2",
+    "culpableNombre": "Noelia Benitez",
+    "motivoReal": "La victima habia programado revisar con enfermeria los retiros de ansioliticos (E-08, E-09) y la negativa previa a sus cambios de turno agravaba su situacion laboral. Noelia temia perder el empleo y verse expuesta por el faltante de ansioliticos y del botiquin.",
+    "metodo": "Aprovecho el ingreso autorizado a la Oficina/Archivo de planta alta a las 22:34 (hora del servidor) para atacar a la victima por constriccion cervical con un vendaje elastico de 4 cm del botiquin de enfermeria (lote AB-118). Retiro el vendaje dentro de la bolsa de residuos biologicos RB-2272, la deposito en el contenedor de lavanderia a las 22:45 y bajo a estacion de enfermeria a las 22:44-22:46.",
     "reconstruccion": [
-      "La agenda y el borrador de la victima (E-06, E-09) muestran una reunion a las 22:10 en Archivo PA con personal de limpieza de turno; el roster (E-06) identifica a Facundo Vera como unico personal de limpieza en ese turno.",
-      "La declaracion de Facundo dice que permanecio en lavanderia PB de 22:00 a 22:40, pero la camara (E-05) lo registra subiendo a las 22:08 y bajando a las 22:29, y el registro de accesos (E-04) muestra uso de su tarjeta de servicio en Oficina/Archivo PA a las 22:12 y 22:27.",
-      "La franja estimada por el informe medico-legal (E-01) es 22:10-22:30, coincidente con la presencia de Facundo en la oficina segun accesos y camara (E-04, E-05).",
-      "El fragmento de guante descartable azul con residuo de limpiador (E-02) hallado junto al escritorio es compatible con el inventario de su carro (E-07), donde falta un guante azul del par asignado.",
-      "El boton azul hallado en el pasillo de planta alta (E-03) es compatible con la chaqueta de uniforme con etiqueta 'F. Vera' encontrada en lavanderia PB (E-10), a la que le falta un boton con hilo desprendido del mismo tipo.",
-      "Noelia Benitez queda descartada para la franja critica: subio 21:36 y bajo 21:45 (E-05), con accesos a Archivo Secundario y estacion de enfermeria (E-04); su movimiento en farmacia (E-08) explica su secreto pero no la ubica en la oficina en 22:10-22:30.",
-      "Marcelo Rios queda descartado para la franja critica: camara y accesos lo ubican en planta baja (consultorio/farmacia) a las 22:14-22:16 (E-04, E-05, E-08) y su subida a las 23:14 coincide con el hallazgo, no con la ventana de muerte.",
-      "Graciela Soto queda descartada: ingreso y egreso por puerta principal entre 20:31 y 21:08 (E-04) y camara de salida 21:05 (E-05), antes de la franja estimada del hecho."
+      "El informe forense (E-01) describe constriccion con elemento blando de aproximadamente 4 cm y residuos de oxido de zinc y almidon en el cuello, con una franja estimada de 22:30 a 22:45 en hora del servidor. El inventario de botiquin (E-11) acredita que Noelia Benitez firmo a las 21:15 la presencia de un rollo de vendaje elastico de 4 cm del lote AB-118, que luego no figura en el botiquin; ese lote contiene oxido de zinc y almidon.",
+      "El reloj de pared del pasillo de planta alta estaba 7 minutos atrasado (E-13). Por eso la cita escrita por la victima a las '22:30 (hora del reloj del pasillo)' en su agenda y borrador (E-06, E-09) corresponde en realidad a las 22:37 del servidor, no a las 22:30. Ese ajuste desplaza la reunión fuera del paso de Facundo Vera por la oficina (22:26-22:31, E-04) y la sitúa dentro del ingreso de Noelia Benitez (22:34-22:44, E-04).",
+      "La camara de escalera (E-05) registra a las 22:32 dos figuras cruzandose en sentidos opuestos, sin orden claro. El registro electronico (E-04) resuelve la ambiguedad: Facundo cierra la Oficina/Archivo a las 22:31 y Noelia la abre a las 22:34.",
+      "Noelia Benitez declaro que despues de las 21:45 no volvio a subir a planta alta (declaracion S2), pero la camara (E-05) la registra subiendo a las 22:32 y la tarjeta S2 abre y cierra la Oficina/Archivo a las 22:34 y 22:44 (E-04). Esa es la contradiccion central y es demostrable con dos fuentes independientes.",
+      "El filamento de gasa con oxido de zinc y almidon hallado en la bolsa de residuos de enfermeria depositada en lavanderia (E-12), el incremento de 280 g registrado en la bolsa RB-2272 a las 22:45 (E-18) y la ausencia del rollo de vendaje del botiquin (E-11) cierran la cadena fisica sin que ningun objeto lleve nombre ni iniciales.",
+      "Facundo Vera es un candidato valido: tenia motivo por el reclamo de insumos, mentio sobre no haber subido y estuvo en la Oficina/Archivo entre 22:26 y 22:31, dentro de la franja forense amplia (E-01, E-04, E-05). Sin embargo, la cita de la agenda corregida por E-13 era a las 22:37, posterior a su salida; el guante azul (E-02) y el boton (E-03) son compatibles con su dotacion y con la de enfermeria, y la planilla de las 21:40 (E-07) explica el guante faltante como un descarte registrado, no como indicio de agresion.",
+      "Marcelo Rios queda descartado para la franja critica: las firmas de pacientes en consultorio 1 a las 22:35 y 22:48 (E-16), la camara a las 22:41 (E-05) y la tarjeta en farmacia a las 22:43 (E-04, E-08) lo ubican en planta baja durante todo el intervalo 22:30-22:45. Su reunion con la victima a las 21:20 (E-06) explica el motivo sin darle oportunidad en ese momento.",
+      "Damin Ferrer tenia orden de trabajo para el archivo y acceso real (E-04, E-14), pero su ingreso a la Oficina/Archivo fue de 22:08 a 22:18, antes de la franja forense, y su egreso por entrada trasera a las 22:50 (E-04) es posterior al hallazgo de la bolsa de residuos en lavanderia (E-18).",
+      "Graciela Soto queda descartada por horario: ingreso 20:31 y egreso 21:08 por puerta principal (E-04), confirmado por camara a las 21:05 (E-05), antes de la reunion y del hecho.",
+      "El sobre de arqueo abierto (E-17) coincide con el ultimo conteo sin diferencias, por lo que el conflicto no era economico: los documentos de la victima (E-08, E-09) orientan la problematica hacia los registros de farmacia y botiquin."
     ],
-    "pistasClave": ["E-01", "E-02", "E-03", "E-04", "E-05", "E-06", "E-07", "E-09", "E-10"],
+    "pistasClave": ["E-01", "E-04", "E-05", "E-06", "E-09", "E-11", "E-12", "E-13", "E-18"],
     "distractores": [
-      "La auditoria sobre registros de guardia del Dr. Rios le da motivo, pero los accesos y la camara lo ubican en planta baja durante la franja critica.",
-      "El retiro irregular de ansioliticos por Noelia Benitez (E-08) explica su secreto y una mentira parcial, pero sus accesos y camara la descartan en la ventana 22:10-22:30.",
-      "Los desajustes de facturacion vinculados a Graciela Soto le dan motivo, pero los registros de ingreso/egreso la ubican fuera de la clinica antes del hecho.",
-      "El sobre de arqueo abierto en el escritorio sugiere un movil economico general, pero no identifica por si mismo quien tuvo acceso en la franja clave."
+      "El fragmento de guante azul (E-02) y el boton plastico azul (E-03) son compatibles por igual con la dotacion de limpieza y con la bata de enfermeria hallada en lavanderia (E-10); no identifican a ningun sospechoso por si solos.",
+      "La mentira de Facundo Vera sobre no haber subido a planta alta (declaracion S3 vs. E-04/E-05) es real y esta demostrada, pero responde a su secreto laboral y a la reunion de las 22:30 (hora atrasada = 22:37 real, E-13), posterior a su salida de la oficina.",
+      "El regimen de horas de guardia del Dr. Rios (E-06, declaracion S1) y su paso a farmacia (E-08) le dan motivo, pero E-16, E-05 y E-04 lo ubican en planta baja en la franja critica.",
+      "El acceso de Damin Ferrer al archivo (E-04, E-14) y el reclamo previo de la victima lo vuelven plausible, pero su permanencia en la oficina termino a las 22:18 (E-04).",
+      "Los desajustes de facturacion vinculados a Graciela Soto y el sobre de arqueo abierto (E-17) sugieren un movil economico general, descartado por el conteo en orden y por su egreso a las 21:08 (E-04)."
     ]
   }
 }

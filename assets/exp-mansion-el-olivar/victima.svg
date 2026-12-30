@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <defs>
+    <linearGradient id="bgpexpmansionelolivarvictimasvg" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0%" stop-color="#dbd4c7"/><stop offset="100%" stop-color="#c3baaa"/></linearGradient>
+    <linearGradient id="skpexpmansionelolivarvictimasvg" x1="0.3" y1="0" x2="0.8" y2="1"><stop offset="0%" stop-color="#c89a78"/><stop offset="100%" stop-color="#9f7052"/></linearGradient>
+    <radialGradient id="clpexpmansionelolivarvictimasvg" cx="35%" cy="46%" r="20%"><stop offset="0%" stop-color="#c4887e" stop-opacity="0.22"/><stop offset="100%" stop-color="#c4887e" stop-opacity="0"/></radialGradient>
+    <radialGradient id="crpexpmansionelolivarvictimasvg" cx="65%" cy="46%" r="20%"><stop offset="0%" stop-color="#c4887e" stop-opacity="0.22"/><stop offset="100%" stop-color="#c4887e" stop-opacity="0"/></radialGradient>
+    <filter id="sfpexpmansionelolivarvictimasvg"><feDropShadow dx="0" dy="1.5" stdDeviation="1.4" flood-color="#000" flood-opacity="0.12"/></filter>
+    <style>.lb{font-family:Georgia,'Times New Roman',serif;fill:#5a5650}.sb{font-family:Georgia,'Times New Roman',serif;fill:#6a665f}</style>
+  </defs>
+  <rect width="400" height="500" fill="url(#bgpexpmansionelolivarvictimasvg)"/>
+  <rect x="18" y="18" width="364" height="464" fill="#ece7de" stroke="#a9a49a" stroke-width="2"/>
+  <rect x="40" y="40" width="320" height="340" fill="#dcd6cb" stroke="#b8b2a8" stroke-width="1"/>
+  <line x1="40" y1="362" x2="360" y2="362" stroke="#c6c0b5" stroke-width="1"/>
+  <g filter="url(#sfpexpmansionelolivarvictimasvg)"><path d="M76 382 C102 316 150 298 200 296 C250 298 298 316 324 382 Z" fill="#2f3338"/>
+        <path d="M166 300 L200 368 L234 300 L214 300 L200 328 L186 300 Z" fill="#ebe7df"/>
+        <path d="M200 328 L192 382 L208 382 Z" fill="#7c3b3b"/>
+        <path d="M166 300 L188 382 M234 300 L212 382" stroke="#23272b" stroke-width="2" fill="none"/></g>
+  <path d="M182 266 L178 310 C188 320 212 320 222 310 L218 266 Z" fill="url(#skpexpmansionelolivarvictimasvg)"/>
+  <path d="M182 270 C190 284 210 284 218 270 L218 290 C210 300 190 300 182 290 Z" fill="#9c725b" opacity="0.3"/>
+  <ellipse cx="140" cy="176" rx="9" ry="15" fill="#c89a78"/>
+  <ellipse cx="260" cy="176" rx="9" ry="15" fill="#9f7052"/>
+  <g filter="url(#sfpexpmansionelolivarvictimasvg)"><path d="M142 158 C142 106 168 78 200 78 C232 78 258 106 258 158 C258 210 242 254 200 272 C158 254 142 210 142 158 Z" fill="url(#skpexpmansionelolivarvictimasvg)"/></g>
+  <path d="M142 214 C156 248 178 264 200 270 C222 264 244 248 258 214 C246 248 224 264 200 270 C176 264 154 248 142 214 Z" fill="#a1765e" opacity="0.2"/>
+  <ellipse cx="170" cy="192" rx="22" ry="14" fill="url(#clpexpmansionelolivarvictimasvg)"/><ellipse cx="230" cy="192" rx="22" ry="14" fill="url(#crpexpmansionelolivarvictimasvg)"/>
+  <path d="M140 164 C138 114 160 80 200 78 C240 80 262 114 260 164 C252 142 242 128 230 124 C216 138 184 138 170 124 C158 128 148 142 140 164 Z" fill="#9a938b"/>
+        <path d="M152 138 C162 112 182 100 200 98 C218 100 238 112 248 138 C232 120 218 114 200 114 C182 114 168 120 152 138 Z" fill="#e8e3da" opacity="0.45"/>
+  <path d="M160 156 Q178 146 194 152" stroke="#9a938b" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <path d="M206 152 Q222 146 240 156" stroke="#9a938b" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <path d="M164 178 Q178 170 192 178 Q178 184 164 178 Z" fill="#f2efec" stroke="#5a5552" stroke-width="1.2"/>
+  <circle cx="179" cy="177.5" r="4.3" fill="#5b4638"/><circle cx="179" cy="177.5" r="2.7" fill="#35281f"/><circle cx="180.7" cy="175.9" r="1.3" fill="#fff" opacity="0.9"/>
+  <path d="M208 178 Q222 170 236 178 Q222 184 208 178 Z" fill="#f2efec" stroke="#5a5552" stroke-width="1.2"/>
+  <circle cx="223" cy="177.5" r="4.3" fill="#5b4638"/><circle cx="223" cy="177.5" r="2.7" fill="#35281f"/><circle cx="224.7" cy="175.9" r="1.3" fill="#fff" opacity="0.9"/>
+  <path d="M198 154 L196 172 L190 200" fill="none" stroke="#ae866f" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M190 200 Q196 206 200 207 Q205 206 210 200" fill="none" stroke="#9e7661" stroke-width="1.9" stroke-linecap="round"/>
+  
+  
+  <path d="M184 232 Q200 240 216 232" fill="none" stroke="#9a6f64" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M160 212 Q156 198 158 186 M240 212 Q244 198 242 186 M184 148 Q200 144 216 148" stroke="#a5826e" stroke-width="1" fill="none" opacity="0.55"/>
+  
+  
+  <text x="200" y="410" class="lb" font-size="13" text-anchor="middle" letter-spacing="2">ARCHIVO POLICIAL</text>
+  <text x="200" y="436" class="lb" font-size="17" text-anchor="middle" font-weight="700">DEL OLMO, HERNAN</text>
+  <text x="200" y="458" class="lb" font-size="12" text-anchor="middle" font-weight="400">VICTIMA</text>
+</svg>

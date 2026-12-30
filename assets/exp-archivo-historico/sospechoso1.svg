@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <defs>
+    <linearGradient id="bgpexparchivohistoricosospechoso1svg" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0%" stop-color="#ddd4c3"/><stop offset="100%" stop-color="#c7bba6"/></linearGradient>
+    <linearGradient id="skpexparchivohistoricosospechoso1svg" x1="0.3" y1="0" x2="0.8" y2="1"><stop offset="0%" stop-color="#d8b290"/><stop offset="100%" stop-color="#b88965"/></linearGradient>
+    <radialGradient id="clpexparchivohistoricosospechoso1svg" cx="35%" cy="46%" r="20%"><stop offset="0%" stop-color="#c4887e" stop-opacity="0.22"/><stop offset="100%" stop-color="#c4887e" stop-opacity="0"/></radialGradient>
+    <radialGradient id="crpexparchivohistoricosospechoso1svg" cx="65%" cy="46%" r="20%"><stop offset="0%" stop-color="#c4887e" stop-opacity="0.22"/><stop offset="100%" stop-color="#c4887e" stop-opacity="0"/></radialGradient>
+    <filter id="sfpexparchivohistoricosospechoso1svg"><feDropShadow dx="0" dy="1.5" stdDeviation="1.4" flood-color="#000" flood-opacity="0.12"/></filter>
+    <style>.lb{font-family:Georgia,'Times New Roman',serif;fill:#5a5650}.sb{font-family:Georgia,'Times New Roman',serif;fill:#6a665f}</style>
+  </defs>
+  <rect width="400" height="500" fill="url(#bgpexparchivohistoricosospechoso1svg)"/>
+  <rect x="18" y="18" width="364" height="464" fill="#ece7de" stroke="#a9a49a" stroke-width="2"/>
+  <rect x="40" y="40" width="320" height="340" fill="#dcd6cb" stroke="#b8b2a8" stroke-width="1"/>
+  <line x1="40" y1="362" x2="360" y2="362" stroke="#c6c0b5" stroke-width="1"/>
+  <g filter="url(#sfpexparchivohistoricosospechoso1svg)"><path d="M76 382 C100 316 148 298 200 296 C252 298 300 316 324 382 Z" fill="#eef1f2"/>
+        <path d="M200 296 L174 382 L200 348 L226 382 Z" fill="#dce3e6"/>
+        <path d="M170 302 L200 346 L230 302" fill="none" stroke="#c5cfd4" stroke-width="1.2"/>
+        <path d="M200 320 L200 382" stroke="#c5cfd4" stroke-width="1.2"/>
+        <rect x="238" y="340" width="28" height="24" rx="2" fill="#dce3e6" opacity="0.7"/></g>
+  <path d="M182 266 L178 310 C188 320 212 320 222 310 L218 266 Z" fill="url(#skpexparchivohistoricosospechoso1svg)"/>
+  <path d="M182 270 C190 284 210 284 218 270 L218 290 C210 300 190 300 182 290 Z" fill="#9c725b" opacity="0.3"/>
+  <ellipse cx="140" cy="176" rx="9" ry="15" fill="#d8b290"/>
+  <ellipse cx="260" cy="176" rx="9" ry="15" fill="#b88965"/>
+  <g filter="url(#sfpexparchivohistoricosospechoso1svg)"><path d="M142 158 C142 106 168 78 200 78 C232 78 258 106 258 158 C258 210 242 254 200 272 C158 254 142 210 142 158 Z" fill="url(#skpexparchivohistoricosospechoso1svg)"/></g>
+  <path d="M142 214 C156 248 178 264 200 270 C222 264 244 248 258 214 C246 248 224 264 200 270 C176 264 154 248 142 214 Z" fill="#a1765e" opacity="0.2"/>
+  <ellipse cx="170" cy="192" rx="22" ry="14" fill="url(#clpexparchivohistoricosospechoso1svg)"/><ellipse cx="230" cy="192" rx="22" ry="14" fill="url(#crpexparchivohistoricosospechoso1svg)"/>
+  <circle cx="200" cy="74" r="26" fill="#7d746b"/>
+        <path d="M138 166 C136 108 162 76 200 76 C238 76 264 108 262 166 C254 138 244 122 228 118 C214 134 186 134 172 118 C156 122 146 138 138 166 Z" fill="#7d746b"/>
+        <path d="M158 118 C172 104 188 98 200 98 C212 98 228 104 242 118 C230 112 214 108 200 108 C186 108 170 112 158 118 Z" fill="#000" opacity="0.13"/>
+  <path d="M160 156 Q178 146 194 152" stroke="#7d746b" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <path d="M206 152 Q222 146 240 156" stroke="#7d746b" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <path d="M164 178 Q178 170 192 178 Q178 184 164 178 Z" fill="#f2efec" stroke="#5a5552" stroke-width="1.2"/>
+  <circle cx="179" cy="177.5" r="4.3" fill="#5b4638"/><circle cx="179" cy="177.5" r="2.7" fill="#35281f"/><circle cx="180.7" cy="175.9" r="1.3" fill="#fff" opacity="0.9"/>
+  <path d="M208 178 Q222 170 236 178 Q222 184 208 178 Z" fill="#f2efec" stroke="#5a5552" stroke-width="1.2"/>
+  <circle cx="223" cy="177.5" r="4.3" fill="#5b4638"/><circle cx="223" cy="177.5" r="2.7" fill="#35281f"/><circle cx="224.7" cy="175.9" r="1.3" fill="#fff" opacity="0.9"/>
+  <path d="M198 154 L196 172 L190 200" fill="none" stroke="#ae866f" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M190 200 Q196 206 200 207 Q205 206 210 200" fill="none" stroke="#9e7661" stroke-width="1.9" stroke-linecap="round"/>
+  
+  
+  <path d="M184 232 Q200 240 216 232" fill="none" stroke="#9a6f64" stroke-width="1.8" stroke-linecap="round"/>
+  
+  <g fill="none" stroke="#4b4844" stroke-width="2"><circle cx="178" cy="178" r="17"/><circle cx="222" cy="178" r="17"/><path d="M195 176 Q200 173 205 176 M161 176 L146 172 M239 176 L254 172"/></g>
+  
+  <text x="200" y="410" class="lb" font-size="13" text-anchor="middle" letter-spacing="2">ARCHIVO POLICIAL</text>
+  <text x="200" y="436" class="lb" font-size="17" text-anchor="middle" font-weight="700">LEMOS, BEATRIZ</text>
+  <text x="200" y="458" class="lb" font-size="12" text-anchor="middle" font-weight="400">SOSPECHOSO — S1</text>
+</svg>

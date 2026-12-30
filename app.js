@@ -11,8 +11,8 @@
 (() => {
   'use strict';
 
-  const STORAGE_KEY = 'expedientes.catalogo.v1';
-  const ACTIVE_KEY = 'expedientes.activo.v1';
+  const STORAGE_KEY = 'expedientes.catalogo.v2';
+  const ACTIVE_KEY = 'expedientes.activo.v2';
 
   /** @type {{ casos: any[], activoId: string|null, resueltoPorCaso: Record<string, any> }} */
   const state = {
@@ -815,9 +815,7 @@
 
   // ---------- init ----------
   function getBundledCases() {
-    if (Array.isArray(window.CASOS_INCLUIDOS)) return window.CASOS_INCLUIDOS;
-    if (window.CASO_EJEMPLO && typeof window.CASO_EJEMPLO === 'object') return [window.CASO_EJEMPLO];
-    return [];
+    return Array.isArray(window.CASOS_INCLUIDOS) ? window.CASOS_INCLUIDOS : [];
   }
 
   function mergeBundledCases() {
@@ -843,10 +841,10 @@
     // Cargar casos incluidos (embebidos para file://). No pisa casos ya guardados por el usuario.
     mergeBundledCases();
 
-    // Fallback: si no hay embebidos, intentar fetch del ejemplo
+    // Fallback: si no hay embebidos, intentar fetch del primer expediente del catalogo
     if (!state.casos.length) {
       try {
-        const res = await fetch('data/caso-ejemplo.json', { cache: 'no-store' });
+        const res = await fetch('data/caso-clinica-santa-iris.json', { cache: 'no-store' });
         if (res.ok) {
           const data = await res.json();
           const result = validateCase(data);

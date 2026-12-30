@@ -71,22 +71,27 @@
           <details class="prompt-details">
             <summary class="prompt-summary">Ver plantilla de prompt (2 fases)</summary>
             <div class="prompt-block" id="prompt-template">
-<pre class="prompt-pre">FASE 1 — DISENO LOGICO INTERNO (no mostrar al jugador)
-Define en privado:
-- Culpable (uno solo), movil real, metodo y acceso/oportunidad.
-- Coartada real de cada inocente y su mentira/secreto menor (no ligada al crimen).
-- Linea de tiempo completa y coherente (hora por hora).
-- Lista de pistas fisicas/documentales que prueban al culpable y lista de pistas que descartan a cada inocente.
-- Verifica: ningun inocente es "culpable obvio"; cada inocente tiene motivo, oportunidad verificable y secreto menor.
+<pre class="prompt-pre">FASE 1 — DISENO LOGICO INTERNO (no mostrar al jugador, no redactar documentos aun)
+Define en privado, antes de escribir una sola linea del expediente:
+- Culpable unico, movil real, metodo exacto, arma/elemento y via de acceso.
+- 5 sospechosos: para CADA uno (incluidos los inocentes) define motivo plausible, oportunidad real o coartada verificable, secreto/mentira menor y que evidencia demuestra esa contradiccion.
+- Diseno de confusion controlada (elige y combina, no en todos los casos igual):
+  * al menos un inocente con acceso real a la escena y pistas fisicas ambiguas que lo vuelvan candidato serio;
+  * descarte de cada inocente que exija encadenar 2 o mas evidencias (nunca un solo log/camara que lo borre de golpe);
+  * opcional (1 o 2 casos de cada 5): desfase/confusion horaria entre relojes, fichas manuscritas y servidor, o pista plantada / error de registro, con evidencia que demuestre cual es la hora o el registro veraz (RN-07).
+- Linea de tiempo completa, coherente y con fuente por evento.
+- 14 a 18 evidencias cruzadas: forenses, fisicas, documentales, camaras, digitales y testimoniales, sin nombres ni iniciales que delaten.
+- Verifica que el culpable no sea "obvio": ninguna evidencia lo senala por si sola y los demas candidatos tienen acceso, motivo y mentira demostrable.
 
 FASE 2 — REDACCION DEL EXPEDIENTE PUBLICO
-Redacta el caso como investigador objetivo que NO resolvio el caso.
+Redacta los documentos desde la perspectiva objetiva y fria de un investigador que todavia NO resolvio el caso.
 Reglas innegociables:
-- No senalar ni insinuar al culpable (sin adjetivos acusatorios, sin enfasis delator).
-- Todos los sospechosos con perfil equilibrado (motivo, oportunidad/coartada verificable, secreto/mentira menor).
-- 100% de la informacion para resolver debe estar dentro del expediente (sin datos externos).
-- Contradicciones solo si son mentiras intencionales y existe evidencia que las demuestre.
-- Incluir TODOS los bloques: caratula, victima, escenaCrimen, sospechosos (3-5), evidencias, lineaTiempo, resolucion (separada).
+- Cero revelacion directa o accidental: no senalar, no usar adjetivos acusatorios ni dar enfasis delator (RN-01).
+- Equilibrio de sospechosos: mismos detalles, tono y nivel de descripcion para los 5 (RN-02).
+- 100% de la informacion necesaria dentro del expediente; sin datos implicitos ni interrogatorios (RN-03).
+- Contradicciones solo si son mentiras intencionales, y debe existir evidencia que demuestre cada una (RN-07).
+- Bloque "resolucion" completamente aislado del expediente publico; la interfaz y la impresion nunca lo renderizan (RN-04 / RN-05).
+- Incluir TODOS los bloques: caratula, victima, escenaCrimen, sospechosos (5), evidencias (14-18), lineaTiempo, resolucion.
 
 Entrega: un unico JSON con esta estructura:
 {
@@ -99,7 +104,7 @@ Entrega: un unico JSON con esta estructura:
   "lineaTiempo":[{"hora","evento","fuente"}],
   "resolucion":{"culpableId","culpableNombre","motivoReal","metodo","reconstruccion":[],"pistasClave":[],"distractores":[]}
 }
-Usa fotos como rutas/URLs (ej. "assets/foto.jpg"). IDs de sospechosos: s1..sN. IDs de evidencias: E-01..</pre>
+Usa fotos como rutas/URLs (ej. "assets/foto.jpg"). IDs de sospechosos: s1..s5. IDs de evidencias: E-01..E-18. Todas las "fuente" de lineaTiempo deben citar IDs existentes o el Acta de hallazgo.</pre>
             </div>
             <div class="btn-row">
               <button class="btn btn-ghost btn-small" id="btn-copiar-prompt" type="button">Copiar plantilla</button>
@@ -109,10 +114,13 @@ Usa fotos como rutas/URLs (ej. "assets/foto.jpg"). IDs de sospechosos: s1..sN. I
           <div class="audit-box">
             <p class="audit-title">Checklist de auditoria (RN-09)</p>
             <ul class="audit-list">
-              <li><label><input type="checkbox" class="audit-check"> Ninguna pista delata al culpable.</label></li>
-              <li><label><input type="checkbox" class="audit-check"> Hay pruebas para descartar a cada inocente.</label></li>
-              <li><label><input type="checkbox" class="audit-check"> La resolucion solo usa hechos del expediente.</label></li>
-              <li><label><input type="checkbox" class="audit-check"> Linea de tiempo coherente (RN-07).</label></li>
+              <li><label><input type="checkbox" class="audit-check"> Ninguna pista delata al culpable ni lo vuelve "obvio" (RN-01 / RN-02).</label></li>
+              <li><label><input type="checkbox" class="audit-check"> Los 5 sospechosos tienen motivo, oportunidad y secreto/mentira menor.</label></li>
+              <li><label><input type="checkbox" class="audit-check"> Hay 14-18 evidencias cruzadas y se puede descartar a cada inocente con 2 o mas pruebas.</label></li>
+              <li><label><input type="checkbox" class="audit-check"> Cada contradiccion/mentira tiene al menos una evidencia que la demuestra (RN-07).</label></li>
+              <li><label><input type="checkbox" class="audit-check"> Si hay desfase horario o registro manipulado, una evidencia fija la hora/registro real.</label></li>
+              <li><label><input type="checkbox" class="audit-check"> La resolucion solo usa hechos del expediente y esta aislada (RN-04).</label></li>
+              <li><label><input type="checkbox" class="audit-check"> Linea de tiempo coherente con fuentes validas (RN-07).</label></li>
             </ul>
             <p class="audit-note">La app valida estructura; esta auditoria narrativa es responsabilidad del creador.</p>
           </div>
@@ -371,7 +379,6 @@ Usa fotos como rutas/URLs (ej. "assets/foto.jpg"). IDs de sospechosos: s1..sN. I
   </footer>
 
   <script src="data/casos.js"></script>
-  <script src="data/caso-ejemplo.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

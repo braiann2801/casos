@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+  <defs><style>
+    .title{font-family:Georgia,'Times New Roman',serif;fill:#3f3c37;font-weight:700}
+    .label{font-family:Georgia,'Times New Roman',serif;fill:#4f4b45}
+    .small{font-family:Georgia,'Times New Roman',serif;fill:#5a5650;font-size:12px}
+    .room{fill:#f4f1ea;stroke:#6d6860;stroke-width:2}
+    .area{fill:none;stroke:#6d6860;stroke-width:2}
+    .mark{fill:none;stroke:#8b3a3a;stroke-width:2}
+    .markt{font-family:Georgia,'Times New Roman',serif;fill:#8b3a3a;font-size:11px;font-weight:700}
+  </style></defs>
+  <rect width="900" height="620" fill="#ddd8ce"/>
+  <rect x="18" y="18" width="864" height="584" fill="#efece5" stroke="#8a857d" stroke-width="2"/>
+  <text x="450" y="48" class="title" font-size="21" text-anchor="middle">HOSPITAL SAN ROQUE — PABELLON NORTE (3º PISO)</text>
+  <text x="450" y="68" class="small" text-anchor="middle">Expediente EXP-2026-311-HSR · Escena principal: Cuarto de Medicacion</text>
+  <rect x="60" y="90" width="780" height="440" class="area"/>
+  
+  <rect x="60" y="100" width="230" height="160" class="room"/>
+  <text x="175" y="176" class="label" font-size="13" text-anchor="middle">CUARTO DE MEDICACION</text>
+  <text x="175" y="194" class="small" text-anchor="middle">(escena principal)</text>
+  <rect x="290" y="100" width="160" height="160" class="room"/>
+  <text x="370" y="180" class="label" font-size="13" text-anchor="middle">ARMARIO DE ESTUPEFACIENTES</text>
+  
+  <rect x="450" y="100" width="170" height="160" class="room"/>
+  <text x="535" y="180" class="label" font-size="13" text-anchor="middle">SALA AISLAMIENTO 312</text>
+  
+  <rect x="620" y="100" width="220" height="160" class="room"/>
+  <text x="730" y="180" class="label" font-size="13" text-anchor="middle">ESTACION DE ENFERMERIA</text>
+  
+  <rect x="60" y="260" width="780" height="100" class="room"/>
+  <text x="450" y="306" class="label" font-size="13" text-anchor="middle">PASILLO CENTRAL</text>
+  <text x="450" y="324" class="small" text-anchor="middle">camara · reloj de pared</text>
+  <rect x="60" y="360" width="220" height="170" class="room"/>
+  <text x="170" y="445" class="label" font-size="13" text-anchor="middle">FARMACIA DE GUARDIA</text>
+  
+  <rect x="280" y="360" width="220" height="170" class="room"/>
+  <text x="390" y="445" class="label" font-size="13" text-anchor="middle">ASCENSOR DE SERVICIO</text>
+  
+  <rect x="500" y="360" width="170" height="170" class="room"/>
+  <text x="585" y="445" class="label" font-size="13" text-anchor="middle">CONSULTORIO</text>
+  
+  <rect x="670" y="360" width="170" height="170" class="room"/>
+  <text x="755" y="445" class="label" font-size="13" text-anchor="middle">ESCALERA</text>
+  
+  
+  
+  <circle cx="175" cy="205" r="10" class="mark"/><text x="175" y="209" class="markt" text-anchor="middle">A</text>
+  <circle cx="140" cy="140" r="10" class="mark"/><text x="140" y="144" class="markt" text-anchor="middle">B</text>
+  <circle cx="250" cy="140" r="10" class="mark"/><text x="250" y="144" class="markt" text-anchor="middle">C</text>
+  <circle cx="235" cy="230" r="10" class="mark"/><text x="235" y="234" class="markt" text-anchor="middle">D</text>
+  <text x="60" y="572" class="small">A: ubicacion de la victima</text><text x="470" y="572" class="small">B: ficha de estupefacientes</text><text x="60" y="589" class="small">C: bandeja · ampolla vacia</text><text x="470" y="589" class="small">D: contenedor de punzantes</text>
+  <text x="60" y="608" class="small">Reloj de pared del pabellon 11 minutos adelantado respecto del servidor (E-06).</text>
+</svg>

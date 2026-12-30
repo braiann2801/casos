@@ -1,8 +1,10 @@
 {
-  "version": 1,
+  "version": 2,
   "casos": [
-    "./caso-ejemplo.json",
     "./caso-clinica-santa-iris.json",
-    "./caso-mansion-el-olivar.json"
+    "./caso-hotel-mirador-214.json",
+    "./caso-mansion-el-olivar.json",
+    "./caso-hospital-san-roque.json",
+    "./caso-archivo-historico.json"
   ]
 }

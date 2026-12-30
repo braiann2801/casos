@@ -1,0 +1,281 @@
+{
+  "id": "caso-hospital-san-roque",
+  "caratula": {
+    "codigo": "EXP-2026-311-HSR",
+    "titulo": "Turno de madrugada en el Pabellon Norte",
+    "locacion": "Hospital General San Roque, Pabellon Norte, 3º piso - Cuarto de Medicacion y sala de aislamiento 312",
+    "fechaHoraHecho": "2026-06-09 02:55 - 03:10 (estimada, hora del servidor)",
+    "fechaReporte": "2026-06-09 04:05",
+    "unidad": "Division de Investigaciones - Unidad de Homicidios",
+    "resumenPolicial": "La jefa de enfermeria del Pabellon Norte, Rita Echeverria (54), fue hallada sin vida en el cuarto de medicacion del 3º piso durante la madrugada del 09/06/2026. El personal de enfermeria dio aviso al constatar que no respondia. Se preservaron el cuarto, la sala de aislamiento 312, el pasillo y el area de farmacia. Se relevaron accesos electronicos, camaras, fichas manuscritas de medicacion y registros de stock controlado. Se solicita extremar el cotejo entre la hora del reloj del pabellon y la hora del servidor antes de interpretar los horarios declarados."
+  },
+  "victima": {
+    "nombre": "Rita Beatriz Echeverria",
+    "edad": 54,
+    "ocupacion": "Jefa de enfermeria del Pabellon Norte",
+    "foto": "assets/exp-hospital-san-roque/victima.svg",
+    "descripcionFisica": "Cabello gris recogido, complexion media, 1,63 m.",
+    "contexto": "Habia iniciado una revision del stock controlado de morfina y de las recetas de guardia, y habia citado a personal de farmacia y enfermeria para el cierre del turno. Se encontraba en el cuarto de medicacion revisando la ficha de estupefacientes al momento del hecho.",
+    "causaPreliminar": "Fallecimiento compatible con depresion respiratoria por administracion intravenosa de morfina en dosis elevada. Se observa un sitio de puncion en brazo derecho y no se registran signos de lucha. Dictamen definitivo pendiente de autopsia y toxicologia.",
+    "pertenencias": [
+      "Credencial de jefatura",
+      "Telefono institucional",
+      "Estetoscopio",
+      "Carpeta de control de estupefacientes"
+    ]
+  },
+  "escenaCrimen": {
+    "lugar": "Cuarto de medicacion, Pabellon Norte, 3º piso, Hospital General San Roque",
+    "foto": "assets/exp-hospital-san-roque/escena.svg",
+    "descripcionFoto": "Plano del 3º piso del Pabellon Norte: cuarto de medicacion (escena principal), sala de aislamiento 312, pasillo central con camara, armario de estupefacientes, estacion de enfermeria, ascensor de servicio y acceso a farmacia. Se marca el reloj de pared del pabellon.",
+    "actaHallazgo": "A las 04:05 la enfermera Silvia Caceres hallo a Rita Echeverria recostada junto al mostrador del cuarto de medicacion (punto A), sin respuesta. La puerta estaba cerrada sin signos de forzamiento. Sobre el mostrador se encontraba la carpeta de control de estupefacientes abierta (punto B), una ficha manuscrita con anotaciones de hora y una bandeja de devolucion con una ampolla vacia (punto C). En el contenedor de residuos punzantes se hallo una jeringa y una aguja (punto D). No se observaron signos de desorden ni lucha.",
+    "observaciones": [
+      "El cuarto de medicacion dispone de un lector de codigo de barras sincronizado con el servidor del hospital.",
+      "El reloj de pared del pasillo del Pabellon Norte es independiente del servidor y se utiliza para las anotaciones manuscritas del pabellon.",
+      "La camara del pasillo registra imagen en blanco y negro y no permite distinguir colores de batas ni distintivos.",
+      "Se preservaron fichas, ampollas, jeringa, contenedor de punzantes y registros electronicos para peritaje."
+    ]
+  },
+  "sospechosos": [
+    {
+      "id": "s1",
+      "nombre": "Carlos Mendoza",
+      "edad": 54,
+      "ocupacion": "Medico de guardia del Pabellon Norte",
+      "relacionVictima": "Companero de guardia; la victima auditaba las prescripciones de morfina del pabellon.",
+      "foto": "assets/exp-hospital-san-roque/sospechoso1.svg",
+      "perfil": "Cubrio la guardia medica del pabellon durante la madrugada, con atencion en consultorio y visitas a sala de aislamiento.",
+      "motivo": "La revision de recetas de la victima podia dejar en evidencia prescripciones duplicadas a su nombre.",
+      "oportunidad": "Permanecia en el pabellon y tenia credencial de acceso al cuarto de medicacion.",
+      "secreto": "Habia firmado dos recetas de morfina con el mismo numero de orden en turnos distintos.",
+      "declaracion": "Estuve en guardia en el consultorio del pabellon. A las 03:10 (hora del servidor) subi al cuarto de medicacion por una indicacion de la doctora Echeverria, pero ya no respondia; llame a enfermeria y baje. No abri el armario de estupefacientes en esa franja."
+    },
+    {
+      "id": "s2",
+      "nombre": "Silvia Caceres",
+      "edad": 41,
+      "ocupacion": "Enfermera de sala",
+      "relacionVictima": "Subordinada de la victima; tenia un sumario administrativo iniciado por un error de dosificacion.",
+      "foto": "assets/exp-hospital-san-roque/sospechoso2.svg",
+      "perfil": "Cumplia el cambio de turno de madrugada en la estacion de enfermeria del Pabellon Norte.",
+      "motivo": "El sumario iniciado por la victima podia derivar en una sancion y en el traslado de su puesto.",
+      "oportunidad": "Tenia credencial E-11 para el cuarto de medicacion y entro en el cuarto durante la franja estimada del hecho.",
+      "secreto": "Anotaba horas de administracion distintas de las reales en las fichas para cubrir retrasos del turno.",
+      "declaracion": "Cambie turno a las 03:15 segun el reloj del pabellon y entre al cuarto de medicacion recien a esa hora, despues de que la doctora Echeverria no respondiera al llamado. Antes de las 03:15 no pase por el cuarto. Alli encontre la ampolla en la bandeja y di aviso a las 04:05."
+    },
+    {
+      "id": "s3",
+      "nombre": "Nestor Gimenez",
+      "edad": 33,
+      "ocupacion": "Celador de traslados",
+      "relacionVictima": "Personal de traslado del pabellon; habia sido sancionado por la victima por dejar una puerta abierta.",
+      "foto": "assets/exp-hospital-san-roque/sospechoso3.svg",
+      "perfil": "Realizaba traslados de pacientes entre pisos con camilla y registraba cada movimiento en el sistema.",
+      "motivo": "La sancion reciente y el riesgo de perder el turno fijo le generaban un conflicto con la victima.",
+      "oportunidad": "Circulaba por el pasillo del Pabellon Norte y tenia credencial de acceso a areas comunes del piso.",
+      "secreto": "Permitia el ingreso de acompanantes a areas restringidas sin registrarlos a cambio de propinas.",
+      "declaracion": "Hice el traslado de la paciente de la sala 312 a planta baja entre las 02:41 y las 02:52, firme el receptor y volvi al Pabellon Norte cerca de las 03:20. No entre al cuarto de medicacion ni tuve contacto con la doctora Echeverria."
+    },
+    {
+      "id": "s4",
+      "nombre": "Paula Roldan",
+      "edad": 29,
+      "ocupacion": "Farmacautica de guardia",
+      "relacionVictima": "Encargada del stock controlado; la victima habia detectado diferencias en el lote de morfina y la habia citado.",
+      "foto": "assets/exp-hospital-san-roque/sospechoso4.svg",
+      "perfil": "Cubrio la farmacia de guardia y tenia llave compartida del armario de estupefacientes junto con la jefa de enfermeria.",
+      "motivo": "La denuncia sobre faltantes de ampollas del lote M-88 podia costarle el puesto y derivar en una causa administrativa.",
+      "oportunidad": "Credencial F-04 con acceso al cuarto de medicacion y llave del armario de estupefacientes durante la franja.",
+      "secreto": "Habia sustraido ampollas del stock controlado para consumo personal y habia ocultado el faltante en los conteos previos.",
+      "declaracion": "Cerré la farmacia cerca de las 02:45 y subi al cuarto de medicacion a las 02:54 para dejar la reposicion del lote M-88 y retirar la ficha de estupefacientes. Estuve menos de cinco minutos y volvi a farmacia antes de las 03:05. No administre medicacion a la doctora Echeverria."
+    },
+    {
+      "id": "s5",
+      "nombre": "Andres Vidal",
+      "edad": 47,
+      "ocupacion": "Tecnico de mantenimiento",
+      "relacionVictima": "Contratista del hospital; la victima habia reclamado por un arreglo electrico pendiente en el pasillo del pabellon.",
+      "foto": "assets/exp-hospital-san-roque/sospechoso5.svg",
+      "perfil": "Acudio de madrugada con maletin de herramientas para el cambio de un tablero electrico en el pasillo Norte.",
+      "motivo": "Los reclamos reiterados de la victima podian derivar en la rescision de su contrato de mantenimiento.",
+      "oportunidad": "Estuvo en el pasillo del Pabellon Norte en la franja posterior al ingreso de otros turnos y tenia credencial A-05.",
+      "secreto": "Utilizaba el cuarto de medicacion para cargar su telefono y guardar herramientas sin autorizacion.",
+      "declaracion": "Ingrese por el ascensor de servicio a las 03:15 para cambiar un tablero electrico del pasillo Norte segun la orden de trabajo. No entre al cuarto de medicacion y no tuve contacto con la doctora Echeverria."
+    }
+  ],
+  "evidencias": [
+    {
+      "id": "E-01",
+      "tipo": "Forense",
+      "titulo": "Informe medico-legal y toxicologico preliminar",
+      "descripcion": "Deceso compatible con depresion respiratoria por morfina administrada por via intravenosa en brazo derecho. La concentracion y el sitio de punccion indican administracion entre 02:50 y 03:00 y deceso entre 02:55 y 03:10, todos en hora del servidor. No se observan lesiones de lucha. Se recupero una aguja del calibre utilizado en el contenedor de punzantes del cuarto.",
+      "foto": null
+    },
+    {
+      "id": "E-02",
+      "tipo": "Fisica",
+      "titulo": "Jeringa en contenedor de punzantes",
+      "descripcion": "Jeringa de 5 ml hallada en la bolsa de residuos punzantes del cuarto de medicacion (punto D). Presenta una huella parcial de guante de nitrilo talla M, compatible tanto con los guantes de farmacia como con los de estacion de enfermeria, provistos por el mismo proveedor.",
+      "foto": null
+    },
+    {
+      "id": "E-03",
+      "tipo": "Documento",
+      "titulo": "Ficha de control de estupefacientes",
+      "descripcion": "Ficha manuscrita abierta sobre el mostrador (punto B) con anotaciones en la hora del reloj del pabellon: '03:06 - ampolla M-88 - sala 312'. El asiento no lleva firma de administracion ni nombre de quien lo escribio.",
+      "foto": null
+    },
+    {
+      "id": "E-04",
+      "tipo": "Documento",
+      "titulo": "Registro electronico de accesos (hora del servidor)",
+      "descripcion": "02:48 credencial F-04 abre armario de estupefacientes. 02:54 credencial F-04 abre cuarto de medicacion. 03:00 credencial F-04 cierra cuarto de medicacion. 03:02 credencial E-11 abre cuarto de medicacion. 03:07 credencial E-11 cierra cuarto. 03:10 credencial C-02 abre cuarto. 03:13 credencial C-02 cierra cuarto. 03:15 credencial A-05 registra acceso al pasillo Norte. 04:05 apertura del cuarto por personal de enfermeria.",
+      "foto": "assets/exp-hospital-san-roque/evidencia-accesos.svg"
+    },
+    {
+      "id": "E-05",
+      "tipo": "Camara",
+      "titulo": "Camara del pasillo del Pabellon Norte",
+      "descripcion": "Imagen en blanco y negro, hora del servidor: 02:47 una persona con bata sale del area de farmacia hacia el cuarto de medicacion; 02:54 entra al cuarto; 03:00 sale; 03:02 entra otra persona; 03:07 sale; 03:10 entra una tercera persona y sale a las 03:13; 03:15 una persona con maletin ingresa por el ascensor de servicio; 04:05 se produce el aviso. No se distinguen colores de bata ni rostros.",
+      "foto": null
+    },
+    {
+      "id": "E-06",
+      "tipo": "Documento",
+      "titulo": "Informe de calibracion horaria",
+      "descripcion": "Verificacion realizada a las 04:30: el reloj de pared del Pabellon Norte se encuentra 11 minutos adelantado respecto del servidor de accesos y camaras. Las fichas manuscritas del pabellon se completan con la hora del reloj de pared; los registros de farmacia y del lector de codigo de barras usan la hora del servidor.",
+      "foto": null
+    },
+    {
+      "id": "E-07",
+      "tipo": "Documento",
+      "titulo": "Planilla de turno 02:00-04:00 (hora del pabellon)",
+      "descripcion": "Turno rotulado 02:00-04:00 segun el reloj del pabellon, equivalente a 01:49-03:49 en hora del servidor: Carlos Mendoza (medico de guardia), Silvia Caceres (enfermera de sala), Paula Roldan (farmacia de guardia), Nestor Gimenez (celador de traslados). Andrés Vidal figura con orden de mantenimiento 03:00-05:00 hora del pabellon (02:49-04:49 servidor).",
+      "foto": null
+    },
+    {
+      "id": "E-08",
+      "tipo": "Documento",
+      "titulo": "Acta de revision de stock de la victima",
+      "descripcion": "Acta del 06/06/2026 firmada por Rita Echeverria: diferencias en el stock controlado de morfina lote M-88 y citacion a farmacia y enfermeria para el cierre del turno del 09/06.",
+      "foto": null
+    },
+    {
+      "id": "E-09",
+      "tipo": "Digital",
+      "titulo": "Correo de la victima al comite de farmacia",
+      "descripcion": "Correo enviado el 09/06 a las 01:40 (hora del servidor) por Rita Echeverria: 'A las 03:00 presento las diferencias de stock del lote M-88 y las recetas duplicadas de la guardia anterior. Queda citada la farmacia de turno'.",
+      "foto": null
+    },
+    {
+      "id": "E-10",
+      "tipo": "Documento",
+      "titulo": "Matriz de llaves y credenciales",
+      "descripcion": "Armario de estupefacientes: apertura con doble llave, una en poder de la jefa de enfermeria y otra en poder de la farmaceutica de guardia; ningun otro rol tiene llave. Cuarto de medicacion: credenciales habilitadas F-04 (farmacia), E-11 (enfermeria), C-02 (medico) y A-05 (mantenimiento, solo areas comunes).",
+      "foto": null
+    },
+    {
+      "id": "E-11",
+      "tipo": "Fisica",
+      "titulo": "Ampolla vacia en bandeja de devolucion",
+      "descripcion": "Ampolla vacia de morfina del lote M-88 hallada en la bandeja de devolucion del cuarto (punto C), con etiqueta de destino 'sala 312' pero sin firma de administracion ni registro de lectura de paciente.",
+      "foto": null
+    },
+    {
+      "id": "E-12",
+      "tipo": "Documento",
+      "titulo": "Registro del lector de codigo de barras del cuarto",
+      "descripcion": "Lector sincronizado con el servidor: 02:55 lectura de una ampolla de morfina lote M-88. No se registran otras lecturas de estupefacientes entre 02:55 y 03:07.",
+      "foto": null
+    },
+    {
+      "id": "E-13",
+      "tipo": "Documento",
+      "titulo": "Ficha de administracion de enfermeria",
+      "descripcion": "Ficha del turno firmada por Silvia Caceres con hora manuscrita '03:15' (hora del reloj del pabellon, equivalente a 03:04 del servidor segun E-06). El registro electronico (E-04) y la camara (E-05) muestran su entrada al cuarto a las 03:02 del servidor (03:13 del reloj del pabellon) y su salida a las 03:07 (03:18 del reloj).",
+      "foto": null
+    },
+    {
+      "id": "E-14",
+      "tipo": "Testimonial",
+      "titulo": "Declaracion de paciente de la sala 312",
+      "descripcion": "Paciente internada en aislamiento declaro: 'Cerca de las 03:00 segun el reloj del pabellon entre una persona con bata clara y mascarilla; no era la enfermera de siempre y me pidio que no abriera la puerta. No pude verle el rostro. La doctora Echeverria no volvio a entrar despues'.",
+      "foto": null
+    },
+    {
+      "id": "E-15",
+      "tipo": "Documento",
+      "titulo": "Registro de recetas y nota de aclaracion",
+      "descripcion": "Dos recetas de morfina con el mismo numero de orden firmadas por Carlos Mendoza en turnos distintos, con nota de aclaracion del medico adjunta: 'Duplicacion por error de carga, sin dispensa efectiva de la segunda orden'.",
+      "foto": null
+    },
+    {
+      "id": "E-16",
+      "tipo": "Documento",
+      "titulo": "Orden de trabajo de mantenimiento",
+      "descripcion": "Orden para Andres Vidal: 'Cambio de tablero electrico en pasillo Norte, 03:00 a 05:00 hora del pabellon'. El ingreso por ascensor de servicio se registro a las 03:15 del servidor (E-04, E-05), dentro de la franja de la orden.",
+      "foto": null
+    },
+    {
+      "id": "E-17",
+      "tipo": "Documento",
+      "titulo": "Registro de traslado de paciente",
+      "descripcion": "Registro del celador Nestor Gimenez: traslado de la paciente de la sala 312 a planta baja por ascensor sur entre 02:41 y 02:52 (hora del servidor), con firma del receptor en planta baja a las 02:52.",
+      "foto": null
+    },
+    {
+      "id": "E-18",
+      "tipo": "Testimonial",
+      "titulo": "Declaracion de recepcion de planta baja",
+      "descripcion": "Personal de recepcion dejo constancia: 'Nestor Gimenez volvio al Pabellon Norte a las 03:20 (hora del servidor), despues de completar el traslado; no paso por el cuarto de medicacion'.",
+      "foto": null
+    }
+  ],
+  "lineaTiempo": [
+    { "hora": "01:40", "evento": "Rita Echeverria envia correo al comite de farmacia anunciando la revision de stock M-88 y recetas duplicadas.", "fuente": "E-09" },
+    { "hora": "01:49-03:49 (servidor)", "evento": "Franja del turno rotulado 02:00-04:00 segun el reloj del Pabellon Norte (+11 minutos).", "fuente": "E-06 / E-07" },
+    { "hora": "02:41-02:52", "evento": "Nestor Gimenez traslada a la paciente de la sala 312 a planta baja y firma el receptor.", "fuente": "E-17" },
+    { "hora": "02:47", "evento": "Camara del pasillo registra a una persona saliendo del area de farmacia hacia el cuarto de medicacion.", "fuente": "E-05" },
+    { "hora": "02:48", "evento": "Credencial F-04 abre el armario de estupefacientes.", "fuente": "E-04 / E-10" },
+    { "hora": "02:49 (reloj pabellon: 03:00)", "evento": "Paciente de la sala 312 refiere el ingreso de una persona con bata clara y mascarilla.", "fuente": "E-14 / E-06" },
+    { "hora": "02:50-03:00", "evento": "Ventana estimada de administracion de morfina segun informe forense.", "fuente": "E-01" },
+    { "hora": "02:54", "evento": "Credencial F-04 abre el cuarto de medicacion; camara registra el ingreso.", "fuente": "E-04 / E-05" },
+    { "hora": "02:55", "evento": "El lector de codigo de barras registra una ampolla de morfina lote M-88; equivale a 03:06 en el reloj del pabellon.", "fuente": "E-12 / E-06 / E-03" },
+    { "hora": "02:55-03:10", "evento": "Franja estimada del deceso segun informe medico-legal.", "fuente": "E-01" },
+    { "hora": "03:00", "evento": "Credencial F-04 cierra el cuarto de medicacion; camara registra la salida.", "fuente": "E-04 / E-05" },
+    { "hora": "03:02", "evento": "Credencial E-11 abre el cuarto de medicacion; camara registra el ingreso de Silvia Caceres.", "fuente": "E-04 / E-05 / E-13" },
+    { "hora": "03:04 (reloj pabellon: 03:15)", "evento": "Silvia Caceres firma la ficha de administracion con la hora del reloj del pabellon.", "fuente": "E-13 / E-06" },
+    { "hora": "03:07", "evento": "Credencial E-11 cierra el cuarto de medicacion.", "fuente": "E-04 / E-05" },
+    { "hora": "03:10", "evento": "Credencial C-02 abre el cuarto de medicacion; camara registra el ingreso de Carlos Mendoza.", "fuente": "E-04 / E-05" },
+    { "hora": "03:13", "evento": "Credencial C-02 cierra el cuarto de medicacion.", "fuente": "E-04 / E-05" },
+    { "hora": "03:15", "evento": "Credencial A-05 registra el ingreso de Andres Vidal al pasillo Norte con maletin.", "fuente": "E-04 / E-05 / E-16" },
+    { "hora": "03:20", "evento": "Nestor Gimenez regresa al Pabellon Norte segun recepcion de planta baja.", "fuente": "E-18" },
+    { "hora": "04:05", "evento": "Silvia Caceres halla a la victima en el cuarto de medicacion y da aviso.", "fuente": "Acta de hallazgo / E-04" },
+    { "hora": "04:30", "evento": "Verificacion de relojes: el reloj del Pabellon Norte esta 11 minutos adelantado respecto del servidor.", "fuente": "E-06" }
+  ],
+  "resolucion": {
+    "culpableId": "s4",
+    "culpableNombre": "Paula Roldan",
+    "motivoReal": "La victima habia detectado faltantes de morfina del lote M-88 y habia citado a farmacia para presentar la diferencia al comite (E-08, E-09). Paula temia perder el puesto y quedar expuesta por las ampollas sustraidas.",
+    "metodo": "Abrio el armario de estupefacientes con su llave a las 02:48, preparo una jeringa con morfina del lote M-88 y la administro a Rita Echeverria en el cuarto de medicacion entre 02:54 y 03:00 (hora del servidor). Intento encubrir el origen de la dosis anotando en la ficha manuscrita la hora del reloj adelantado (03:06 = 02:55 servidor) y dejando una ampolla vacia etiquetada para la sala 312 sin firma de administracion.",
+    "reconstruccion": [
+      "El reloj de pared del Pabellon Norte estaba 11 minutos adelantado (E-06). Por eso la anotacion '03:06' de la ficha de estupefacientes (E-03) equivale a las 02:55 del servidor, confirmada por el lector de codigo de barras del cuarto (E-12). Sin ese ajuste, la ficha parece posterior al ingreso de Silvia Caceres; con el ajuste, es anterior.",
+      "La apertura del armario de estupefacientes a las 02:48 con credencial F-04 (E-04) y la matriz de llaves (E-10) muestran que solo la jefa de enfermeria y la farmaceutica de guardia podian acceder a las ampollas de morfina. Paula Roldan era la farmaceutica de turno (E-07).",
+      "La camara del pasillo (E-05) y el registro de accesos (E-04) ubican a F-04 en el cuarto de medicacion de 02:54 a 03:00, exactamente dentro de la ventana de administracion estimada por la forense (02:50-03:00, E-01). La declaracion de Paula (S4) admite ese ingreso pero lo presenta como una reposicion rutinaria.",
+      "La dosis letal y la aguja recuperada en el contenedor de punzantes (E-01) junto a la jeringa con huella parcial de guante de nitrilo (E-02) no distinguen entre farmacia y enfermeria, porque ambas areas usan el mismo guante. El elemento que resuelve la ambiguedad no es la huella sino la cadena de acceso al armario y la hora corregida.",
+      "Silvia Caceres es la candidata mas fuerte entre los inocentes: tenia motivo por el sumario, ingreso al cuarto de medicacion a las 03:02 dentro de la franja de deceso (E-04, E-05) y mintio sobre su horario (declaracion S2 vs. E-13). Sin embargo, la ficha que firmo con '03:15' (hora pared = 03:04 servidor, E-13) es posterior a la lectura de la ampolla de las 02:55 (E-12), y no tenia llave del armario de estupefacientes (E-10). Su mentira se explica por el secreto de alterar horas en las fichas.",
+      "La declaracion de la paciente de la sala 312 (E-14) situa a una persona con bata clara y mascarilla cerca de las 03:00 del reloj del pabellon, es decir 02:49 del servidor, antes de la entrada de Silvia (03:02) y coincidente con la salida de Paula de farmacia (02:47, E-05).",
+      "Carlos Mendoza queda descartado: ingreso al cuarto a las 03:10 y cerro a las 03:13 (E-04, E-05), posterior a la ventana de administracion (E-01). Las recetas duplicadas (E-15) explican su motivo y su secreto, no su presencia en el momento del hecho.",
+      "Nestor Gimenez queda descartado por registro continuo: traslado entre 02:41 y 02:52 con firma de receptor (E-17) y regreso al Pabellon Norte a las 03:20 (E-18), sin acceso al cuarto de medicacion (E-04).",
+      "Andres Vidal queda descartado: ingreso registrado a las 03:15 (E-04, E-05), conforme a la orden de trabajo ajustada por el desfase horario (E-06, E-16), y sin llave del armario de estupefacientes (E-10)."
+    ],
+    "pistasClave": ["E-01", "E-03", "E-04", "E-05", "E-06", "E-08", "E-09", "E-10", "E-12", "E-13", "E-14"],
+    "distractores": [
+      "La ficha manuscrita '03:06 - ampolla M-88' (E-03) parece ubicar el uso de la ampolla despues del cambio de turno de Silvia Caceres; el desfase de 11 minutos (E-06) y el lector de barras (E-12) la sitúan en realidad a las 02:55 del servidor.",
+      "La huella parcial de guante de nitrilo en la jeringa (E-02) es compatible por igual con farmacia y con enfermeria; no distingue a Paula Roldan de Silvia Caceres.",
+      "La mentira de Silvia sobre su hora de ingreso (declaracion S2 vs. E-13) y su sumario administrativo la vuelven una sospechosa solida, pero E-10, E-12 y E-13 la descartan para la administracion letal.",
+      "Las recetas duplicadas de Carlos Mendoza (E-15) y la orden de mantenimiento de Andres Vidal con horario aparente de 03:00 (E-16) se aclaran con la calibracion horaria (E-06) y los accesos electronicos (E-04).",
+      "La ampolla vacia etiquetada para la sala 312 (E-11) sugiere una administracion a la paciente de aislamiento, pero no registra firma ni lectura de paciente y la paciente refiere la visita de una persona distinta de la enfermera habitual (E-14)."
+    ]
+  }
+}

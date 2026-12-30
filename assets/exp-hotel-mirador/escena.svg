@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+  <defs><style>
+    .title{font-family:Georgia,'Times New Roman',serif;fill:#3f3c37;font-weight:700}
+    .label{font-family:Georgia,'Times New Roman',serif;fill:#4f4b45}
+    .small{font-family:Georgia,'Times New Roman',serif;fill:#5a5650;font-size:12px}
+    .room{fill:#f4f1ea;stroke:#6d6860;stroke-width:2}
+    .area{fill:none;stroke:#6d6860;stroke-width:2}
+    .mark{fill:none;stroke:#8b3a3a;stroke-width:2}
+    .markt{font-family:Georgia,'Times New Roman',serif;fill:#8b3a3a;font-size:11px;font-weight:700}
+  </style></defs>
+  <rect width="900" height="620" fill="#ddd8ce"/>
+  <rect x="18" y="18" width="864" height="584" fill="#efece5" stroke="#8a857d" stroke-width="2"/>
+  <text x="450" y="48" class="title" font-size="21" text-anchor="middle">HOTEL MIRADOR — HABITACION 214 Y AREAS DE SERVICIO</text>
+  <text x="450" y="68" class="small" text-anchor="middle">Expediente EXP-2026-214-HM · Plano de la habitacion, pasillo 2º piso y recepcion</text>
+  <rect x="60" y="90" width="780" height="440" class="area"/>
+  
+  <rect x="60" y="100" width="240" height="170" class="room"/>
+  <text x="180" y="181" class="label" font-size="13" text-anchor="middle">HABITACION 214</text>
+  <text x="180" y="199" class="small" text-anchor="middle">(escena principal)</text>
+  <rect x="300" y="100" width="110" height="170" class="room"/>
+  <text x="355" y="185" class="label" font-size="13" text-anchor="middle">BANO</text>
+  
+  <rect x="60" y="270" width="350" height="90" class="room"/>
+  <text x="235" y="311" class="label" font-size="13" text-anchor="middle">BALCON</text>
+  <text x="235" y="329" class="small" text-anchor="middle">pestillo interno abierto</text>
+  <rect x="60" y="360" width="350" height="170" class="room"/>
+  <text x="235" y="441" class="label" font-size="13" text-anchor="middle">PASILLO 2º PISO</text>
+  <text x="235" y="459" class="small" text-anchor="middle">camara de pasillo</text>
+  <rect x="410" y="100" width="120" height="140" class="room"/>
+  <text x="470" y="170" class="label" font-size="13" text-anchor="middle">HAB. 216</text>
+  
+  <rect x="530" y="100" width="120" height="140" class="room"/>
+  <text x="590" y="170" class="label" font-size="13" text-anchor="middle">HAB. 217</text>
+  
+  <rect x="650" y="100" width="150" height="140" class="room"/>
+  <text x="725" y="170" class="label" font-size="13" text-anchor="middle">ASCENSOR</text>
+  
+  <rect x="410" y="240" width="390" height="110" class="room"/>
+  <text x="605" y="291" class="label" font-size="13" text-anchor="middle">ESCALERA DE SERVICIO</text>
+  <text x="605" y="309" class="small" text-anchor="middle">acceso a deposito</text>
+  <rect x="410" y="350" width="390" height="180" class="room"/>
+  <text x="605" y="436" class="label" font-size="13" text-anchor="middle">BAR / AREA DE SERVICIO</text>
+  <text x="605" y="454" class="small" text-anchor="middle">planta baja</text>
+  <rect x="790" y="100" width="50" height="140" class="room"/>
+  <text x="815" y="166" class="label" font-size="13" text-anchor="middle">308</text>
+  <text x="815" y="184" class="small" text-anchor="middle">3º piso</text>
+  <rect x="85" y="140" width="90" height="45" fill="#d6d1c7" stroke="#7a766f" stroke-width="1.5"/><text x="130" y="167" class="small" text-anchor="middle">escritorio</text>
+        <rect x="205" y="130" width="75" height="100" fill="#dcd6cb" stroke="#7a766f" stroke-width="1.5"/><text x="242" y="185" class="small" text-anchor="middle">cama</text>
+  
+  <circle cx="130" cy="162" r="10" class="mark"/><text x="130" y="166" class="markt" text-anchor="middle">A</text>
+  <circle cx="235" cy="300" r="10" class="mark"/><text x="235" y="304" class="markt" text-anchor="middle">B</text>
+  <circle cx="175" cy="215" r="10" class="mark"/><text x="175" y="219" class="markt" text-anchor="middle">C</text>
+  <text x="60" y="572" class="small">A: escritorio · taza y botella</text><text x="470" y="572" class="small">B: puerta balcon</text><text x="60" y="589" class="small">C: ubicacion de la victima</text>
+  <text x="60" y="608" class="small">Registro de cerradura electronica sincronizado con el servidor del hotel (E-04).</text>
+</svg>

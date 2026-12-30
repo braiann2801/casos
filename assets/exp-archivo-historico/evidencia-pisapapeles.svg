@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+  <defs>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#b8925e"/><stop offset="55%" stop-color="#8a663c"/><stop offset="100%" stop-color="#5e4427"/></linearGradient>
+    <style>
+      .title{font-family:Georgia,'Times New Roman',serif;fill:#3f3c37;font-weight:700}
+      .small{font-family:Georgia,'Times New Roman',serif;fill:#5a5650;font-size:12px}
+      .mono{font-family:'Courier New',monospace;fill:#4f4b45;font-size:13px}
+    </style>
+  </defs>
+  <rect width="900" height="620" fill="#ddd8ce"/>
+  <rect x="18" y="18" width="864" height="584" fill="#efece5" stroke="#8a857d" stroke-width="2"/>
+  <text x="450" y="52" class="title" font-size="20" text-anchor="middle">EVIDENCIA FISICA — PISAPAPELES DE BRONCE (E-02)</text>
+  <text x="450" y="72" class="small" text-anchor="middle">Deposito B, escritorio de control (punto B) · Archivo Historico Provincial</text>
+  <rect x="60" y="95" width="780" height="400" fill="#e6e0d5" stroke="#b8b1a4" stroke-width="1.5"/>
+  <g stroke="#9a9388" stroke-width="1" opacity="0.6">
+    <line x1="110" y1="120" x2="110" y2="470"/><line x1="210" y1="120" x2="210" y2="470"/>
+    <line x1="310" y1="120" x2="310" y2="470"/><line x1="410" y1="120" x2="410" y2="470"/>
+    <line x1="510" y1="120" x2="510" y2="470"/><line x1="610" y1="120" x2="610" y2="470"/>
+    <line x1="710" y1="120" x2="710" y2="470"/><line x1="790" y1="120" x2="790" y2="470"/>
+  </g>
+  <ellipse cx="450" cy="420" rx="180" ry="26" fill="#000" opacity="0.12"/>
+  <path d="M330 300 L360 225 L540 225 L570 300 L555 370 L345 370 Z" fill="url(#bronze)" stroke="#5a4025" stroke-width="2"/>
+  <rect x="340" y="215" width="220" height="26" rx="6" fill="#9c7849" stroke="#5a4025" stroke-width="2"/>
+  <path d="M355 260 L545 260 M350 330 L550 330" stroke="#d4b384" stroke-width="2" opacity="0.35"/>
+  <circle cx="450" cy="296" r="18" fill="#6f4e2d" stroke="#d4b384" stroke-width="1.5" opacity="0.8"/>
+  <path d="M470 250 Q505 268 522 298 Q505 328 475 338" fill="none" stroke="#7b1f1f" stroke-width="8" opacity="0.55" stroke-linecap="round"/>
+  <rect x="585" y="360" width="120" height="50" fill="#f4f1ea" stroke="#8a857d" stroke-width="1"/>
+  <text x="645" y="382" class="small" text-anchor="middle">ESCALA</text>
+  <line x1="600" y1="396" x2="690" y2="396" stroke="#4f4b45" stroke-width="2"/>
+  <line x1="600" y1="391" x2="600" y2="401" stroke="#4f4b45" stroke-width="2"/>
+  <line x1="690" y1="391" x2="690" y2="401" stroke="#4f4b45" stroke-width="2"/>
+  <text x="645" y="409" class="small" text-anchor="middle">10 cm</text>
+  <text x="60" y="535" class="mono">E-02 · Objeto de mobiliario: bronze, borde romo, manchas y trazas de parafina.</text>
+  <text x="60" y="558" class="small">Huella parcial de baja calidad en la base; sin grabado ni iniciales.</text>
+  <text x="60" y="580" class="small">Fotografia de evidencia · sin identificacion de autor · archivo de laboratorio</text>
+</svg>

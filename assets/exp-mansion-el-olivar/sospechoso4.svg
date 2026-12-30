@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <defs>
+    <linearGradient id="bgpexpmansionelolivarsospechoso4svg" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0%" stop-color="#dbd4c7"/><stop offset="100%" stop-color="#c3baaa"/></linearGradient>
+    <linearGradient id="skpexpmansionelolivarsospechoso4svg" x1="0.3" y1="0" x2="0.8" y2="1"><stop offset="0%" stop-color="#e0c2a4"/><stop offset="100%" stop-color="#c39b77"/></linearGradient>
+    <radialGradient id="clpexpmansionelolivarsospechoso4svg" cx="35%" cy="46%" r="20%"><stop offset="0%" stop-color="#c4887e" stop-opacity="0.22"/><stop offset="100%" stop-color="#c4887e" stop-opacity="0"/></radialGradient>
+    <radialGradient id="crpexpmansionelolivarsospechoso4svg" cx="65%" cy="46%" r="20%"><stop offset="0%" stop-color="#c4887e" stop-opacity="0.22"/><stop offset="100%" stop-color="#c4887e" stop-opacity="0"/></radialGradient>
+    <filter id="sfpexpmansionelolivarsospechoso4svg"><feDropShadow dx="0" dy="1.5" stdDeviation="1.4" flood-color="#000" flood-opacity="0.12"/></filter>
+    <style>.lb{font-family:Georgia,'Times New Roman',serif;fill:#5a5650}.sb{font-family:Georgia,'Times New Roman',serif;fill:#6a665f}</style>
+  </defs>
+  <rect width="400" height="500" fill="url(#bgpexpmansionelolivarsospechoso4svg)"/>
+  <rect x="18" y="18" width="364" height="464" fill="#ece7de" stroke="#a9a49a" stroke-width="2"/>
+  <rect x="40" y="40" width="320" height="340" fill="#dcd6cb" stroke="#b8b2a8" stroke-width="1"/>
+  <line x1="40" y1="362" x2="360" y2="362" stroke="#c6c0b5" stroke-width="1"/>
+  <g filter="url(#sfpexpmansionelolivarsospechoso4svg)"><path d="M76 382 C102 318 150 300 200 298 C250 300 298 318 324 382 Z" fill="#d9e0e4"/>
+        <path d="M200 298 L186 382 L214 382 Z" fill="#c2ccd2"/>
+        <path d="M178 302 L200 332 L222 302" fill="none" stroke="#9fadb5" stroke-width="1.5"/>
+        <path d="M154 330 L246 330" stroke="#9fadb5" stroke-width="1"/></g>
+  <path d="M182 266 L178 310 C188 320 212 320 222 310 L218 266 Z" fill="url(#skpexpmansionelolivarsospechoso4svg)"/>
+  <path d="M182 270 C190 284 210 284 218 270 L218 290 C210 300 190 300 182 290 Z" fill="#9c725b" opacity="0.3"/>
+  <ellipse cx="140" cy="176" rx="9" ry="15" fill="#e0c2a4"/>
+  <ellipse cx="260" cy="176" rx="9" ry="15" fill="#c39b77"/>
+  <g filter="url(#sfpexpmansionelolivarsospechoso4svg)"><path d="M142 158 C142 106 168 78 200 78 C232 78 258 106 258 158 C258 210 242 254 200 272 C158 254 142 210 142 158 Z" fill="url(#skpexpmansionelolivarsospechoso4svg)"/></g>
+  <path d="M142 214 C156 248 178 264 200 270 C222 264 244 248 258 214 C246 248 224 264 200 270 C176 264 154 248 142 214 Z" fill="#a1765e" opacity="0.2"/>
+  <ellipse cx="170" cy="192" rx="22" ry="14" fill="url(#clpexpmansionelolivarsospechoso4svg)"/><ellipse cx="230" cy="192" rx="22" ry="14" fill="url(#crpexpmansionelolivarsospechoso4svg)"/>
+  <path d="M136 174 C130 112 158 74 200 74 C242 74 270 112 264 174 C256 150 248 136 236 128 C228 144 216 148 200 148 C184 148 172 144 164 128 C152 136 144 150 136 174 Z" fill="#3d332d"/>
+        <path d="M152 132 Q172 108 200 116 Q228 108 248 132" stroke="#000" stroke-opacity="0.12" stroke-width="4" fill="none"/>
+  <path d="M160 156 Q178 146 194 152" stroke="#3d332d" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <path d="M206 152 Q222 146 240 156" stroke="#3d332d" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <path d="M164 178 Q178 170 192 178 Q178 184 164 178 Z" fill="#f2efec" stroke="#5a5552" stroke-width="1.2"/>
+  <circle cx="179" cy="177.5" r="4.3" fill="#5b4638"/><circle cx="179" cy="177.5" r="2.7" fill="#35281f"/><circle cx="180.7" cy="175.9" r="1.3" fill="#fff" opacity="0.9"/>
+  <path d="M208 178 Q222 170 236 178 Q222 184 208 178 Z" fill="#f2efec" stroke="#5a5552" stroke-width="1.2"/>
+  <circle cx="223" cy="177.5" r="4.3" fill="#5b4638"/><circle cx="223" cy="177.5" r="2.7" fill="#35281f"/><circle cx="224.7" cy="175.9" r="1.3" fill="#fff" opacity="0.9"/>
+  <path d="M198 154 L196 172 L190 200" fill="none" stroke="#ae866f" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M190 200 Q196 206 200 207 Q205 206 210 200" fill="none" stroke="#9e7661" stroke-width="1.9" stroke-linecap="round"/>
+  
+  
+  <path d="M184 232 Q200 240 216 232" fill="none" stroke="#9a6f64" stroke-width="1.8" stroke-linecap="round"/>
+  
+  
+  
+  <text x="200" y="410" class="lb" font-size="13" text-anchor="middle" letter-spacing="2">ARCHIVO POLICIAL</text>
+  <text x="200" y="436" class="lb" font-size="17" text-anchor="middle" font-weight="700">MENDEZ, TOMAS</text>
+  <text x="200" y="458" class="lb" font-size="12" text-anchor="middle" font-weight="400">SOSPECHOSO — S4</text>
+</svg>
