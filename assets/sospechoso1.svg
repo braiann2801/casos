@@ -1,9 +1,47 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
-  <rect width="400" height="500" fill="#d9d6cf"/>
-  <rect x="20" y="20" width="360" height="460" fill="#eceae5" stroke="#9a958c" stroke-width="2"/>
-  <circle cx="200" cy="170" r="78" fill="#bfc4bc"/>
-  <ellipse cx="200" cy="420" rx="140" ry="120" fill="#bfc4bc"/>
-  <rect x="130" y="355" width="140" height="40" fill="#7f6a6a" rx="4"/>
-  <text x="200" y="468" font-family="Georgia,serif" font-size="16" fill="#5a5650" text-anchor="middle">FOTO ARCHIVO - SOSPECHOSO 1</text>
-  <text x="200" y="48" font-family="Georgia,serif" font-size="13" fill="#6a665f" text-anchor="middle">DEPARTAMENTO DE POLICIA</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#d7d2c9"/><stop offset="100%" stop-color="#c9c3b8"/></linearGradient>
+    <style>.label{font-family:Georgia,'Times New Roman',serif;fill:#5a5650}</style>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <rect x="18" y="18" width="364" height="464" fill="#ece8e0" stroke="#a9a49a" stroke-width="2"/>
+  <rect x="40" y="40" width="320" height="340" fill="#ddd8ce" stroke="#b8b2a8" stroke-width="1"/>
+  <!-- shoulders / blazer -->
+  <path d="M80 380 C105 318 150 302 200 302 C250 302 295 318 320 380 Z" fill="#7a4a45"/>
+  <path d="M200 302 L170 380 L200 350 L230 380 Z" fill="#d9d4ca"/>
+  <path d="M200 302 L200 350" stroke="#c8c2b8" stroke-width="1.5"/>
+  <!-- neck -->
+  <rect x="183" y="268" width="34" height="44" rx="10" fill="#e0cdbd"/>
+  <ellipse cx="200" cy="276" rx="19" ry="9" fill="#d1b9a6" opacity="0.45"/>
+  <!-- face (slightly narrower) -->
+  <path d="M148 152 C148 108 170 84 200 84 C230 84 252 108 252 152 C252 202 238 246 200 264 C162 246 148 202 148 152 Z" fill="#e7d4c5"/>
+  <ellipse cx="146" cy="166" rx="7" ry="13" fill="#dcc6b5"/>
+  <ellipse cx="254" cy="166" rx="7" ry="13" fill="#dcc6b5"/>
+  <!-- hair (shoulder length, dark) -->
+  <path d="M138 170 C132 130 145 82 200 76 C255 82 268 130 262 170 C258 210 262 250 270 290 L255 290 C250 250 248 215 246 185 C242 150 236 130 230 122 C220 145 205 150 188 148 C168 145 158 136 152 124 C146 140 144 165 150 200 C154 235 150 260 145 290 L130 290 C138 250 142 210 138 170 Z" fill="#3f2f2a"/>
+  <!-- bangs/fringe -->
+  <path d="M152 138 C160 120 175 112 200 110 C225 112 240 120 248 138 C242 128 228 122 200 122 C172 122 158 128 152 138 Z" fill="#4a3832"/>
+  <!-- eyebrows -->
+  <path d="M164 152 Q180 144 194 149" stroke="#4a3832" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <path d="M206 149 Q220 144 236 152" stroke="#4a3832" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <!-- eyes (almond) -->
+  <path d="M164 172 Q177 164 190 172 Q177 178 164 172 Z" fill="#f3efeb" stroke="#5b534d" stroke-width="1.4"/>
+  <path d="M210 172 Q223 164 236 172 Q223 178 210 172 Z" fill="#f3efeb" stroke="#5b534d" stroke-width="1.4"/>
+  <circle cx="178" cy="171.5" r="3.8" fill="#4e654a"/>
+  <circle cx="224" cy="171.5" r="3.8" fill="#4e654a"/>
+  <circle cx="179.5" cy="170" r="1.3" fill="#fff"/>
+  <circle cx="225.5" cy="170" r="1.3" fill="#fff"/>
+  <!-- lashes hint -->
+  <path d="M166 169 L162 166 M170 167 L168 163 M230 167 L232 163 M234 169 L238 166" stroke="#5b534d" stroke-width="1" stroke-linecap="round"/>
+  <!-- nose -->
+  <path d="M199 154 L194 196 Q200 201 206 196" stroke="#be9f8c" stroke-width="2.1" fill="none" stroke-linecap="round"/>
+  <!-- mouth -->
+  <path d="M186 226 Q200 234 214 226" stroke="#b07f78" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <path d="M192 228 Q200 231 208 228" stroke="#c89089" stroke-width="1.2" fill="none"/>
+  <!-- earrings -->
+  <circle cx="146" cy="182" r="2.5" fill="#c2b8a8" stroke="#9a9488" stroke-width="0.8"/>
+  <circle cx="254" cy="182" r="2.5" fill="#c2b8a8" stroke="#9a9488" stroke-width="0.8"/>
+  <text x="200" y="418" class="label" font-size="13" text-anchor="middle" letter-spacing="2">ARCHIVO POLICIAL</text>
+  <text x="200" y="442" class="label" font-size="18" text-anchor="middle" font-weight="700">NÚÑEZ, VALERIA</text>
+  <text x="200" y="468" class="label" font-size="12" text-anchor="middle">SOSPECHOSA — S1</text>
 </svg>

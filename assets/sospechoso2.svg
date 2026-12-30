@@ -1,9 +1,53 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
-  <rect width="400" height="500" fill="#d9d6cf"/>
-  <rect x="20" y="20" width="360" height="460" fill="#eceae5" stroke="#9a958c" stroke-width="2"/>
-  <circle cx="200" cy="170" r="78" fill="#c7c2b8"/>
-  <ellipse cx="200" cy="420" rx="140" ry="120" fill="#c7c2b8"/>
-  <rect x="130" y="355" width="140" height="40" fill="#e8e6df" rx="4" stroke="#aaa59c"/>
-  <text x="200" y="468" font-family="Georgia,serif" font-size="16" fill="#5a5650" text-anchor="middle">FOTO ARCHIVO - SOSPECHOSO 2</text>
-  <text x="200" y="48" font-family="Georgia,serif" font-size="13" fill="#6a665f" text-anchor="middle">DEPARTAMENTO DE POLICIA</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#d7d2c9"/><stop offset="100%" stop-color="#c9c3b8"/></linearGradient>
+    <style>.label{font-family:Georgia,'Times New Roman',serif;fill:#5a5650}</style>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <rect x="18" y="18" width="364" height="464" fill="#ece8e0" stroke="#a9a49a" stroke-width="2"/>
+  <rect x="40" y="40" width="320" height="340" fill="#ddd8ce" stroke="#b8b2a8" stroke-width="1"/>
+  <!-- shirt + vest (receptionist) -->
+  <path d="M85 380 C110 320 150 305 200 305 C250 305 290 320 315 380 Z" fill="#f0ece4"/>
+  <path d="M85 380 C110 325 145 312 175 308 L175 380 Z" fill="#4f5b66"/>
+  <path d="M315 380 C290 325 255 312 225 308 L225 380 Z" fill="#4f5b66"/>
+  <path d="M200 308 L182 340 L200 332 L218 340 Z" fill="#7a4a45"/>
+  <path d="M200 332 L200 380" stroke="#6a3f3b" stroke-width="1"/>
+  <!-- neck -->
+  <rect x="182" y="270" width="36" height="45" rx="10" fill="#ddc5af"/>
+  <ellipse cx="200" cy="278" rx="20" ry="10" fill="#cdaa93" opacity="0.45"/>
+  <!-- face (rounder) -->
+  <path d="M142 155 C142 108 168 82 200 82 C232 82 258 108 258 155 C258 205 242 248 200 266 C158 248 142 205 142 155 Z" fill="#e5ceb9"/>
+  <ellipse cx="140" cy="168" rx="8" ry="14" fill="#d9c0aa"/>
+  <ellipse cx="260" cy="168" rx="8" ry="14" fill="#d9c0aa"/>
+  <!-- hair (short, neat) -->
+  <path d="M140 160 C138 120 152 84 200 78 C248 84 262 120 260 160 C255 140 246 128 236 122 C228 138 214 142 200 142 C182 142 168 136 160 122 C150 130 144 142 140 160 Z" fill="#2f2a28"/>
+  <!-- sideburns -->
+  <path d="M142 160 L145 185 L150 175 Z" fill="#2f2a28"/>
+  <path d="M258 160 L255 185 L250 175 Z" fill="#2f2a28"/>
+  <!-- eyebrows -->
+  <path d="M160 152 Q178 144 194 149" stroke="#2f2a28" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <path d="M206 149 Q222 144 240 152" stroke="#2f2a28" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <!-- eyes -->
+  <g stroke="#5b534d" stroke-width="1.6">
+    <ellipse cx="177" cy="173" rx="10" ry="6" fill="#f2eeea"/>
+    <ellipse cx="223" cy="173" rx="10" ry="6" fill="#f2eeea"/>
+  </g>
+  <circle cx="178" cy="173" r="4" fill="#5a4638"/>
+  <circle cx="224" cy="173" r="4" fill="#5a4638"/>
+  <circle cx="179.5" cy="171.5" r="1.4" fill="#fff"/>
+  <circle cx="225.5" cy="171.5" r="1.4" fill="#fff"/>
+  <!-- glasses suggestion (thin) -->
+  <circle cx="177" cy="173" r="14" fill="none" stroke="#8a847c" stroke-width="1.2" opacity="0.7"/>
+  <circle cx="223" cy="173" r="14" fill="none" stroke="#8a847c" stroke-width="1.2" opacity="0.7"/>
+  <path d="M191 172 L209 172" stroke="#8a847c" stroke-width="1.2" opacity="0.7"/>
+  <!-- nose -->
+  <path d="M199 154 L193 198 Q200 203 207 198" stroke="#ba9b87" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <!-- smile subtle -->
+  <path d="M184 228 Q200 236 216 228" stroke="#a67f74" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <!-- name tag hint -->
+  <rect x="240" y="332" width="42" height="18" rx="2" fill="#d8d3c9" stroke="#b8b2a8"/>
+  <line x1="245" y1="341" x2="277" y2="341" stroke="#aaa59b" stroke-width="1"/>
+  <text x="200" y="418" class="label" font-size="13" text-anchor="middle" letter-spacing="2">ARCHIVO POLICIAL</text>
+  <text x="200" y="442" class="label" font-size="18" text-anchor="middle" font-weight="700">PAREDES, DIEGO</text>
+  <text x="200" y="468" class="label" font-size="12" text-anchor="middle">SOSPECHOSO — S2</text>
 </svg>

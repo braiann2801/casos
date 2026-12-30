@@ -1,9 +1,55 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
-  <rect width="400" height="500" fill="#d9d6cf"/>
-  <rect x="20" y="20" width="360" height="460" fill="#eceae5" stroke="#9a958c" stroke-width="2"/>
-  <circle cx="200" cy="170" r="78" fill="#c2beb4"/>
-  <ellipse cx="200" cy="420" rx="140" ry="120" fill="#c2beb4"/>
-  <rect x="130" y="355" width="140" height="40" fill="#8a7a6a" rx="4"/>
-  <text x="200" y="468" font-family="Georgia,serif" font-size="16" fill="#5a5650" text-anchor="middle">FOTO ARCHIVO - SOSPECHOSO 4</text>
-  <text x="200" y="48" font-family="Georgia,serif" font-size="13" fill="#6a665f" text-anchor="middle">DEPARTAMENTO DE POLICIA</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#d7d2c9"/><stop offset="100%" stop-color="#c9c3b8"/></linearGradient>
+    <style>.label{font-family:Georgia,'Times New Roman',serif;fill:#5a5650}</style>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <rect x="18" y="18" width="364" height="464" fill="#ece8e0" stroke="#a9a49a" stroke-width="2"/>
+  <rect x="40" y="40" width="320" height="340" fill="#ddd8ce" stroke="#b8b2a8" stroke-width="1"/>
+  <!-- work jacket -->
+  <path d="M80 380 C105 318 150 304 200 304 C250 304 295 318 320 380 Z" fill="#6f7b6a"/>
+  <path d="M200 304 L175 380 L225 380 Z" fill="#7f8b79"/>
+  <path d="M200 304 L200 380" stroke="#95a08f" stroke-width="2"/>
+  <!-- zipper -->
+  <g stroke="#b8beb3" stroke-width="1">
+    <line x1="196" y1="320" x2="204" y2="320"/><line x1="196" y1="332" x2="204" y2="332"/>
+    <line x1="196" y1="344" x2="204" y2="344"/><line x1="196" y1="356" x2="204" y2="356"/><line x1="196" y1="368" x2="204" y2="368"/>
+  </g>
+  <!-- pocket -->
+  <rect x="235" y="335" width="40" height="30" rx="2" fill="none" stroke="#95a08f" stroke-width="1.5"/>
+  <!-- neck -->
+  <rect x="182" y="270" width="36" height="45" rx="10" fill="#d4b79d"/>
+  <ellipse cx="200" cy="278" rx="20" ry="10" fill="#c3a288" opacity="0.45"/>
+  <!-- face (broader, older) -->
+  <path d="M140 155 C140 106 168 80 200 80 C232 80 260 106 260 155 C260 208 242 252 200 270 C158 252 140 208 140 155 Z" fill="#ddbfa6"/>
+  <ellipse cx="138" cy="170" rx="9" ry="15" fill="#d0af96"/>
+  <ellipse cx="262" cy="170" rx="9" ry="15" fill="#d0af96"/>
+  <!-- hair (short receding, dark with gray) -->
+  <path d="M145 160 C145 125 160 92 200 86 C240 92 255 125 255 160 C250 142 242 132 232 128 C225 140 214 142 200 142 C182 142 170 138 162 126 C152 134 148 145 145 160 Z" fill="#6a625c"/>
+  <path d="M162 126 C170 110 185 102 200 100 C215 102 230 110 238 126" stroke="#8a847f" stroke-width="2.5" fill="none"/>
+  <!-- eyebrows thick -->
+  <path d="M158 152 Q178 142 196 148" stroke="#5a5552" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M204 148 Q222 142 242 152" stroke="#5a5552" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- eyes (tired) -->
+  <g stroke="#5b534d" stroke-width="1.6">
+    <ellipse cx="177" cy="174" rx="10" ry="5.5" fill="#efeae6"/>
+    <ellipse cx="223" cy="174" rx="10" ry="5.5" fill="#efeae6"/>
+  </g>
+  <circle cx="178" cy="174.5" r="3.8" fill="#5b6a57"/>
+  <circle cx="224" cy="174.5" r="3.8" fill="#5b6a57"/>
+  <circle cx="179.5" cy="173" r="1.3" fill="#fff"/>
+  <circle cx="225.5" cy="173" r="1.3" fill="#fff"/>
+  <!-- eyelids/lines -->
+  <path d="M165 180 Q177 186 189 180" stroke="#c5a893" stroke-width="1" fill="none"/>
+  <path d="M211 180 Q223 186 235 180" stroke="#c5a893" stroke-width="1" fill="none"/>
+  <!-- nose (stronger) -->
+  <path d="M199 152 L191 200 Q200 206 209 200" stroke="#b08f7a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <!-- mouth / mustache shadow -->
+  <path d="M182 232 Q200 240 218 232" stroke="#9a7668" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <path d="M186 225 Q200 222 214 225 Q210 230 200 231 Q190 230 186 225 Z" fill="#8a7a72" opacity="0.25"/>
+  <!-- jaw line -->
+  <path d="M160 220 Q170 248 200 258 Q230 248 240 220" stroke="#caa992" stroke-width="1" fill="none" opacity="0.6"/>
+  <text x="200" y="418" class="label" font-size="13" text-anchor="middle" letter-spacing="2">ARCHIVO POLICIAL</text>
+  <text x="200" y="442" class="label" font-size="18" text-anchor="middle" font-weight="700">HERRERA, JULIÁN</text>
+  <text x="200" y="468" class="label" font-size="12" text-anchor="middle">SOSPECHOSO — S4</text>
 </svg>

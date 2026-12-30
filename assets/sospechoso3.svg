@@ -1,9 +1,48 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
-  <rect width="400" height="500" fill="#d9d6cf"/>
-  <rect x="20" y="20" width="360" height="460" fill="#eceae5" stroke="#9a958c" stroke-width="2"/>
-  <circle cx="200" cy="170" r="78" fill="#beb8ad"/>
-  <ellipse cx="200" cy="420" rx="140" ry="120" fill="#beb8ad"/>
-  <rect x="125" y="352" width="150" height="45" fill="#5f6f7a" rx="4"/>
-  <text x="200" y="468" font-family="Georgia,serif" font-size="16" fill="#5a5650" text-anchor="middle">FOTO ARCHIVO - SOSPECHOSO 3</text>
-  <text x="200" y="48" font-family="Georgia,serif" font-size="13" fill="#6a665f" text-anchor="middle">DEPARTAMENTO DE POLICIA</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#d7d2c9"/><stop offset="100%" stop-color="#c9c3b8"/></linearGradient>
+    <style>.label{font-family:Georgia,'Times New Roman',serif;fill:#5a5650}</style>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <rect x="18" y="18" width="364" height="464" fill="#ece8e0" stroke="#a9a49a" stroke-width="2"/>
+  <rect x="40" y="40" width="320" height="340" fill="#ddd8ce" stroke="#b8b2a8" stroke-width="1"/>
+  <!-- housekeeping uniform -->
+  <path d="M85 380 C110 318 150 304 200 304 C250 304 290 318 315 380 Z" fill="#7a8b97"/>
+  <path d="M165 304 L145 380 L255 380 L235 304 Z" fill="#8ea0ad"/>
+  <path d="M182 304 L200 340 L218 304" fill="#dbe4ea"/>
+  <path d="M200 318 L200 380" stroke="#9fb0bb" stroke-width="1.5"/>
+  <!-- collar -->
+  <path d="M170 305 L200 330 L230 305" fill="none" stroke="#c8d5de" stroke-width="2"/>
+  <!-- neck -->
+  <rect x="183" y="268" width="34" height="45" rx="10" fill="#debfa8"/>
+  <ellipse cx="200" cy="276" rx="19" ry="9" fill="#cca78e" opacity="0.45"/>
+  <!-- face (oval) -->
+  <path d="M150 152 C150 106 172 84 200 84 C228 84 250 106 250 152 C250 202 236 246 200 264 C164 246 150 202 150 152 Z" fill="#e7ccb6"/>
+  <ellipse cx="148" cy="166" rx="7" ry="13" fill="#dbbea8"/>
+  <ellipse cx="252" cy="166" rx="7" ry="13" fill="#dbbea8"/>
+  <!-- hair (pulled back bun) -->
+  <path d="M146 158 C144 118 158 86 200 80 C242 86 256 118 254 158 C250 140 242 128 232 122 C224 140 210 144 198 142 C180 140 168 132 160 122 C152 132 148 144 146 158 Z" fill="#5a3e2f"/>
+  <ellipse cx="200" cy="78" rx="28" ry="18" fill="#5a3e2f"/>
+  <ellipse cx="200" cy="78" rx="18" ry="10" fill="#6a4a38"/>
+  <!-- eyebrows -->
+  <path d="M164 154 Q180 146 194 151" stroke="#5a3e2f" stroke-width="2.1" fill="none" stroke-linecap="round"/>
+  <path d="M206 151 Q220 146 236 154" stroke="#5a3e2f" stroke-width="2.1" fill="none" stroke-linecap="round"/>
+  <!-- eyes (larger) -->
+  <path d="M164 174 Q177 165 190 174 Q177 181 164 174 Z" fill="#f3efeb" stroke="#5b534d" stroke-width="1.4"/>
+  <path d="M210 174 Q223 165 236 174 Q223 181 210 174 Z" fill="#f3efeb" stroke="#5b534d" stroke-width="1.4"/>
+  <circle cx="178" cy="173.5" r="4.2" fill="#6b4a3a"/>
+  <circle cx="224" cy="173.5" r="4.2" fill="#6b4a3a"/>
+  <circle cx="179.8" cy="171.8" r="1.5" fill="#fff"/>
+  <circle cx="225.8" cy="171.8" r="1.5" fill="#fff"/>
+  <!-- nose -->
+  <path d="M199 156 L195 196 Q200 200 205 196" stroke="#be9b86" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- mouth (neutral-soft) -->
+  <path d="M187 227 Q200 233 213 227" stroke="#b07a72" stroke-width="2.1" fill="none" stroke-linecap="round"/>
+  <!-- small freckles / detail -->
+  <circle cx="170" cy="190" r="0.8" fill="#c9a894" opacity="0.6"/>
+  <circle cx="175" cy="195" r="0.8" fill="#c9a894" opacity="0.6"/>
+  <circle cx="228" cy="192" r="0.8" fill="#c9a894" opacity="0.6"/>
+  <text x="200" y="418" class="label" font-size="13" text-anchor="middle" letter-spacing="2">ARCHIVO POLICIAL</text>
+  <text x="200" y="442" class="label" font-size="18" text-anchor="middle" font-weight="700">FERRER, LUCÍA</text>
+  <text x="200" y="468" class="label" font-size="12" text-anchor="middle">SOSPECHOSA — S3</text>
 </svg>

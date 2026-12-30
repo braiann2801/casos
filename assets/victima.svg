@@ -1,9 +1,55 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
-  <rect width="400" height="500" fill="#d9d6cf"/>
-  <rect x="20" y="20" width="360" height="460" fill="#eceae5" stroke="#9a958c" stroke-width="2"/>
-  <circle cx="200" cy="170" r="78" fill="#b8b3aa"/>
-  <ellipse cx="200" cy="420" rx="140" ry="120" fill="#b8b3aa"/>
-  <rect x="120" y="360" width="160" height="30" fill="#8a857d"/>
-  <text x="200" y="468" font-family="Georgia,serif" font-size="16" fill="#5a5650" text-anchor="middle">FOTO ARCHIVO - VICTIMA</text>
-  <text x="200" y="48" font-family="Georgia,serif" font-size="13" fill="#6a665f" text-anchor="middle">DEPARTAMENTO DE POLICIA</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d7d2c9"/>
+      <stop offset="100%" stop-color="#c9c3b8"/>
+    </linearGradient>
+    <style>
+      .label{font-family:Georgia,'Times New Roman',serif;fill:#5a5650}
+      .line{stroke:#8a857d;stroke-width:2;fill:none}
+    </style>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <rect x="18" y="18" width="364" height="464" fill="#ece8e0" stroke="#a9a49a" stroke-width="2"/>
+  <rect x="40" y="40" width="320" height="340" fill="#ddd8ce" stroke="#b8b2a8" stroke-width="1"/>
+  <!-- shoulders -->
+  <path d="M85 380 C110 320 150 305 200 305 C250 305 290 320 315 380 L315 380 L85 380 Z" fill="#6b6f7a"/>
+  <path d="M175 290 L200 330 L225 290 L225 315 L200 340 L175 315 Z" fill="#8a8f99"/>
+  <!-- neck -->
+  <rect x="182" y="270" width="36" height="45" rx="10" fill="#d8bfaa"/>
+  <ellipse cx="200" cy="278" rx="20" ry="10" fill="#cdaa93" opacity="0.45"/>
+  <!-- face -->
+  <path d="M145 150 C145 105 168 82 200 82 C232 82 255 105 255 150 C255 200 240 245 200 262 C160 245 145 200 145 150 Z" fill="#e2cbb8"/>
+  <!-- ears -->
+  <ellipse cx="143" cy="165" rx="8" ry="14" fill="#d8bfaa"/>
+  <ellipse cx="257" cy="165" rx="8" ry="14" fill="#d8bfaa"/>
+  <!-- hair -->
+  <path d="M140 155 C138 120 150 85 185 75 C205 68 235 72 252 90 C265 108 262 140 258 160 C255 140 248 130 240 125 C235 145 215 150 200 148 C175 145 160 135 150 125 C145 135 142 145 140 155 Z" fill="#5a4638"/>
+  <!-- eyebrows -->
+  <path d="M162 150 Q178 142 192 148" stroke="#5a4638" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M208 148 Q222 142 238 150" stroke="#5a4638" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- eyes -->
+  <g fill="none" stroke="#5b534d" stroke-width="1.8">
+    <ellipse cx="177" cy="170" rx="10" ry="6" fill="#f2eeea"/>
+    <ellipse cx="223" cy="170" rx="10" ry="6" fill="#f2eeea"/>
+  </g>
+  <circle cx="179" cy="170" r="4" fill="#6a5a4a"/>
+  <circle cx="225" cy="170" r="4" fill="#6a5a4a"/>
+  <circle cx="180.5" cy="168.5" r="1.5" fill="#fff"/>
+  <circle cx="226.5" cy="168.5" r="1.5" fill="#fff"/>
+  <!-- nose -->
+  <path d="M198 152 L193 195 Q200 200 207 195" stroke="#b89a86" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <!-- mouth -->
+  <path d="M185 225 Q200 232 215 225" stroke="#a67f74" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <!-- subtle lines -->
+  <path d="M160 210 Q155 195 158 180" stroke="#ceb8a5" stroke-width="1.2" fill="none"/>
+  <path d="M240 210 Q245 195 242 180" stroke="#ceb8a5" stroke-width="1.2" fill="none"/>
+  <!-- collar/shirt line -->
+  <path d="M165 345 L200 365 L235 345" stroke="#9aa0aa" stroke-width="1.5" fill="none"/>
+  <!-- labels -->
+  <text x="200" y="418" class="label" font-size="13" text-anchor="middle" letter-spacing="2">ARCHIVO POLICIAL</text>
+  <text x="200" y="442" class="label" font-size="18" text-anchor="middle" font-weight="700">SALCEDO, MARTIN E.</text>
+  <text x="200" y="468" class="label" font-size="12" text-anchor="middle">VÍCTIMA — EXP-2026-214-HM</text>
+  <rect x="292" y="58" width="52" height="52" fill="none" stroke="#b5aea2" stroke-width="1"/>
+  <text x="318" y="90" class="label" font-size="10" text-anchor="middle">FOTO</text>
 </svg>
