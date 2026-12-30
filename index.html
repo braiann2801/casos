@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expedientes — Generador de Casos Policiales</title>
+  <meta name="description" content="Aplicación para investigar, jugar e imprimir expedientes policiales de misterio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+
+  <header class="site-header no-print">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <span class="brand-mark-inner">DP</span>
+      </div>
+      <div class="brand-text">
+        <p class="brand-kicker">División de Investigaciones</p>
+        <h1 class="brand-name">EXPEDIENTES</h1>
+        <p class="brand-sub">Archivo de casos criminales</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button class="btn btn-ghost" id="btn-catalogo" type="button" aria-pressed="true">Catálogo</button>
+      <button class="btn btn-ghost" id="btn-imprimir" type="button" title="Imprimir expediente actual">Imprimir</button>
+      <button class="btn btn-primary" id="btn-ir-acusar" type="button">Acusar</button>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- CATALOGO / GESTION -->
+    <section class="panel panel-catalogo no-print" id="panel-catalogo" aria-labelledby="catalogo-titulo">
+      <div class="panel-head">
+        <div>
+          <p class="section-kicker">Archivo</p>
+          <h2 id="catalogo-titulo" class="section-title">Catálogo de casos</h2>
+          <p class="section-lead">Seleccioná un caso para investigar. Podés importar, exportar o validar un JSON de caso (sin backend, todo en tu navegador).</p>
+        </div>
+      </div>
+
+      <div class="catalogo-grid" id="catalogo-lista" aria-live="polite">
+        <!-- renderizado por JS -->
+      </div>
+
+      <div class="gestion-grid">
+        <div class="gestion-card">
+          <h3 class="gestion-title"><span class="gestion-icon" aria-hidden="true">&#128194;</span> Importar caso (JSON)</h3>
+          <p class="gestion-text">Cargá un archivo o pegá el JSON. Se valida la estructura mínima (RN-06) antes de guardar.</p>
+          <div class="field">
+            <label class="field-label" for="import-file">Archivo JSON</label>
+            <input class="field-input" id="import-file" type="file" accept=".json,application/json">
+          </div>
+          <div class="field">
+            <label class="field-label" for="import-json">O pegar JSON</label>
+            <textarea class="field-input field-textarea" id="import-json" rows="6" placeholder='{"caratula": {...}, "victima": {...}, ...}' spellcheck="false"></textarea>
+          </div>
+          <div class="btn-row">
+            <button class="btn btn-primary" id="btn-importar" type="button">Validar e importar</button>
+            <button class="btn btn-ghost" id="btn-limpiar-import" type="button">Limpiar</button>
+          </div>
+          <div id="import-feedback" class="feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="gestion-card">
+          <h3 class="gestion-title"><span class="gestion-icon" aria-hidden="true">&#128220;</span> Plantilla de generación (RN-08)</h3>
+          <p class="gestion-text">Para generar casos con IA fuera de la app, usá este prompt de dos fases. Luego importá el JSON resultante.</p>
+          <details class="prompt-details">
+            <summary class="prompt-summary">Ver plantilla de prompt (2 fases)</summary>
+            <div class="prompt-block" id="prompt-template">
+<pre class="prompt-pre">FASE 1 — DISEÑO LÓGICO INTERNO (no mostrar al jugador)
+Define en privado:
+- Culpable (uno solo), móvil real, método y acceso/oportunidad.
+- Coartada real de cada inocente y su mentira/secreto menor (no ligada al crimen).
+- Línea de tiempo completa y coherente (hora por hora).
+- Lista de pistas físicas/documentales que prueban al culpable y lista de pistas que descartan a cada inocente.
+- Verifica: ningún inocente es "culpable obvio"; cada inocente tiene motivo, oportunidad verificable y secreto menor.
+
+FASE 2 — REDACCIÓN DEL EXPEDIENTE PÚBLICO
+Redacta el caso como investigador objetivo que NO resolvió el caso.
+Reglas innegociables:
+- No señalar ni insinuar al culpable (sin adjetivos acusatorios, sin énfasis delator).
+- Todos los sospechosos con perfil equilibrado (motivo, oportunidad/coartada verificable, secreto/mentira menor).
+- 100% de la información para resolver debe estar dentro del expediente (sin datos externos).
+- Contradicciones solo si son mentiras intencionales y existe evidencia que las demuestre.
+- Incluir TODOS los bloques: caratula, victima, escenaCrimen, sospechosos (3-5), evidencias, lineaTiempo, resolucion (separada).
+
+Entrega: un único JSON con esta estructura:
+{
+  "id":"slug-unico",
+  "caratula": {"codigo","titulo","locacion","fechaHoraHecho","fechaReporte","unidad","resumenPolicial"},
+  "victima": {"nombre","edad","ocupacion","foto","descripcionFisica","contexto","causaPreliminar","pertenencias":[]},
+  "escenaCrimen": {"lugar","foto","descripcionFoto","actaHallazgo","observaciones":[]},
+  "sospechosos":[{"id","nombre","edad","ocupacion","relacionVictima","foto","perfil","motivo","oportunidad","secreto","declaracion"}],
+  "evidencias":[{"id","tipo","titulo","descripcion","foto":null}],
+  "lineaTiempo":[{"hora","evento","fuente"}],
+  "resolucion":{"culpableId","culpableNombre","motivoReal","metodo","reconstruccion":[],"pistasClave":[],"distractores":[]}
+}
+Usa fotos como rutas/URLs (ej. "assets/foto.jpg"). IDs de sospechosos: s1..sN. IDs de evidencias: E-01..</pre>
+            </div>
+            <div class="btn-row">
+              <button class="btn btn-ghost btn-small" id="btn-copiar-prompt" type="button">Copiar plantilla</button>
+            </div>
+          </details>
+
+          <div class="audit-box">
+            <p class="audit-title">Checklist de auditoría (RN-09)</p>
+            <ul class="audit-list">
+              <li><label><input type="checkbox" class="audit-check"> Ninguna pista delata al culpable.</label></li>
+              <li><label><input type="checkbox" class="audit-check"> Hay pruebas para descartar a cada inocente.</label></li>
+              <li><label><input type="checkbox" class="audit-check"> La resolución solo usa hechos del expediente.</label></li>
+              <li><label><input type="checkbox" class="audit-check"> Línea de tiempo coherente (RN-07).</label></li>
+            </ul>
+            <p class="audit-note">La app valida estructura; esta auditoría narrativa es responsabilidad del creador.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPEDIENTE (visible en pantalla e impresión) -->
+    <section class="panel panel-expediente" id="panel-expediente" aria-labelledby="expediente-titulo">
+      <div class="expediente-empty no-print" id="expediente-empty">
+        <div class="empty-stamp">SIN CASO SELECCIONADO</div>
+        <p>Elegí un caso del catálogo para abrir el expediente.</p>
+        <button class="btn btn-primary" id="btn-ir-catalogo-empty" type="button">Ir al catálogo</button>
+      </div>
+
+      <div class="expediente" id="expediente-contenido" hidden>
+        <!-- CARATULA -->
+        <div class="dossier-cover doc-section" id="sec-caratula">
+          <div class="cover-top">
+            <div class="cover-agency">
+              <p class="cover-agency-name">DEPARTAMENTO DE POLICÍA</p>
+              <p class="cover-agency-sub">División de Investigaciones Criminales</p>
+            </div>
+            <div class="cover-stamp" aria-label="Confidencial">CONFIDENCIAL</div>
+          </div>
+          <div class="cover-body">
+            <p class="cover-label">EXPEDIENTE DE INVESTIGACIÓN</p>
+            <h2 class="cover-title" id="expediente-titulo"><span id="caso-titulo"></span></h2>
+            <div class="cover-meta">
+              <div class="meta-item"><span class="meta-label">Código</span><span class="meta-value" id="caso-codigo"></span></div>
+              <div class="meta-item"><span class="meta-label">Locación</span><span class="meta-value" id="caso-locacion"></span></div>
+              <div class="meta-item"><span class="meta-label">Fecha/Hora estimada</span><span class="meta-value" id="caso-fecha"></span></div>
+              <div class="meta-item"><span class="meta-label">Fecha de reporte</span><span class="meta-value" id="caso-reporte"></span></div>
+              <div class="meta-item"><span class="meta-label">Unidad</span><span class="meta-value" id="caso-unidad"></span></div>
+            </div>
+            <div class="cover-resumen">
+              <p class="meta-label">Resumen policial</p>
+              <p class="resumen-text" id="caso-resumen"></p>
+            </div>
+          </div>
+          <div class="cover-footer">
+            <span class="cover-footer-code" id="caso-codigo-footer"></span>
+            <span class="cover-footer-note">DOCUMENTO DE USO INTERNO — NO CIRCULAR</span>
+          </div>
+        </div>
+
+        <!-- VICTIMA -->
+        <section class="doc-section" id="sec-victima" aria-labelledby="victima-titulo">
+          <div class="section-band">
+            <span class="band-num">01</span>
+            <h3 class="band-title" id="victima-titulo">Perfil de la víctima</h3>
+          </div>
+          <div class="victima-layout">
+            <figure class="photo-card photo-card-victim">
+              <div class="photo-frame">
+                <img id="victima-foto" src="" alt="Foto de la víctima" class="photo-img" loading="lazy">
+              </div>
+              <figcaption class="photo-caption" id="victima-foto-caption">Víctima</figcaption>
+            </figure>
+            <div class="victima-datos">
+              <dl class="data-list">
+                <div class="data-row"><dt>Nombre</dt><dd id="victima-nombre"></dd></div>
+                <div class="data-row"><dt>Edad</dt><dd id="victima-edad"></dd></div>
+                <div class="data-row"><dt>Ocupación</dt><dd id="victima-ocupacion"></dd></div>
+                <div class="data-row"><dt>Descripción</dt><dd id="victima-descripcion"></dd></div>
+              </dl>
+              <div class="text-block">
+                <p class="text-block-label">Contexto</p>
+                <p id="victima-contexto" class="text-block-body"></p>
+              </div>
+              <div class="text-block">
+                <p class="text-block-label">Causa preliminar</p>
+                <p id="victima-causa" class="text-block-body"></p>
+              </div>
+              <div class="text-block">
+                <p class="text-block-label">Pertenencias</p>
+                <ul id="victima-pertenencias" class="bullet-list"></ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ESCENA -->
+        <section class="doc-section" id="sec-escena" aria-labelledby="escena-titulo">
+          <div class="section-band">
+            <span class="band-num">02</span>
+            <h3 class="band-title" id="escena-titulo">Escena del crimen</h3>
+          </div>
+          <div class="escena-layout">
+            <figure class="photo-card photo-card-scene">
+              <div class="photo-frame photo-frame-wide">
+                <img id="escena-foto" src="" alt="Foto o plano de la escena del crimen" class="photo-img" loading="lazy">
+              </div>
+              <figcaption class="photo-caption" id="escena-foto-caption">Escena</figcaption>
+            </figure>
+            <div class="escena-datos">
+              <dl class="data-list">
+                <div class="data-row"><dt>Lugar</dt><dd id="escena-lugar"></dd></div>
+              </dl>
+              <div class="text-block">
+                <p class="text-block-label">Acta de hallazgo</p>
+                <p id="escena-acta" class="text-block-body"></p>
+              </div>
+              <div class="text-block">
+                <p class="text-block-label">Observaciones</p>
+                <ul id="escena-observaciones" class="bullet-list"></ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SOSPECHOSOS -->
+        <section class="doc-section" id="sec-sospechosos" aria-labelledby="sospechosos-titulo">
+          <div class="section-band">
+            <span class="band-num">03</span>
+            <h3 class="band-title" id="sospechosos-titulo">Sospechosos / Declaraciones</h3>
+          </div>
+          <p class="section-note no-print">Cada ficha incluye perfil y declaración escrita. No hay interrogatorios adicionales.</p>
+          <div class="sospechosos-grid" id="sospechosos-grid">
+            <!-- renderizado por JS -->
+          </div>
+        </section>
+
+        <!-- EVIDENCIAS -->
+        <section class="doc-section" id="sec-evidencias" aria-labelledby="evidencias-titulo">
+          <div class="section-band">
+            <span class="band-num">04</span>
+            <h3 class="band-title" id="evidencias-titulo">Evidencias y documentos</h3>
+          </div>
+          <div class="evidencias-grid" id="evidencias-grid">
+            <!-- renderizado por JS -->
+          </div>
+        </section>
+
+        <!-- LINEA DE TIEMPO -->
+        <section class="doc-section" id="sec-timeline" aria-labelledby="timeline-titulo">
+          <div class="section-band">
+            <span class="band-num">05</span>
+            <h3 class="band-title" id="timeline-titulo">Línea de tiempo consolidada</h3>
+          </div>
+          <p class="section-note">Cronología reconstruida a partir de registros, declaraciones y documentos del expediente.</p>
+          <div class="timeline" id="timeline-list">
+            <!-- renderizado por JS -->
+          </div>
+        </section>
+
+        <div class="expediente-footer-print">
+          <span id="footer-codigo"></span>
+          <span>Fin del expediente — La resolución permanece sellada hasta la acusación formal.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACUSACION / RESOLUCION (NO SE IMPRIME - RN-04/RN-05) -->
+    <section class="panel panel-acusacion no-print" id="panel-acusacion" aria-labelledby="acusacion-titulo">
+      <div class="panel-head">
+        <div>
+          <p class="section-kicker">Cierre del caso</p>
+          <h2 id="acusacion-titulo" class="section-title">Acusación formal</h2>
+          <p class="section-lead">Para abrir el sobre de resolución, el grupo debe formalizar su hipótesis. Toda la información necesaria ya está en el expediente (RN-03).</p>
+        </div>
+      </div>
+
+      <div class="acusacion-layout">
+        <form class="acusacion-form" id="acusacion-form" novalidate>
+          <div class="field">
+            <label class="field-label" for="acusacion-sospechoso">Sospechoso acusado <span class="req">*</span></label>
+            <select class="field-input" id="acusacion-sospechoso" required>
+              <option value="">— Seleccionar sospechoso —</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field-label" for="acusacion-motivo">Motivo (hipótesis) <span class="req">*</span></label>
+            <input class="field-input" id="acusacion-motivo" type="text" placeholder="Ej: conflicto laboral / económico / personal" required maxlength="180">
+          </div>
+          <div class="field">
+            <label class="field-label" for="acusacion-prueba">Prueba principal <span class="req">*</span></label>
+            <select class="field-input" id="acusacion-prueba" required>
+              <option value="">— Seleccionar evidencia clave —</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field-label" for="acusacion-nota">Nota del grupo (opcional)</label>
+            <textarea class="field-input field-textarea" id="acusacion-nota" rows="3" placeholder="Breve justificación de la acusación..." maxlength="600"></textarea>
+          </div>
+          <p class="form-hint">* Campos obligatorios. La resolución se revelará al confirmar.</p>
+          <div class="btn-row">
+            <button class="btn btn-primary" id="btn-acusar" type="submit">Sellar acusación y abrir resolución</button>
+            <button class="btn btn-ghost" id="btn-reiniciar-acusacion" type="button">Reiniciar</button>
+          </div>
+          <div id="acusacion-feedback" class="feedback" aria-live="polite"></div>
+        </form>
+
+        <div class="sobre-resolucion" id="sobre-resolucion">
+          <div class="sobre-sealed" id="sobre-sealed">
+            <div class="sobre-sello">
+              <div class="sobre-sello-inner">
+                <span class="sobre-sello-top">RESOLUCIÓN</span>
+                <span class="sobre-sello-mid">CONFIDENCIAL</span>
+                <span class="sobre-sello-bot">SELLADA</span>
+              </div>
+            </div>
+            <p class="sobre-sealed-title">Sobre de resolución</p>
+            <p class="sobre-sealed-text">Este sobre permanece cerrado hasta que el grupo registre una acusación formal (sospechoso, motivo y prueba principal).</p>
+            <div class="sobre-sealed-meta">
+              <span class="tag">RN-04</span>
+              <span class="tag">Aislado del expediente</span>
+              <span class="tag">No imprimible</span>
+            </div>
+          </div>
+
+          <div class="sobre-revelada" id="sobre-revelada" hidden>
+            <div class="resultado-banner" id="resultado-banner">
+              <!-- acierto/fallo -->
+            </div>
+
+            <div class="resolucion-bloque">
+              <p class="resolucion-label">Acusación del grupo</p>
+              <div class="resolucion-card resolucion-card-grupo" id="resolucion-grupo"></div>
+            </div>
+
+            <div class="resolucion-bloque">
+              <p class="resolucion-label">Resolución oficial</p>
+              <div class="resolucion-card" id="resolucion-oficial">
+                <dl class="data-list">
+                  <div class="data-row"><dt>Culpable</dt><dd id="res-culpable" class="res-culpable-name"></dd></div>
+                  <div class="data-row"><dt>Motivo real</dt><dd id="res-motivo"></dd></div>
+                  <div class="data-row"><dt>Método</dt><dd id="res-metodo"></dd></div>
+                </dl>
+              </div>
+            </div>
+
+            <div class="resolucion-bloque">
+              <p class="resolucion-label">Reconstrucción de los hechos</p>
+              <ol class="reconstruccion-list" id="res-reconstruccion"></ol>
+            </div>
+
+            <div class="resolucion-bloque">
+              <p class="resolucion-label">Pistas clave</p>
+              <ul class="pistas-list" id="res-pistas"></ul>
+            </div>
+
+            <div class="resolucion-bloque">
+              <p class="resolucion-label">Distractores y pistas de descarte</p>
+              <ul class="pistas-list pistas-list-muted" id="res-distractores"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <p><span class="footer-brand">EXPEDIENTES</span> — Herramienta de investigación grupal. Sin backend; los datos se guardan en este navegador.</p>
+    <p class="footer-muted">La resolución no se imprime ni se muestra en el expediente (RN-04 / RN-05).</p>
+  </footer>
+
+  <script src="data/caso-ejemplo.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <rect width="400" height="500" fill="#d9d6cf"/>
+  <rect x="20" y="20" width="360" height="460" fill="#eceae5" stroke="#9a958c" stroke-width="2"/>
+  <circle cx="200" cy="170" r="78" fill="#c2beb4"/>
+  <ellipse cx="200" cy="420" rx="140" ry="120" fill="#c2beb4"/>
+  <rect x="130" y="355" width="140" height="40" fill="#8a7a6a" rx="4"/>
+  <text x="200" y="468" font-family="Georgia,serif" font-size="16" fill="#5a5650" text-anchor="middle">FOTO ARCHIVO - SOSPECHOSO 4</text>
+  <text x="200" y="48" font-family="Georgia,serif" font-size="13" fill="#6a665f" text-anchor="middle">DEPARTAMENTO DE POLICIA</text>
+</svg>

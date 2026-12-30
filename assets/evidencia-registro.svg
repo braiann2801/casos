@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="700" height="420" viewBox="0 0 700 420">
+  <rect width="700" height="420" fill="#e7e3da"/>
+  <rect x="25" y="25" width="650" height="370" fill="#f7f5ef" stroke="#8a857d" stroke-width="2"/>
+  <text x="350" y="60" font-family="Georgia,serif" font-size="20" fill="#4a4640" text-anchor="middle">REGISTRO DE ACCESO - HOTEL MIRADOR</text>
+  <line x1="60" y1="90" x2="640" y2="90" stroke="#999" stroke-width="1"/>
+  <text x="70" y="115" font-family="Courier New,monospace" font-size="15" fill="#333">HORA    TARJETA / EVENTO           DETALLE</text>
+  <text x="70" y="150" font-family="Courier New,monospace" font-size="14" fill="#333">22:41   TARJETA HUESPED 214         APERTURA PUERTA 214</text>
+  <text x="70" y="180" font-family="Courier New,monospace" font-size="14" fill="#333">23:05   TARJETA MAESTRA (LIMPIEZA)  APERTURA PUERTA 214</text>
+  <text x="70" y="210" font-family="Courier New,monospace" font-size="14" fill="#333">23:18   TARJETA MAESTRA (LIMPIEZA)  CIERRE REGISTRADO 214</text>
+  <text x="70" y="240" font-family="Courier New,monospace" font-size="14" fill="#333">23:52   TARJETA HUESPED 214         APERTURA PUERTA 214</text>
+  <text x="70" y="270" font-family="Courier New,monospace" font-size="14" fill="#333">00:07   LLAMADA RECEPCION           EXT. 214 (SIN RESPUESTA)</text>
+  <text x="70" y="320" font-family="Georgia,serif" font-size="13" fill="#666">Copia impresa del sistema. Firma recepción: M. Ríos.</text>
+  <rect x="520" y="300" width="120" height="60" fill="none" stroke="#8b3a3a" stroke-width="2" transform="rotate(-8 580 330)"/>
+  <text x="580" y="338" font-family="Georgia,serif" font-size="14" fill="#8b3a3a" text-anchor="middle" transform="rotate(-8 580 330)">ANEXO E-04</text>
+</svg>
